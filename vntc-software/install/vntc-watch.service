@@ -1,0 +1,15 @@
+[Unit]
+Description=VNTC I timelapse and failed print watcher
+After=moonraker.service
+[Service]
+User=@USER@
+ExecStart=@DIR@/env/bin/python -u @DIR@/vntc-watch.py
+Restart=always
+RestartSec=10
+# the printer always goes first
+Nice=15
+CPUWeight=10
+IOSchedulingClass=idle
+MemoryMax=1300M
+[Install]
+WantedBy=multi-user.target

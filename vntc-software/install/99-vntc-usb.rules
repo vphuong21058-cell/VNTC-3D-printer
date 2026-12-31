@@ -1,0 +1,2 @@
+# USB sticks go to the printer instead of the desktop, which would open a window over the screen.
+ACTION!="remove", SUBSYSTEM=="block", ENV{ID_BUS}=="usb", ENV{ID_FS_USAGE}=="filesystem", ENV{UDISKS_IGNORE}="1", TAG+="systemd", ENV{SYSTEMD_WANTS}+="vntc-usb@%k.service"

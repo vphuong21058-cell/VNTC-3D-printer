@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VNTC I Touch</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiI+PHRpdGxlPlZOVEM8L3RpdGxlPjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMTA0IiBmaWxsPSIjMTUxOTFkIi8+PHBhdGggZmlsbD0iI2YxZjRmNiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzgyIDQ1MC44OEw0MTAuNTYgNDIyLjMyTDQxMC41NiA4OS42OEwzODIgNjEuMTJMMTMwIDYxLjEyTDEwMS40NCA4OS42OEwxMDEuNDQgNDIyLjMyTDEzMCA0NTAuODhaTTIzNS4xIDE0NS45OEwyMzQuMTggMTQyLjNMMjMyLjkgMTM4LjczTDIzMS4yOCAxMzUuMzFMMjI5LjMzIDEzMi4wNUwyMjcuMDcgMTI5LjAxTDIyNC41MiAxMjYuMkwyMjEuNzEgMTIzLjY1TDIxOC42NyAxMjEuMzlMMjE1LjQxIDExOS40NEwyMTEuOTkgMTE3LjgyTDIwOC40MiAxMTYuNTRMMjA0Ljc0IDExNS42MkwyMDAuOTkgMTE1LjA3TDE5Ny4yIDExNC44OEwxOTMuNDEgMTE1LjA3TDE4OS42NiAxMTUuNjJMMTg1Ljk4IDExNi41NEwxODIuNDEgMTE3LjgyTDE3OC45OSAxMTkuNDRMMTc1LjczIDEyMS4zOUwxNzIuNjkgMTIzLjY1TDE2OS44OCAxMjYuMkwxNjcuMzMgMTI5LjAxTDE2NS4wNyAxMzIuMDVMMTYzLjEyIDEzNS4zMUwxNjEuNSAxMzguNzNMMTYwLjIyIDE0Mi4zTDE1OS4zIDE0NS45OEwxNTguNzUgMTQ5LjczTDE1OC41NiAxNTMuNTJMMTU4Ljc1IDE1Ny4zMUwxNTkuMyAxNjEuMDZMMTYwLjIyIDE2NC43NEwxNjEuNSAxNjguMzFMMTYzLjEyIDE3MS43M0wxNjUuMDcgMTc0Ljk5TDE2Ny4zMyAxNzguMDNMMTY5Ljg4IDE4MC44NEwxNzIuNjkgMTgzLjM5TDE3NS43MyAxODUuNjVMMTc4Ljk5IDE4Ny42TDE4MS41MyAxODguOEwxMzguNCAxODguOEwxMzguNCA5OC4wOEwzNzMuNiA5OC4wOEwzNzMuNiAxODguOEwzMzAuNDcgMTg4LjhMMzMzLjAxIDE4Ny42TDMzNi4yNyAxODUuNjVMMzM5LjMxIDE4My4zOUwzNDIuMTIgMTgwLjg0TDM0NC42NyAxNzguMDNMMzQ2LjkzIDE3NC45OUwzNDguODggMTcxLjczTDM1MC41IDE2OC4zMUwzNTEuNzggMTY0Ljc0TDM1Mi43IDE2MS4wNkwzNTMuMjUgMTU3LjMxTDM1My40NCAxNTMuNTJMMzUzLjI1IDE0OS43M0wzNTIuNyAxNDUuOThMMzUxLjc4IDE0Mi4zTDM1MC41IDEzOC43M0wzNDguODggMTM1LjMxTDM0Ni45MyAxMzIuMDVMMzQ0LjY3IDEyOS4wMUwzNDIuMTIgMTI2LjJMMzM5LjMxIDEyMy42NUwzMzYuMjcgMTIxLjM5TDMzMy4wMSAxMTkuNDRMMzI5LjU5IDExNy44MkwzMjYuMDIgMTE2LjU0TDMyMi4zNCAxMTUuNjJMMzE4LjU5IDExNS4wN0wzMTQuOCAxMTQuODhMMzExLjAxIDExNS4wN0wzMDcuMjYgMTE1LjYyTDMwMy41OCAxMTYuNTRMMzAwLjAxIDExNy44MkwyOTYuNTkgMTE5LjQ0TDI5My4zMyAxMjEuMzlMMjkwLjI5IDEyMy42NUwyODcuNDggMTI2LjJMMjg0LjkzIDEyOS4wMUwyODIuNjcgMTMyLjA1TDI4MC43MiAxMzUuMzFMMjc5LjEgMTM4LjczTDI3Ny44MiAxNDIuM0wyNzYuOSAxNDUuOThMMjc2LjM1IDE0OS43M0wyNzYuMTYgMTUzLjUyTDI3Ni4zNSAxNTcuMzFMMjc2LjkgMTYxLjA2TDI3Ny44MiAxNjQuNzRMMjc5LjEgMTY4LjMxTDI4MC43MiAxNzEuNzNMMjgyLjY3IDE3NC45OUwyODQuOTMgMTc4LjAzTDI4Ny40OCAxODAuODRMMjkwLjI5IDE4My4zOUwyOTMuMzMgMTg1LjY1TDI5Ni41OSAxODcuNkwyOTkuMTMgMTg4LjhMMjEyLjg3IDE4OC44TDIxNS40MSAxODcuNkwyMTguNjcgMTg1LjY1TDIyMS43MSAxODMuMzlMMjI0LjUyIDE4MC44NEwyMjcuMDcgMTc4LjAzTDIyOS4zMyAxNzQuOTlMMjMxLjI4IDE3MS43M0wyMzIuOSAxNjguMzFMMjM0LjE4IDE2NC43NEwyMzUuMSAxNjEuMDZMMjM1LjY1IDE1Ny4zMUwyMzUuODQgMTUzLjUyTDIzNS42NSAxNDkuNzNaTTEzOC40IDIyNS43NkwyMjAuNzIgMjI1Ljc2TDI5MS4yOCAyMjUuNzZMMzczLjYgMjI1Ljc2TDM3My42IDQxMC41NkwzMDYuNCA0MTAuNTZMMjA1LjYgNDEwLjU2TDEzOC40IDQxMC41NloiLz48cGF0aCBmaWxsPSIjMWZjZjZhIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0yMjAuNzIgMjg0LjU2TDI0NC4yNCAzMTkuODRMMjY3Ljc2IDMxOS44NEwyOTEuMjggMjg0LjU2TDI5MS4yOCAyMjUuNzZMMjIwLjcyIDIyNS43NlpNMjA1LjYgMzUzLjQ0TDIwNS42IDQxMC41NkwzMDYuNCA0MTAuNTZMMzA2LjQgMzUzLjQ0WiIvPjwvc3ZnPg==">
+<meta name="claude:search" content="VNTC I Touch, the touchscreen control panel for VNTC I, a 3D printer built on the YUDX tool changer, with a heated chamber and a drying rack for eight spools. A menu on the left opens Home, Control, Filament, Settings and Alerts, like a Bambu Lab H series screen. Home shows a live drawing of the printer. Dark theme with a green accent. Runs a simulated printer in this preview.">
+<style>
+:root{--bg:#090b0d;--card:#15191d;--soft:#1f252b;--line:#2f3841;--fg:#f1f4f6;--mut:#a2adb8;--acc:#1fcf6a;--on:#04210e;--warn:#f0a63a;--bad:#ff7b7b;--tint:#163327;color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--fg);font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;user-select:none;touch-action:manipulation}
+button,input,select{font:inherit;color:inherit}
+button{border:0;background:none;cursor:pointer;padding:0}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+[hidden]{display:none!important}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+h2{margin:0;font-size:15px;font-weight:650}
+p{margin:0}
+.mut{color:var(--mut)}.num{font-variant-numeric:tabular-nums}
+#app{display:grid;grid-template:44px 1fr/78px 1fr;height:100dvh}
+/* left menu */
+#nav{grid-row:1/3;display:flex;flex-direction:column;gap:4px;padding:6px;background:var(--card);border-right:1px solid var(--line)}
+#nav button{flex:1;max-height:96px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:13px;color:var(--mut);border-radius:12px;position:relative}
+#nav button.on{background:var(--tint);color:var(--acc)}
+#nBad{position:absolute;top:8px;right:14px;min-width:18px;height:18px;border-radius:9px;background:var(--bad);color:#2a0505;font-size:12px;font-weight:700;line-height:18px;padding:0 5px}
+/* status strip */
+#mark{height:26px;flex:none;margin-right:4px}#logo{width:196px;margin-top:auto}#top{display:flex;align-items:center;gap:6px;padding:0 12px;border-bottom:1px solid var(--line);background:var(--card);overflow:hidden}
+.chip{display:flex;align-items:baseline;gap:5px;height:44px;padding:0 9px;align-items:center;border-radius:8px;white-space:nowrap}
+.chip small{color:var(--mut);font-size:13px}.chip.hot b{color:var(--warn)}
+#bEst{flex:none;width:52px;height:100%;display:grid;place-items:center;margin-right:-6px}#bEst svg{width:32px;height:32px;fill:none}
+#conn{margin-left:auto;display:flex;align-items:center;gap:7px;color:var(--mut);white-space:nowrap}
+#conn i{width:9px;height:9px;border-radius:50%;background:var(--bad)}#conn.up i{background:var(--acc)}
+main{position:relative;min-height:0}
+.scr{position:absolute;inset:0;padding:10px;display:none;overflow:auto}
+.scr.on{display:flex;gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.col{display:flex;flex-direction:column;gap:10px}
+.row{display:flex;gap:8px;align-items:center}
+.sp{margin-left:auto}
+.b{min-height:46px;padding:0 14px;border-radius:12px;background:var(--soft);border:1px solid var(--line);font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap}
+.b:active:not(:disabled){transform:scale(.98)}
+.b.go{background:var(--acc);border-color:var(--acc);color:var(--on)}.b.stop{color:var(--bad);border-color:#6a3034}.b.on{border-color:var(--acc);background:var(--tint);color:var(--acc)}
+.grow{flex:1}
+.seg{display:flex;gap:3px;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:3px}
+.seg button{flex:1;min-height:44px;border-radius:9px;font-weight:600;color:var(--mut);padding:0 4px}
+.seg button.on{background:var(--acc);color:var(--on)}
+/* home */
+#hero{flex:1.35;position:relative;border-radius:14px;overflow:hidden;background:#0f1316;border:1px solid var(--line);display:flex}
+#hero svg.pr{width:100%;height:100%}
+#hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
+#camB{position:absolute;right:8px;bottom:8px}
+#camW{position:absolute;left:8px;top:8px;padding:4px 10px;border-radius:99px;background:#000a;font-size:13px;pointer-events:none}#cam{cursor:zoom-in}#hero.big{position:fixed;inset:64px 0 0 0;z-index:15;border-radius:0;height:auto}
+#side{flex:1;overflow:auto}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;flex:1}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;min-height:76px}
+.tile b{font-size:24px;line-height:1.1;font-variant-numeric:tabular-nums}.tile span{color:var(--mut);font-size:13px}
+.bar{height:8px;border-radius:4px;background:var(--soft);overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
+#jName{font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#jPct{font-size:34px;font-weight:700;line-height:1}
+/* control */
+#s-ctl{flex-direction:column}
+.pane{flex:1;display:none;gap:10px;min-height:0}.pane.on{display:flex}
+.pad{display:grid;grid-template-columns:repeat(4,72px);grid-template-rows:repeat(3,72px);gap:8px}
+.pad button{background:var(--soft);border:1px solid var(--line);border-radius:14px;display:grid;place-items:center;font-weight:650}
+.pad .h{background:var(--tint);border-color:#1a7a45}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:8px;flex:1;align-content:start}
+.tool{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:8px}
+.tool.use{border-color:var(--acc)}
+.tool .t{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}
+.sw{width:16px;height:16px;border-radius:50%;border:1px solid var(--mut);flex:none}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.mode{padding:10px 12px;text-align:left;border-radius:12px;background:var(--soft);border:2px solid var(--line);min-height:70px}
+.mode b{display:block}.mode span{font-size:13px;color:var(--mut)}.mode.on{border-color:var(--acc);background:var(--tint)}
+input[type=range]{width:100%;height:44px;accent-color:var(--acc)}
+#mesh{display:grid;gap:2px;flex:1;min-height:180px}
+#mesh div{display:grid;place-items:center;font-size:13px;border-radius:4px;font-variant-numeric:tabular-nums}
+.cals{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;flex:1}
+.cal{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:8px 12px;text-align:left;min-height:64px}.cal b{display:block}.cal span{font-size:13px;color:var(--mut)}.cal.ok span{color:var(--acc)}.cal.next{border-color:var(--acc);background:var(--tint)}
+.stp{display:grid;grid-template-columns:46px 1fr 46px;gap:6px;align-items:center;text-align:center}.stp .b{padding:0;font-size:20px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+/* filament */
+.rack{display:grid;grid-template-columns:repeat(var(--n,8),1fr);gap:6px;flex:1}
+.bay{border-radius:14px;padding:8px 2px 6px;border:2px solid transparent;text-align:center;font-size:13px;display:flex;flex-direction:column;align-items:center}
+.bay.dry{background:#2c230f}.bay.use{border-color:var(--acc)}.bay .sp_{width:min(100%,74px);height:78px;display:block}
+.bay b{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:15px;margin-top:4px}.bay small{font-size:13px;color:var(--mut);white-space:nowrap;line-height:20px}
+.pill{border-radius:10px;padding:0 8px;line-height:20px;font-size:13px;font-weight:650;white-space:nowrap;background:var(--acc);color:var(--on)}.pill.w{background:var(--warn);color:#241500}
+.bay .ln{flex:1;min-height:22px;width:0;border-left:3px solid #4a555e;margin-top:6px}.bay .ln.none{border-color:transparent}.bay.use .ln{width:4px;border:0;background:repeating-linear-gradient(var(--fc) 0 7px,#0000 7px 11px)}
+.bay .nz{width:26px;height:26px;display:block}
+.tg{width:52px;height:30px;border-radius:15px;background:#4a555e;position:relative;flex:none}.tg:after{content:"";position:absolute;left:3px;top:3px;width:24px;height:24px;border-radius:50%;background:#fff}.tg.on{background:var(--acc)}.tg.on:after{left:25px}
+#rfB{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600}
+/* idle and sleep */
+#rest{position:fixed;inset:0;z-index:15;background:#000;display:none;place-content:center;text-align:center;gap:10px;width:100%}#rest.on{display:grid}#rest b{font-size:84px;font-weight:600;line-height:1}#rest p{color:var(--mut);font-size:17px}#rest.sleep b,#rest.sleep #rT{visibility:hidden}#rest.sleep #rH{color:#3a434b}
+#s-fil{flex-direction:column}
+/* lists */
+.li{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:10px 12px;border-radius:12px;background:var(--soft);min-height:54px}
+.li .n{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.empty{color:var(--mut);text-align:center;padding:30px 10px}
+label.f{display:block;font-weight:600}label.f input,select{display:block;width:100%;min-height:46px;margin-top:4px;border-radius:12px;background:var(--soft);border:1px solid var(--line);padding:0 12px;font-size:16px}
+/* sheets */
+.sheet{position:fixed;inset:0;z-index:9;display:none;place-items:center;background:#000a;padding:8px}.sheet.on{display:grid}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;width:min(640px,100%);max-height:100%;overflow:auto;display:flex;flex-direction:column;gap:12px}
+.panel h2{font-size:19px}
+.kp{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.keys{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.keys button{min-height:52px;font-size:21px;border-radius:12px;background:var(--soft);font-weight:600}
+#kpV{font-size:44px;font-weight:700;line-height:1.1}
+.pre{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.cols{display:grid;grid-template-columns:repeat(8,1fr);gap:8px}.cols button{height:44px;border-radius:10px;border:1px solid var(--mut)}.cols button.on{outline:3px solid var(--acc);outline-offset:2px}
+#toast{position:fixed;left:50%;top:8px;transform:translateX(-50%);z-index:20;background:var(--soft);border:1px solid var(--acc);border-radius:12px;padding:10px 16px;font-weight:600;max-width:92vw;display:none}#toast.on{display:block}#toast.bad{border-color:var(--bad);color:var(--bad)}
+/* a 5 inch 800 x 480 screen: 56 px is about 7.6 mm, the smallest size that a finger hits well */
+@media(max-height:540px) and (min-aspect-ratio:1/1){
+ html,body{font-size:16px}#app{grid-template:56px 1fr/78px 1fr}#bEst{width:60px}#bEst svg{width:38px;height:38px}.chip{height:56px}.chip small{font-size:15px}
+ .scr{padding:8px}.scr.on,.pane,.col,.panel{gap:8px}.card{padding:10px}.panel{padding:12px 14px}
+ .b,.seg button,.keys button,label.f input,select{min-height:56px}.stp{grid-template-columns:56px 1fr 56px}input[type=range]{height:56px}.cols button{height:56px}#rfB{min-height:56px}#bA .b,#tA .b{min-height:56px!important}
+ .tile{min-height:70px;padding:8px 10px}.tile span,.mode span,.cal span,#nav button,[style*="font-size:13px"]{font-size:14.5px!important}.bay small,.pill,#mesh div{font-size:14px}h2{font-size:16px}
+ .cal{min-height:60px;padding:5px 10px}.mode{min-height:64px;padding:7px 10px}#logo{width:138px}.bay{padding-top:2px}.bay .sp_{height:62px}#rkC{gap:2px!important}#dryC{padding:4px 10px!important}
+ h2{line-height:1.2}#p-move .card{padding:8px 10px;gap:5px}#side .card{padding:8px 10px;gap:6px}#side .tile{min-height:0;padding:5px 10px}.tile b{font-size:20px}.tile span{line-height:1.25}
+ #s-ctl{overflow:hidden}.pane{overflow:auto}.pane>.card,.pane>.col{min-height:0}#p-belt>.card,#p-move,.pane.on{min-height:0}#bSteps{flex:1;min-height:0;overflow:auto}#stX{display:none}#zo{white-space:nowrap}
+}
+/* the printer's own screen: no mouse pointer while it is used with a finger */
+.touch,.touch *{cursor:none!important}
+#kb{position:fixed;left:0;right:0;bottom:0;z-index:14;display:none;gap:5px;padding:8px;background:var(--card);border-top:1px solid var(--line)}#kb.on{display:grid}
+#kb div{display:flex;gap:5px}#kb button{flex:1;height:52px;border-radius:9px;background:var(--soft);font-size:20px;font-weight:600}#kb button.w{flex:1.8;font-size:16px}#kb button.go{background:var(--acc);color:var(--on)}
+#kbV{align-items:center;min-height:44px;padding:0 10px;border-radius:9px;border:1px solid var(--acc);font-size:18px;overflow:hidden;white-space:nowrap}#kbV:empty:before{content:"Type the address";color:var(--mut)}
+/* narrow and tall screens: the menu moves to the bottom */
+@media(max-aspect-ratio:1/1){
+ #mark{display:none}#app{grid-template:44px 1fr 66px/1fr}#nav{grid-row:3;flex-direction:row;border:0;border-top:1px solid var(--line);order:3}#top{grid-row:1}main{grid-row:2}
+ #conn span,#clock{display:none}.chip{padding:0 6px}.chip small~small{display:none}
+ .scr.on{flex-direction:column}#hero{flex:none;height:44%}#side{overflow:visible;flex:none}
+ .pane{flex-wrap:wrap;overflow:auto;align-content:start}.pane>*{flex:1 1 100%!important}.rack{grid-template-columns:repeat(min(var(--n,8),4),1fr);row-gap:12px}#rkC,#dryC{flex:none!important}#dryC{flex-wrap:wrap}#dryC>div{flex:1 1 100%}#dryC .sp{margin:0}#bDry{margin-left:auto}.wrap{flex-wrap:wrap}.kp{grid-template-columns:1fr}.wrap>*{flex:1 1 100%!important}.tools{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+ .pad{grid-template-columns:repeat(4,1fr)}.cals{grid-template-columns:1fr 1fr}#p-cal>.row{flex:none!important}
+}
+@media(prefers-reduced-motion:no-preference){.bay.run .ln{animation:fl 1s linear infinite}@keyframes fl{to{background-position:0 11px}}.bar i{transition:width .8s}.scr.on{animation:in .18s}@keyframes in{from{opacity:.3}}}
+</style></head><body>
+<div id="app">
+ <nav id="nav" aria-label="Menu"></nav>
+ <header id="top">
+  <svg id="mark" viewBox="101 61 310 390" aria-hidden="true"><path fill="#f1f4f6" fill-rule="evenodd" d="M382 450.88L410.56 422.32L410.56 89.68L382 61.12L130 61.12L101.44 89.68L101.44 422.32L130 450.88ZM235.1 145.98L234.18 142.3L232.9 138.73L231.28 135.31L229.33 132.05L227.07 129.01L224.52 126.2L221.71 123.65L218.67 121.39L215.41 119.44L211.99 117.82L208.42 116.54L204.74 115.62L200.99 115.07L197.2 114.88L193.41 115.07L189.66 115.62L185.98 116.54L182.41 117.82L178.99 119.44L175.73 121.39L172.69 123.65L169.88 126.2L167.33 129.01L165.07 132.05L163.12 135.31L161.5 138.73L160.22 142.3L159.3 145.98L158.75 149.73L158.56 153.52L158.75 157.31L159.3 161.06L160.22 164.74L161.5 168.31L163.12 171.73L165.07 174.99L167.33 178.03L169.88 180.84L172.69 183.39L175.73 185.65L178.99 187.6L181.53 188.8L138.4 188.8L138.4 98.08L373.6 98.08L373.6 188.8L330.47 188.8L333.01 187.6L336.27 185.65L339.31 183.39L342.12 180.84L344.67 178.03L346.93 174.99L348.88 171.73L350.5 168.31L351.78 164.74L352.7 161.06L353.25 157.31L353.44 153.52L353.25 149.73L352.7 145.98L351.78 142.3L350.5 138.73L348.88 135.31L346.93 132.05L344.67 129.01L342.12 126.2L339.31 123.65L336.27 121.39L333.01 119.44L329.59 117.82L326.02 116.54L322.34 115.62L318.59 115.07L314.8 114.88L311.01 115.07L307.26 115.62L303.58 116.54L300.01 117.82L296.59 119.44L293.33 121.39L290.29 123.65L287.48 126.2L284.93 129.01L282.67 132.05L280.72 135.31L279.1 138.73L277.82 142.3L276.9 145.98L276.35 149.73L276.16 153.52L276.35 157.31L276.9 161.06L277.82 164.74L279.1 168.31L280.72 171.73L282.67 174.99L284.93 178.03L287.48 180.84L290.29 183.39L293.33 185.65L296.59 187.6L299.13 188.8L212.87 188.8L215.41 187.6L218.67 185.65L221.71 183.39L224.52 180.84L227.07 178.03L229.33 174.99L231.28 171.73L232.9 168.31L234.18 164.74L235.1 161.06L235.65 157.31L235.84 153.52L235.65 149.73ZM138.4 225.76L220.72 225.76L291.28 225.76L373.6 225.76L373.6 410.56L306.4 410.56L205.6 410.56L138.4 410.56Z"/><path fill="#1fcf6a" fill-rule="evenodd" d="M220.72 284.56L244.24 319.84L267.76 319.84L291.28 284.56L291.28 225.76L220.72 225.76ZM205.6 353.44L205.6 410.56L306.4 410.56L306.4 353.44Z"/></svg>
+  <button class="chip num" id="cNoz"></button><button class="chip num" id="cBed"></button><button class="chip num" id="cCha"></button>
+  <span id="conn"><i></i><span id="connT">Connecting</span></span><span id="clock" class="num mut"></span><button id="bEst" aria-label="Emergency stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#e5383b" d="M7.8 1.8h8.4l6 6v8.4l-6 6H7.8l-6-6V7.8z"/><path stroke="#fff" stroke-width="2.6" stroke-linecap="round" d="M12 6.8v6M12 17v.1"/></svg></button>
+ </header>
+ <main>
+  <section class="scr on" id="s-home">
+   <div id="hero"><svg class="pr" viewBox="0 0 440 330" id="pic" role="img" aria-label="The printer now"></svg><img id="cam" alt="Camera" hidden><span id="camW" hidden></span><button class="b" id="camB">Camera</button></div>
+   <div id="side" class="col">
+    <div class="card col" id="job" hidden>
+     <div class="row"><span id="jPct" class="num"></span><span class="sp mut num" id="jLeft" style="text-align:right"></span></div>
+     <div class="bar"><i id="jBar"></i></div>
+     <div><div id="jName"></div><span class="mut num" id="jInfo"></span></div>
+     <div class="row"><button class="b grow" id="bPause">Pause</button><button class="b stop grow" id="bStop">Stop</button></div>
+    </div>
+    <div class="card col" id="spd" hidden><h2>Speed</h2><div class="seg" id="speed"></div></div>
+    <button class="b go" id="bFiles" style="min-height:64px;font-size:18px">Print files</button>
+    <div class="tiles" id="tiles"></div>
+   </div>
+  </section>
+
+  <section class="scr" id="s-ctl">
+   <div class="seg" id="tabs"></div>
+   <div class="pane" id="p-move">
+    <div class="card row" style="flex:1.4;justify-content:center"><div class="pad" id="pad"></div></div>
+    <div class="col" style="flex:1"><div class="card col"><h2>Step</h2><div class="seg" id="step"></div><p class="mut num" id="pos"></p></div>
+     <div class="card col"><div class="row"><h2>Part fan</h2><b class="sp num" id="fanV"></b></div><input type="range" id="fan" min="0" max="100" step="5" aria-label="Part fan speed"></div>
+     <div class="row"><button class="b grow" id="bMot">Motors off</button><button class="b grow" id="bCln" hidden>Clean nozzle</button></div></div>
+   </div>
+   <div class="pane" id="p-tools"><div class="tools" id="tools"></div></div>
+   <div class="pane" id="p-air">
+    <div class="card col" style="flex:1.4"><h2>Air</h2><div class="modes" id="modes"></div><p class="mut" id="door"></p></div>
+    <div class="col" style="flex:1"><button class="tile" id="aCha"></button>
+     <div class="card col" id="flC"><div class="row"><h2>Air filter</h2><span class="sp mut num" id="flT"></span></div><div class="bar"><i id="flB"></i></div><button class="b" id="flR">Filter replaced</button></div>
+     <button class="b" id="bLight">Chamber light</button></div>
+   </div>
+   <div class="pane" id="p-cal" style="flex-flow:column nowrap"><div class="row"><p id="cMsg" class="grow"></p><button class="b" id="cDemo" hidden>Practise the first start</button></div><div class="cals" id="cals"></div></div>
+   <div class="pane" id="p-step">
+    <div class="card col" style="flex:1.3;overflow:auto"><div class="row"><h2 id="stT"></h2><span class="sp mut" id="stD"></span></div><div class="seg" id="stO"></div><ol id="stS" style="margin:0;padding-left:22px"></ol></div>
+    <div class="card col" style="flex:1;overflow:auto"><div class="col" id="stB"></div><button class="b" id="stX" style="margin-top:auto">All calibrations</button></div>
+   </div>
+   <div class="pane" id="p-level">
+    <div class="card col" style="flex:1.5"><div class="row"><h2>Bed height map</h2><span class="sp mut num" id="mR"></span></div><div id="mesh"></div></div>
+    <div class="col" style="flex:1"><button class="b go" id="bLev" style="min-height:58px">Level the bed now</button><button class="b" id="bEvery"></button>
+     <div class="card col"><div class="row"><h2>Nozzle</h2><b class="sp num" id="zo"></b><button class="b" id="zSave">Save</button></div><div class="pre"><button class="b" data-z="-0.5">Closer 0.5</button><button class="b" data-z="0.5">Further 0.5</button><button class="b" data-z="-0.05">Closer 0.05</button><button class="b" data-z="0.05">Further 0.05</button></div></div></div>
+   </div>
+   <div class="pane" id="p-belt">
+    <div class="card col" style="flex:1.3"><div class="seg" id="bWhich"></div><ol id="bSteps" style="margin:0;padding-left:22px"></ol>
+     <div class="row" style="margin-top:auto"><button class="b go grow" id="bGo">Go there</button><button class="b" id="bBk"></button><button class="b" id="bFw"></button><button class="b" id="bSv">Save</button></div></div>
+    <div class="card col" style="flex:1"><div class="row"><h2>Measured tone</h2><span class="sp mut num" id="bTg"></span></div><div class="pre" id="bVals"></div><p id="bSay"></p><button class="b" id="bTone" style="margin-top:auto"></button></div>
+   </div>
+  </section>
+
+  <section class="scr" id="s-fil">
+   <div class="card col" id="rkC" style="flex:1;gap:6px"><div class="row"><h2>Spool rack</h2><button class="sp" id="rfB" role="switch">Auto refill<span class="tg" id="rfT"></span></button></div>
+    <div class="rack" id="rack"></div><p id="rkS" style="text-align:center"></p><p class="mut" id="rfS" style="text-align:center;font-size:13px"></p></div>
+   <div class="card row" id="dryC" style="gap:16px;padding:8px 12px"><div><h2 id="dH"></h2><span class="mut num" id="dS"></span></div><b class="num sp" id="dT" style="font-size:20px"></b><b class="num" id="dR" style="font-size:20px"></b><button class="b" id="bDry"></button></div>
+  </section>
+
+  <section class="scr" id="s-set">
+   <div class="card col" style="flex:1"><h2>Connection</h2>
+    <label class="f">Printer address<input id="host" placeholder="This device" autocomplete="off"></label>
+    <label class="f">Camera address<input id="camU" placeholder="/webcam/?action=stream" autocomplete="off"></label>
+    <button class="b go" id="bConn">Save and reconnect</button><svg id="logo" viewBox="0 0 1296.36 426.56" role="img" aria-label="VNTC I"><path fill="#f1f4f6" fill-rule="evenodd" d="M485.36 113.28L442.36 245.28L399.36 113.28L347.36 113.28L415.36 313.28L469.36 313.28L537.36 113.28ZM673.36 313.28L723.36 313.28L723.36 113.28L677.36 113.28L677.36 231.28L603.36 113.28L553.36 113.28L553.36 313.28L599.36 313.28L599.36 195.28ZM850.36 313.28L850.36 159.28L907.36 159.28L907.36 113.28L747.36 113.28L747.36 159.28L804.36 159.28L804.36 313.28ZM1084.36 271.28L1084.36 245.28L1038.36 245.28L1038.36 253.28L1024.36 267.28L989.36 267.28L975.36 253.28L975.36 173.28L989.36 159.28L1024.36 159.28L1038.36 173.28L1038.36 181.28L1084.36 181.28L1084.36 155.28L1042.36 113.28L971.36 113.28L929.36 155.28L929.36 271.28L971.36 313.28L1042.36 313.28ZM234.56 386.56L277.12 386.56L277.12 372.88L295.36 354.64L295.36 59.76L275.6 40L59.76 40L40 59.76L40 354.64L58.24 372.88L58.24 386.56L100.8 386.56L100.8 374.4L234.56 374.4ZM120.46 90.26L118.36 88.36L116.08 86.67L113.65 85.21L111.09 84L108.42 83.04L105.67 82.35L102.87 81.94L100.04 81.8L97.21 81.94L94.41 82.35L91.66 83.04L88.99 84L86.43 85.21L84 86.67L81.72 88.36L79.62 90.26L77.72 92.36L76.03 94.64L74.57 97.07L73.36 99.63L72.4 102.3L71.71 105.05L71.3 107.85L71.16 110.68L71.3 113.51L71.71 116.31L72.4 119.06L73.36 121.73L74.57 124.29L76.03 126.72L77.72 129L79.62 131.1L81.72 133L84 134.69L86.43 136.15L88.82 137.28L61.28 137.28L61.28 61.28L274.08 61.28L274.08 137.28L246.54 137.28L248.93 136.15L251.36 134.69L253.64 133L255.74 131.1L257.64 129L259.33 126.72L260.79 124.29L262 121.73L262.96 119.06L263.65 116.31L264.06 113.51L264.2 110.68L264.06 107.85L263.65 105.05L262.96 102.3L262 99.63L260.79 97.07L259.33 94.64L257.64 92.36L255.74 90.26L253.64 88.36L251.36 86.67L248.93 85.21L246.37 84L243.7 83.04L240.95 82.35L238.15 81.94L235.32 81.8L232.49 81.94L229.69 82.35L226.94 83.04L224.27 84L221.71 85.21L219.28 86.67L217 88.36L214.9 90.26L213 92.36L211.31 94.64L209.85 97.07L208.64 99.63L207.68 102.3L206.99 105.05L206.58 107.85L206.44 110.68L206.58 113.51L206.99 116.31L207.68 119.06L208.64 121.73L209.85 124.29L211.31 126.72L213 129L214.9 131.1L217 133L219.28 134.69L221.71 136.15L224.1 137.28L178.9 137.28L156.46 137.28L111.26 137.28L113.65 136.15L116.08 134.69L118.36 133L120.46 131.1L122.36 129L124.05 126.72L125.51 124.29L126.72 121.73L127.68 119.06L128.37 116.31L128.78 113.51L128.92 110.68L128.78 107.85L128.37 105.05L127.68 102.3L126.72 99.63L125.51 97.07L124.05 94.64L122.36 92.36ZM107.56 118.2L106.79 118.9L105.95 119.53L105.06 120.06L104.11 120.51L103.13 120.86L102.12 121.12L101.08 121.27L100.04 121.32L99 121.27L97.96 121.12L96.95 120.86L95.97 120.51L95.02 120.06L94.13 119.53L93.29 118.9L92.52 118.2L91.82 117.43L91.19 116.59L90.66 115.7L90.21 114.75L89.86 113.77L89.6 112.76L89.45 111.72L89.4 110.68L89.45 109.64L89.6 108.6L89.86 107.59L90.21 106.61L90.66 105.66L91.19 104.77L91.82 103.93L92.52 103.16L93.29 102.46L94.13 101.83L95.02 101.3L95.97 100.85L96.95 100.5L97.96 100.24L99 100.09L100.04 100.04L101.08 100.09L102.12 100.24L103.13 100.5L104.11 100.85L105.06 101.3L105.95 101.83L106.79 102.46L107.56 103.16L108.26 103.93L108.89 104.77L109.42 105.66L109.87 106.61L110.22 107.59L110.48 108.6L110.63 109.64L110.68 110.68L110.63 111.72L110.48 112.76L110.22 113.77L109.87 114.75L109.42 115.7L108.89 116.59L108.26 117.43ZM242.07 118.9L241.23 119.53L240.34 120.06L239.39 120.51L238.41 120.86L237.4 121.12L236.36 121.27L235.32 121.32L234.28 121.27L233.24 121.12L232.23 120.86L231.25 120.51L230.3 120.06L229.41 119.53L228.57 118.9L227.8 118.2L227.1 117.43L226.47 116.59L225.94 115.7L225.49 114.75L225.14 113.77L224.88 112.76L224.73 111.72L224.68 110.68L224.73 109.64L224.88 108.6L225.14 107.59L225.49 106.61L225.94 105.66L226.47 104.77L227.1 103.93L227.8 103.16L228.57 102.46L229.41 101.83L230.3 101.3L231.25 100.85L232.23 100.5L233.24 100.24L234.28 100.09L235.32 100.04L236.36 100.09L237.4 100.24L238.41 100.5L239.39 100.85L240.34 101.3L241.23 101.83L242.07 102.46L242.84 103.16L243.54 103.93L244.17 104.77L244.7 105.66L245.15 106.61L245.5 107.59L245.76 108.6L245.91 109.64L245.96 110.68L245.91 111.72L245.76 112.76L245.5 113.77L245.15 114.75L244.7 115.7L244.17 116.59L243.54 117.43L242.84 118.2ZM186.68 161.6L220.12 161.6L220.12 195.04L232.28 214.04L245.96 214.04L258.12 195.04L258.12 161.6L274.08 161.6L274.08 342.48L181.36 342.48L154 342.48L61.28 342.48L61.28 161.6L77.24 161.6L77.24 195.04L89.4 214.04L103.08 214.04L115.24 195.04L115.24 161.6L148.68 161.6Z"/><path fill="#1fcf6a" fill-rule="evenodd" d="M193.15 97.07L191.69 94.64L190 92.36L188.1 90.26L186 88.36L183.72 86.67L181.29 85.21L178.73 84L176.06 83.04L173.31 82.35L170.51 81.94L167.68 81.8L164.85 81.94L162.05 82.35L159.3 83.04L156.63 84L154.07 85.21L151.64 86.67L149.36 88.36L147.26 90.26L145.36 92.36L143.67 94.64L142.21 97.07L141 99.63L140.04 102.3L139.35 105.05L138.94 107.85L138.8 110.68L138.94 113.51L139.35 116.31L140.04 119.06L141 121.73L142.21 124.29L143.67 126.72L145.36 129L147.26 131.1L149.36 133L151.64 134.69L154.07 136.15L156.46 137.28L178.9 137.28L181.29 136.15L183.72 134.69L186 133L188.1 131.1L190 129L191.69 126.72L193.15 124.29L194.36 121.73L195.32 119.06L196.01 116.31L196.42 113.51L196.56 110.68L196.42 107.85L196.01 105.05L195.32 102.3L194.36 99.63ZM177.06 115.7L176.53 116.59L175.9 117.43L175.2 118.2L174.43 118.9L173.59 119.53L172.7 120.06L171.75 120.51L170.77 120.86L169.76 121.12L168.72 121.27L167.68 121.32L166.64 121.27L165.6 121.12L164.59 120.86L163.61 120.51L162.66 120.06L161.77 119.53L160.93 118.9L160.16 118.2L159.46 117.43L158.83 116.59L158.3 115.7L157.85 114.75L157.5 113.77L157.24 112.76L157.09 111.72L157.04 110.68L157.09 109.64L157.24 108.6L157.5 107.59L157.85 106.61L158.3 105.66L158.83 104.77L159.46 103.93L160.16 103.16L160.93 102.46L161.77 101.83L162.66 101.3L163.61 100.85L164.59 100.5L165.6 100.24L166.64 100.09L167.68 100.04L168.72 100.09L169.76 100.24L170.77 100.5L171.75 100.85L172.7 101.3L173.59 101.83L174.43 102.46L175.2 103.16L175.9 103.93L176.53 104.77L177.06 105.66L177.51 106.61L177.86 107.59L178.12 108.6L178.27 109.64L178.32 110.68L178.27 111.72L178.12 112.76L177.86 113.77L177.51 114.75ZM186.68 225.44L186.68 161.6L148.68 161.6L148.68 225.44L160.84 244.44L174.52 244.44ZM1178.36 153.28L1178.36 273.28L1146.36 273.28L1146.36 313.28L1256.36 313.28L1256.36 273.28L1224.36 273.28L1224.36 153.28L1256.36 153.28L1256.36 113.28L1146.36 113.28L1146.36 153.28ZM181.36 278.64L167.68 313.6L154 278.64L129.68 278.64L154 342.48L181.36 342.48L205.68 278.64Z"/></svg><p class="mut" id="ver"></p></div>
+   <div class="col" style="flex:1"><div class="seg" id="seT" style="flex:none"></div><div class="card col" id="pwC"><div class="two"><label class="f">Idle after<select id="pI"></select></label><label class="f">Sleep after<select id="pS"></select></label></div><p class="mut" style="font-size:13px">Idle cools the printer down. Sleep also turns off the motors, light and screen. Never during a print.</p><button class="b" id="bSlp">Sleep now</button></div><div class="card col" id="cmC" hidden><div class="two"><label class="f">Timelapse<select id="kTl"><option value="0">Off</option><option value="1">Normal</option><option value="2">Smooth, slower</option></select></label><label class="f">Failed print<select id="kWa"><option value="0">Don't watch</option><option value="1">Warn me</option><option value="2">Pause</option></select></label></div><p class="mut" style="font-size:13px" id="cmI"></p><button class="b" id="cmT" hidden>Try the warning</button></div><div class="card col" id="exC" hidden><button class="row" id="exB" role="switch" style="min-height:56px;text-align:left;width:100%"><span class="col" style="gap:2px;flex:1"><b>HEPA and carbon filter</b><span class="mut" style="font-size:13px" id="exI"></span></span><span class="tg" id="exT"></span></button><button class="row" id="etB" role="switch" style="min-height:56px;text-align:left;width:100%"><span class="col" style="gap:2px;flex:1"><b>Nozzle touch</b><span class="mut" style="font-size:13px" id="etI"></span></span><span class="tg" id="etT"></span></button><p class="mut" style="font-size:13px"><b>Front USB ports:</b> nothing to switch on. A stick in the computer works the same.</p></div><div class="row"><button class="b grow" id="bRest">Restart firmware</button><button class="b grow" id="bOff">All heaters off</button></div></div>
+  </section>
+
+  <section class="scr" id="s-al" style="flex-direction:column"><div class="row"><h2>Alerts</h2><button class="b sp" id="alC">Clear</button></div><div class="col" id="alL"></div></section>
+ </main>
+</div>
+
+<div class="sheet" id="kS"><div class="panel"><div class="row"><h2 id="kT"></h2><span class="sp mut" id="kM"></span></div><div class="kp"><div class="col"><div id="kpV" class="num"></div><div class="pre" id="kP"></div></div><div class="keys" id="kK"></div></div><div class="row"><button class="b grow" data-x>Cancel</button><button class="b go grow" id="kOk">Set</button></div></div></div>
+<div class="sheet" id="fS"><div class="panel"><div class="row"><h2>Print files</h2><button class="b sp" data-x>Close</button></div><div class="seg" id="fW" style="flex:none"></div><div class="col" id="fL"></div></div></div>
+<div class="sheet" id="gS"><div class="panel" style="width:min(520px,100%)"><h2 id="gT" style="overflow-wrap:anywhere"></h2><p id="gI"></p><button class="b go" id="gP">Copy and print</button><button class="b" id="gC">Copy only</button><button class="b" id="gX">Back</button></div></div>
+<div class="sheet" id="aS"><div class="panel" style="width:min(640px,100%)"><h2 id="aT"></h2><p id="aI"></p><img id="aP" alt="The picture that raised the warning" style="width:100%;max-height:46vh;object-fit:contain;background:#000;border-radius:10px"><div class="row"><button class="b grow" id="aN">Stop the print</button><button class="b go grow" id="aY"></button></div></div></div>
+<div class="sheet" id="vS"><div class="panel" style="width:min(720px,100%)"><div class="row"><h2 id="vT" style="overflow-wrap:anywhere"></h2><button class="b sp" id="vX">Close</button></div><video id="vV" controls playsinline style="width:100%;max-height:52vh;background:#000;border-radius:10px"></video><div class="row"><button class="b grow" id="vD">Delete</button><a class="b grow" id="vL" download style="text-align:center;text-decoration:none;display:flex;align-items:center;justify-content:center">Save to this device</a></div></div></div>
+<div class="sheet" id="eS"><div class="panel"><h2 id="eT"></h2><label class="f">Material<select id="eM"></select></label><div class="cols" id="eC"></div><div class="row"><button class="b grow" data-x>Cancel</button><button class="b go grow" id="eOk">Save</button></div></div></div>
+<div class="sheet" id="bS"><div class="panel" style="width:min(520px,100%)"><div class="row"><span class="sw" id="bSw"></span><h2 id="bN"></h2><button class="b sp" data-x>Close</button></div><p id="bI"></p><div class="col" id="bA"></div></div></div>
+<div class="sheet" id="tS"><div class="panel" style="width:min(560px,100%)"><div class="row"><h2>Feed T5 by hand</h2><button class="b sp" data-x>Close</button></div>
+ <div class="col" style="gap:6px"><div class="bar"><i id="tB"></i></div><div class="row"><span class="mut num" id="tP"></span><span class="mut num sp" id="tN"></span></div></div><p id="tI"></p>
+ <div class="col" id="tA"></div><div class="row" id="tJ"><div class="seg grow" id="tM"></div><button class="b grow" id="tO">Pull back</button><button class="b grow" id="tF">Push in</button></div></div></div>
+<div class="sheet" id="uS"><div class="panel"><h2>Unload several tools</h2><p class="mut">The tools warm up in their docks, one after the other. Each time the screen tells you which filament to pull out.</p><div class="pre" id="uL"></div><div class="row"><button class="b grow" data-x>Cancel</button><button class="b go grow" id="uY">Unload</button></div></div></div>
+<div class="sheet" id="dSh"><div class="panel"><h2>Dry filament</h2><p class="mut" id="dNote"></p><div class="pre" id="dP" style="grid-template-columns:repeat(4,1fr)"></div>
+ <div class="row"><b style="flex:0 0 100px">Temperature</b><input type="range" id="dTr" min="35" step="5" aria-label="Drying temperature"><b class="num" id="dTv" style="width:56px"></b></div>
+ <div class="row"><b style="flex:0 0 100px">Time</b><input type="range" id="dHr" min="1" max="24" aria-label="Drying time in hours"><b class="num" id="dHv" style="width:56px"></b></div>
+ <div class="row"><button class="b grow" data-x>Cancel</button><button class="b go grow" id="dOk">Start drying</button></div></div></div>
+<div class="sheet" id="cS"><div class="panel" style="width:min(460px,100%)"><h2 id="cT"></h2><p class="mut" id="cB"></p><div class="row"><button class="b grow" data-x>Cancel</button><button class="b go grow" id="cY"></button></div></div></div>
+<div id="rest"><b class="num" id="rC"></b><p class="num" id="rT"></p><p id="rH">Tap to wake</p></div>
+<div id="kb" aria-label="Keyboard"><div id="kbV"></div></div>
+<div id="toast" role="status"></div>
+
+<script>
+"use strict";
+/* VNTC I Touch. Grown from the owner's own Kobra X Touch (Kobra Easy) panel: same look, jog pad,
+   keypad, spool rack and Moonraker client; the Kobra-only parts are gone. */
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),deg=v=>v==null?"--":Math.round(v)+"°";
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const time=m=>m<60?Math.round(m)+" min":Math.floor(m/60)+" h "+String(Math.round(m)%60).padStart(2,"0")+" min";
+const ICON={home:"M4 11l8-7 8 7v9h-5v-6H9v6H4z",ctl:"M4 7h8M20 7h0M4 17h2M14 17h6M16 4v6M10 14v6",fil:"M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16M12 9.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5",set:"M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8",al:"M12 4l9 16H3zM12 10v4M12 17v.5",info:"M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 11v5M12 7.6v.4",up:"M5 15l7-7 7 7",dn:"M5 9l7 7 7-7",lt:"M15 5l-7 7 7 7",rt:"M9 5l7 7-7 7"};
+const icon=n=>{const s=document.createElementNS("http://www.w3.org/2000/svg","svg");s.setAttribute("class","i");s.setAttribute("viewBox","0 0 24 24");const p=document.createElementNS(s.namespaceURI,"path");p.setAttribute("d",ICON[n]);s.append(p);return s};
+
+/* ---------- link to the printer (Moonraker), or a simulated one ---------- */
+const cfg=Object.assign({host:"",cam:""},store.get("yudx_conn",{}));
+let DEMO=self!==top||!!self.claude||!location.hostname||/claude/.test(location.hostname)||/^#(demo|stage1|full)$/.test(location.hash);
+const P={st:{},ready:false,why:"Connecting",ws:null,id:0,wait:new Map(),objs:[],files:[],bays:{},alerts:[],meta:null};
+const merge=d=>{for(const k in d||{})P.st[k]=Object.assign(P.st[k]||{},d[k])};
+function req(method,params,ms=10000){
+  if(DEMO)return Sim.req(method,params||{});
+  return new Promise(res=>{if(!P.ws||P.ws.readyState!==1)return res({error:"The printer is not connected"});
+    const id=++P.id;P.wait.set(id,res);P.ws.send(JSON.stringify({jsonrpc:"2.0",method,params:params||{},id}));
+    setTimeout(()=>{if(P.wait.delete(id))res({late:true})},ms)})}
+function connect(){
+  const url=(location.protocol==="https:"?"wss://":"ws://")+(cfg.host?cfg.host.replace(/^\w+:\/\/|\/.*$/g,"").replace(/^([^:]+)$/,"$1:7125"):location.host)+"/websocket";
+  let ws;try{ws=new WebSocket(url)}catch(e){P.why="Check the printer address";draw();return}
+  P.ws=ws;ws.onopen=subscribe;
+  ws.onmessage=e=>{let m;try{m=JSON.parse(e.data)}catch(x){return}
+    if(m.id!=null){const cb=P.wait.get(m.id);P.wait.delete(m.id);if(cb)cb(m.error?{error:m.error.message||"Failed"}:{ok:m.result});return}
+    const a=(m.params||[])[0];
+    if(m.method==="notify_status_update"){merge(a);soon()}
+    else if(m.method==="notify_gcode_response")heard(a);
+    else if(m.method==="notify_klippy_ready")subscribe();
+    else if(m.method==="notify_filelist_changed"){loadFiles();if(from==="vid"&&isOn("#fS"))videos()}
+    else if(m.method==="notify_klippy_shutdown"||m.method==="notify_klippy_disconnected"){P.ready=false;P.why="Printer stopped";subscribe()}};
+  ws.onclose=()=>{if(pretend())return;for(const f of P.wait.values())f({error:"Connection lost"});P.wait.clear();P.ready=false;P.why="Not connected";draw();setTimeout(connect,3000)}}
+let retry;
+/* No printer yet: show the simulated one until a real board answers for the first time. Never after that. */
+let alone=false;
+function pretend(){if(DEMO||cfg.host||store.get("yudx_seen",0))return alone;alone=DEMO=true;if(P.ws){P.ws.onclose=P.ws.onmessage=null;P.ws.close()}Sim.start(true);draw();
+  setInterval(()=>{let w;try{w=new WebSocket((location.protocol==="https:"?"wss://":"ws://")+location.host+"/websocket")}catch(e){return}
+    w.onopen=()=>w.send('{"jsonrpc":"2.0","method":"printer.info","id":1}');w.onmessage=e=>{const m=JSON.parse(e.data);if(m.id!==1)return;w.close();if(m.result&&m.result.state==="ready"){store.set("yudx_seen",1);location.reload()}}},10000);return true}
+async function subscribe(){clearTimeout(retry);
+  const i=await req("printer.info");
+  if(i.error||!i.ok||i.ok.state!=="ready"){P.ready=false;const msg=(i.ok&&i.ok.state_message||i.error||"").trim();P.why=i.ok&&i.ok.state==="startup"?"Printer starting":i.ok?"Printer stopped":"Not connected";
+    if(/mcu.*(unable to connect|serial)|unable to open serial/i.test(msg)&&pretend())return;
+    if(msg&&i.ok&&i.ok.state!=="startup")alertAdd(msg,true);draw();retry=setTimeout(subscribe,3000);return}
+  const l=await req("printer.objects.list");P.objs=l.ok&&l.ok.objects||[];
+  const want={};for(const o of P.objs)if(/^(extruder\d*|heater_bed|toolhead|gcode_move|print_stats|virtual_sdcard|display_status|fan|bed_mesh|pause_resume|heater_generic .*|sht3x .*|fan_generic .*|filament_switch_sensor .*|gcode_button door|output_pin chamber_light|gcode_macro (_TOOL|_DRYER|_AIR|_LEVELING|_SWAP|_LOAD|_TPU|_REFILL|_POWER|_VNTC|_AIR_NOTE|VNTC_LAYER|_VARS_T\d+)|save_variables|idle_timeout)$/.test(o))want[o]=null;
+  want.configfile=["settings"];
+  P.st={};const s=await req("printer.objects.subscribe",{objects:want});if(s.error){retry=setTimeout(subscribe,3000);return}
+  merge(s.ok&&s.ok.status);P.ready=true;camAsk();P.why="Connected";store.set("yudx_seen",1);
+  const b=await req("server.database.get_item",{namespace:"yudx_touch",key:"bays"});if(b.ok&&b.ok.value)P.bays=b.ok.value;
+  loadFiles();draw()}
+/* Long macros answer late, so silence is not an error: real errors arrive as alerts too. */
+async function run(script,say){const r=await req("printer.gcode.script",{script},4000);if(r.error)toast(clean(r.error),1);else if(say)toast(say);return!r.error}
+const clean=t=>{t=String(t).replace(/^!!\s*/,"");const m=t.match(/"message":\s*"([^"]+)/);return m?m[1]:t};
+function heard(t){if(/^!!/.test(t))alertAdd(clean(t),true);else if(/^echo: |^\/\/ (Drying|Filament|Bed leveling)|finished|Door open|is empty|let go/.test(t))alertAdd(t.replace(/^(echo:|\/\/)\s*/,""),false)}
+function alertAdd(text,bad){const last=P.alerts[0];if(last&&last.text===text&&Date.now()-last.at<6e5)return;P.alerts.unshift({text,bad,at:Date.now(),seen:scr==="al"});P.alerts.length=Math.min(P.alerts.length,40);soon()}
+
+/* ---------- one tidy picture of the printer ---------- */
+function state(){const s=P.st,g=n=>s["gcode_macro "+n]||{},y=g("_VNTC"),set=(s.configfile||{}).settings||{};
+  const n=y.tool_count||0,cur=g("_TOOL").current??-1,ps=s.print_stats||{},th=s.toolhead||{},gm=s.gcode_move||{},ch=s["heater_generic chamber"]||{},dr=s["heater_generic dryer"]||{},d=g("_DRYER"),air=g("_AIR");
+  const tools=[];for(let i=0;i<n;i++){const e="extruder"+(i||""),h=s[e]||{},v=g("_VARS_T"+i);tools.push({i,e,t:h.temperature,tg:h.target||0,hot:!!h.can_extrude,max:((set[e]||{}).max_temp||270)-5,bay:v.bay,manual:!!v.manual_feed,rack:!!v.rack_drive,use:i===cur})}
+  const bays=[];for(let b=1;b<=(y.rack_bays||0);b++){const sw="filament_switch_sensor bay"+b in s,m=P.bays[b]||{},known=!!P.bays[b],f=s["filament_switch_sensor bay"+b]||{};bays.push({b,sw,known,type:m.type||"PLA",color:m.color||"#8a9299",in:"filament_detected"in f?f.filament_detected:true,st:((s.save_variables||{}).variables||{})["bay"+b+"_state"]||"",dry:(y.dryer_bays||[]).includes(b),tool:tools.find(t=>t.bay===b)})}
+  const act=["printing","paused"].includes(ps.state),pr=(s.virtual_sdcard||{}).progress||0,inf=ps.info||{};
+  let left=null;const est=P.meta&&P.meta.name===ps.filename&&P.meta.est;
+  if(act&&est)left=Math.max(0,est*(1-pr)/60/(gm.speed_factor||1));else if(act&&pr>.02)left=ps.print_duration*(1/pr-1)/60;
+  const min=Math.max(air.filter_minutes||0,((s.save_variables||{}).variables||{}).filter_minutes||0);
+  return{tpu:s["gcode_macro _TPU"]&&g("_VARS_T5").rack_drive?{run:g("_TPU").run||"idle",fed:+(((s.save_variables||{}).variables||{}).t5_fed||0),len:g("_VARS_T5").load_length,stop:g("_VARS_T5").cold_stop,slow:g("_VARS_T5").purge_speed||.5}:null,load:Object.assign({stage:"idle",tool:-1},g("_LOAD")),swap:Object.assign({stage:"idle",tool:-1},g("_SWAP")),power:s["gcode_macro _POWER"],hasTouch:!!((s.configfile||{}).settings||{}).vntc_touch,canCam:!!s["gcode_macro VNTC_LAYER"],canRefill:!!s["gcode_macro _REFILL"]&&n>1&&!!s["filament_switch_sensor bay1"],sv:(s.save_variables||{}).variables||{},set,hasCh:!!s["heater_generic chamber"],hasDry:!!s["heater_generic dryer"],hasFil:!!s["fan_generic filter_fan"],note:(g("_AIR_NOTE").note||"").split(":")[0],y,cur,tools,bays,act,paused:ps.state==="paused",phase:ps.state||"standby",file:(ps.filename||"").split("/").pop().replace(/\.gcode$/,""),raw:ps.filename,pr,left,layer:inf.current_layer,layers:inf.total_layer,msg:(s.display_status||{}).message||"",
+    bed:s.heater_bed||{},cham:ch,dry:Object.assign({},d,{t:dr.temperature,rh:(s["sht3x dryer"]||{}).humidity}),air:air.mode||(ch.target>0?"HEAT":"OFF"),fan:Math.round(((s.fan||{}).speed||0)*100),speed:Math.round((gm.speed_factor||1)*100),
+    homed:th.homed_axes||"",pos:gm.gcode_position||[],door:(s["gcode_button door"]||{}).state,light:(s["output_pin chamber_light"]||{}).value>0,mesh:s.bed_mesh||{},every:!(((s.save_variables||{}).variables||{}).level_every_print===0),
+    leveling:!!g("_LEVELING").running&&(s.idle_timeout||{}).state==="Printing",zo:cur>=0?((gm.homing_origin||[])[2]||0)-(g("_VARS_T"+cur).offset_z||0):null,fUse:min/60,fLife:y.filter_life_hours||400,bedMax:((set.heater_bed||{}).max_temp||120)-10}}
+
+/* ---------- menus ---------- */
+let scr="home",tab="move",bay=2,mm=10,S=null;
+for(const[k,t]of[["home","Home"],["ctl","Control"],["fil","Filament"],["set","Settings"],["al","Alerts"]]){const b=el("button");b.append(icon(k),el("span","",t));b.dataset.s=k;b.onclick=()=>go(k);if(k==="al"){const x=el("i","");x.id="nBad";x.hidden=true;x.style.fontStyle="normal";b.append(x)}$("#nav").append(b)}
+function go(k,t){scr=k;if(t)tab=t;if(k==="al")P.alerts.forEach(a=>a.seen=true);draw()}
+function seg(box,items,fn){box=$(box);for(const[v,t]of items){const b=el("button","",t);b.dataset.v=v;b.onclick=()=>fn(v,b);box.append(b)}}
+const mark=(box,v)=>$$(box+" button").forEach(b=>b.classList.toggle("on",b.dataset.v===String(v)));
+seg("#tabs",[["move","Move"],["tools","Tools"],["air","Chamber"],["cal","Calibrate"]],v=>go("ctl",v));
+seg("#step",[[1,"1"],[10,"10"],[50,"50 mm"]],v=>{mm=v;draw()});
+seg("#speed",[[50,"Silent"],[100,"Normal"],[124,"Sport"],[166,"Max"]],v=>run("M220 S"+v,"Speed "+v+"%"));
+
+/* ---------- drawing ---------- */
+let queued;const soon=()=>{if(!queued)queued=setTimeout(()=>{queued=0;draw()},200)};
+const T=(id,t)=>{const e=$(id);if(e.textContent!==t)e.textContent=t},show=(id,v)=>{$(id).hidden=!v};
+function chip(id,name,h){const e=$(id);e.replaceChildren(el("small","",name),el("b","",P.ready?deg(h.temperature):"--"));if(h.target>0)e.append(el("small","","/ "+Math.round(h.target)));e.classList.toggle("hot",h.target>0&&h.target-h.temperature>3)}
+function draw(){S=state();const s=S,ok=P.ready,run_=s.act,cur=s.tools[s.cur];
+  $$("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.s===scr));$$(".scr").forEach(e=>e.classList.toggle("on",e.id==="s-"+scr));
+  const un=P.alerts.filter(a=>!a.seen).length;show("#nBad",un);T("#nBad",String(un));
+  chip("#cNoz",cur?"T"+cur.i:"Nozzle",cur?{temperature:cur.t,target:cur.tg}:{temperature:(s.tools[0]||{}).t,target:0});chip("#cBed","Bed",s.bed);chip("#cCha","Chamber",s.cham);show("#cCha",s.hasCh||!ok);if(ok&&!s.hasCh&&tab==="air")tab="move";$("#tabs [data-v=air]").hidden=ok&&!s.hasCh;show("#dryC",s.hasDry||!ok);
+  $("#conn").className=ok?"up":"";T("#connT",DEMO?(alone?"Pretend printer":"Simulated printer"):ok?(s.leveling?"Leveling":s.paused?"Paused":run_?"Printing":"Ready"):P.why);
+  if(scr==="home")home(s,ok);if(scr==="ctl")ctl(s,ok);if(scr==="fil")fil(s,ok);if(scr==="al")als();if($("#bS").classList.contains("on"))bayInfo(s,ok);if($("#tS").classList.contains("on"))tpuInfo(s,ok);rest(s,ok);if(scr==="set"){power(s,ok);camSet(s,ok)}
+  T("#ver",ok?"VNTC I, "+s.tools.length+" tools, "+s.bays.length+" spool bays":P.why)}
+function home(s,ok){show("#job",s.act);show("#spd",s.act);show("#bFiles",!s.act);show("#tiles",true);
+  if(s.act){T("#jPct",Math.round(s.pr*100)+"%");T("#jLeft",s.left==null?"":time(s.left)+" left");$("#jBar").style.width=s.pr*100+"%";T("#jName",s.file);T("#jInfo",s.paused?"Paused":[s.layer!=null&&s.layers?"Layer "+s.layer+" of "+s.layers:"",s.msg,s.note].filter(Boolean).join(", "));T("#bPause",s.paused?"Resume":"Pause");$("#bPause").classList.toggle("go",s.paused);mark("#speed",s.speed);
+    if((P.meta||{}).name!==s.raw)getMeta(s.raw)}
+  const lack=need(s);$("#bFiles").disabled=!ok;T("#bFiles",lack.length?"Finish the setup":"Print files");
+  const box=$("#tiles");if(!box.childElementCount)for(let i=0;i<4;i++){const b=el("button","tile");b.append(el("span"),el("b"),el("span"));box.append(b)}
+  const c=s.tools[s.cur],d=s.dry,rows=[["Nozzle",c?deg(c.t):"--",c?"T"+c.i+(c.tg?", target "+deg(c.tg):", off"):"No tool mounted",()=>c?askTemp("tool",c.i):go("ctl","tools")],["Bed",deg(s.bed.temperature),s.bed.target?"Target "+deg(s.bed.target):"Off",()=>askTemp("bed")],["Chamber",deg(s.cham.temperature),s.hasFil||!ok?{HEAT:"Heating, filtered",COOL:"Cooling, exhaust",FILTER:"Filtering",OFF:"Air off"}[s.air]:s.cham.target?"Target "+deg(s.cham.target):"Not heated",()=>go("ctl","air")],["Dryer",d.rh==null?"--":Math.round(d.rh)+"% RH",d.active?deg(d.t)+", "+time(d.minutes_left)+" left":"Off",()=>go("fil")]];
+  rows.forEach((r,i)=>{const b=box.children[i];r.slice(0,3).forEach((t,j)=>{if(b.children[j].textContent!==t)b.children[j].textContent=t});b.onclick=r[3];b.disabled=!ok;b.hidden=s.act&&i<2&&(s.hasCh||s.hasDry)||ok&&(i===2&&!s.hasCh||i===3&&!s.hasDry)});
+  picture(s);show("#camB",!!camU()||DEMO);$("#cam").hidden=!camOn;if(!camOn)$("#hero").classList.remove("big");T("#camB",camOn?"Printer view":"Camera");
+  const w=s.act&&!s.paused&&cs.watching;show("#camW",!!w);if(w)T("#camW",cs.learning?"Camera is getting used to this print":cs.score>.5?"Something looks odd":"Watching this print")}
+let camOn=false,camN=0;const camU=()=>cfg.cam||(DEMO?"":"/webcam/?action=stream"),kiosk=/[?&]kiosk/.test(location.search);
+/* The printer's own screen asks for single pictures: a full HD stream would keep the old computer busy. */
+function camShow(){const im=$("#cam"),u=camU(),n=++camN;if(!camOn){im.removeAttribute("src");return}if(DEMO){im.src=Sim.photo();return}if(!kiosk||!/action=stream/.test(u)){im.src=u;return}
+  const next=()=>{if(n!==camN||!camOn)return;const t=new Image();t.onload=()=>{if(n===camN){im.src=t.src;setTimeout(next,700)}};t.onerror=()=>{if(n===camN)camOff()};t.src=u.replace("stream","snapshot")+"&t="+Date.now()};next()}
+function camOff(){camOn=false;camShow();toast("No camera picture",1);draw()}
+$("#camB").onclick=()=>{camOn=!camOn;camShow();draw()};$("#cam").onerror=()=>{if(camOn)camOff()};$("#cam").onclick=()=>$("#hero").classList.toggle("big");
+/* the camera helper on the computer (install/camera.sh) */
+let cs={},aAt=0;const helper=(method,ms)=>req("server.extensions.request",{agent:"vntc-camera",method},ms);
+async function camAsk(){if(!P.ready)return;const r=await helper("status",5000);cs=r.ok||{missing:true};if(cs.alert&&cs.alert.at!==aAt){aAt=cs.alert.at;warn(cs.alert)}else if(!cs.alert&&isOn("#aS"))shut();soon()}
+setInterval(camAsk,3000);
+async function warn(a){const t=a.paused?"Print paused: it looks as if it failed":a.level===2?"This print looks as if it failed":"Look at the print: something seems odd";alertAdd(t,true);
+  T("#aT",t);T("#aI",a.paused?"The heaters stay on. Look at the print, then decide.":"It is still printing.");T("#aY",a.paused?"It is fine, continue":"It is fine");const p=await helper("picture");$("#aP").hidden=!(p.ok&&p.ok.jpeg);if(p.ok&&p.ok.jpeg)$("#aP").src=(DEMO?"":"data:image/jpeg;base64,")+p.ok.jpeg;shut();open_("#aS")}
+$("#aY").onclick=async()=>{const go_=cs.alert&&cs.alert.paused&&S.paused;shut();const r=await helper("fine");if(r.ok)cs=r.ok;if(go_)run("RESUME","Resuming")};
+$("#aN").onclick=()=>ask("Stop this print?","It can't be continued afterwards.","Stop",()=>run("CANCEL_PRINT","Stopping"),true);
+$("#cmT").onclick=()=>{Sim.alert={level:2,paused:P.st.print_stats.state==="printing",at:Date.now()};if(Sim.alert.paused)Sim.line("PAUSE");camAsk()};
+for(const[id,k]of[["#kTl","TIMELAPSE"],["#kWa","WATCH"]])$(id).onchange=e=>run("CAMERA_SET "+k+"="+e.target.value,"Saved");
+function camSet(s,ok){for(const[id,k,d]of[["#kTl","timelapse",1],["#kWa","cam_watch",2]]){const e=$(id);if(document.activeElement!==e)e.value=String(s.sv[k]??d);e.disabled=!ok||!s.canCam}show("#cmT",DEMO);
+  T("#cmI",cs.camera===undefined&&!cs.missing?"":cs.missing?"Not set up yet. Plug in the camera, then run install/camera.sh once.":!cs.camera?"No camera found. Check its USB plug.":cs.problem?"Not watching this print: "+cs.problem+".":"Pictures stay on this computer. Smooth moves the head aside at every layer.")}
+let vids=null;async function videos(){const d=await dirOf("Timelapse");vids=d?d.files.filter(f=>/\.mp4$/.test(f.filename)).sort((a,b)=>b.modified-a.modified):[];if(isOn("#fS"))files()}
+const vUrl=n=>(cfg.host?"http://"+cfg.host.replace(/^\w+:\/\/|\/.*$/g,"").replace(/^([^:]+)$/,"$1:7125"):"")+"/server/files/gcodes/Timelapse/"+encodeURIComponent(n);
+function play(f){const n=f.filename,v=$("#vV");T("#vT",n.replace(/\.mp4$/,""));v.src=DEMO?"":vUrl(n);$("#vL").href=DEMO?"#":vUrl(n);$("#vL").hidden=kiosk||DEMO;const end=()=>{v.pause();v.removeAttribute("src");v.load();shut();open_("#fS")};$("#vX").onclick=end;
+  $("#vD").onclick=()=>{v.pause();ask("Delete this video?",n.replace(/\.mp4$/,""),"Delete",async()=>{const r=await req("server.files.delete_file",{path:"gcodes/Timelapse/"+n});if(r.error)toast(clean(r.error),1);from="vid";open_("#fS");videos()},true)};shut();open_("#vS")}
+/* The printer itself: rack and dryer on top, tools in their docks, the mounted tool over the print. */
+const esc=t=>String(t).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";"),col=c=>/^#[0-9a-f]{6}$/i.test(c)?c:"#8a9299";
+function spool(x,y,r,b){return`<g opacity="${b.in?1:.28}"><circle cx="${x}" cy="${y}" r="${r}" fill="#454d55"/><circle cx="${x}" cy="${y}" r="${r*.84}" fill="${b.in?col(b.color):"#262d33"}"/><circle cx="${x}" cy="${y}" r="${r*.6}" fill="none" stroke="#0004" stroke-width="1.5"/><circle cx="${x}" cy="${y}" r="${r*.34}" fill="#454d55"/><circle cx="${x}" cy="${y}" r="${r*.16}" fill="#0f1316"/></g>`}
+let picSig="";
+function picture(s){const n=s.tools.length||5,heat=s.cham.target>0,sig=JSON.stringify([s.hasCh,s.hasFil,s.tools.map(t=>[t.i,t.use,t.hot]),s.bays,heat,s.act,Math.round(s.pr*50),s.dry.active,s.air,s.light]);if(sig===picSig)return;picSig=sig;
+  const dryN=s.bays.filter(b=>b.dry).length,colr=t=>{const b=s.bays.find(b=>b.b===t.bay);return b&&b.in?col(b.color):"#5a636b"};
+  const tool=(x,y,t,k=1)=>`<g transform="translate(${x} ${y}) scale(${k})"><rect x="-15" y="0" width="30" height="34" rx="5" fill="#cfd6dc"/><rect x="-15" y="9" width="30" height="7" fill="${colr(t)}"/><path d="M-6 34h12l-4 9h-4z" fill="${t.hot?"#f0a63a":"#7b858e"}"/><text y="30" text-anchor="middle" font-size="12" font-weight="700" fill="#15191d">T${t.i}</text></g>`;
+  const cur=s.tools.find(t=>t.use),W=360/(s.bays.length||8),ph=s.act?6+s.pr*62:0;
+  $("#pic").innerHTML=`<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="${heat?"#3b2413":s.light?"#26313a":"#1a2127"}"/><stop offset="1" stop-color="${heat?"#24170d":"#11161a"}"/></linearGradient></defs>
+  <rect x="34" y="10" width="372" height="76" rx="10" fill="#1d242a" stroke="#3a444d"/>${dryN?`<rect x="${400-W*dryN}" y="16" width="${W*dryN}" height="64" rx="7" fill="${s.dry.active?"#4a3410":"#2a2620"}"/>`:""}
+  ${s.bays.map((b,i)=>spool(40+W*(i+.5),44,19,b)+`<text x="${40+W*(i+.5)}" y="77" text-anchor="middle" font-size="11" fill="#a2adb8">${b.b}</text>`).join("")}
+  <rect x="34" y="92" width="372" height="226" rx="12" fill="#cfd6dc"/><rect x="42" y="100" width="356" height="210" rx="7" fill="url(#g)"/>
+  ${s.tools.map((t,i)=>{const x=42+356*(i+.5)/n;return t.use?`<rect x="${x-14}" y="107" width="28" height="33" rx="5" fill="none" stroke="#5a636b" stroke-dasharray="4 4"/>`:tool(x,106,t)}).join("")}
+  <rect x="42" y="176" width="356" height="9" fill="#7b858e"/>${cur?tool(205,168,cur,1.25):`<rect x="190" y="170" width="30" height="22" rx="4" fill="#7b858e"/>`}
+  ${s.act?`<rect x="165" y="${290-ph}" width="80" height="${ph}" rx="3" fill="${cur?colr(cur):"#8a9299"}"/>`:""}
+  <rect x="82" y="290" width="246" height="8" rx="3" fill="#39434b"/><rect x="92" y="298" width="226" height="5" fill="#232b31"/>
+  ${s.hasFil?`<g transform="translate(346 236)"><rect width="42" height="62" rx="5" fill="${s.air==="OFF"?"#2a333b":"#1a4a33"}" stroke="${s.air==="OFF"?"#4a555e":"#1fcf6a"}"/>${[0,1,2,3].map(i=>`<path d="M7 ${13+i*11}q7-7 14 0t14 0" fill="none" stroke="${s.air==="OFF"?"#5f6b75":"#1fcf6a"}" stroke-width="2.5"/>`).join("")}<text x="21" y="58" text-anchor="middle" font-size="10" fill="#cfd6dc">HEPA</text></g>`:""}`}
+function ctl(s,ok){const cal_=!["move","tools","air"].includes(tab);mark("#tabs",cal_?"cal":tab);$$(".pane").forEach(p=>p.classList.toggle("on",p.id==="p-"+(STEPS[tab]?"step":tab)));
+  const free=ok&&!s.act&&!s.leveling;
+  if(tab==="move"){mark("#step",mm);const h=s.homed.length===3;$$("#pad button").forEach(b=>b.disabled=!free||!(h||b.dataset.home));T("#pos",s.act?"Pause or finish the print to move by hand.":!h?"Home the printer first. Keep the bed clear.":`X ${s.pos[0]?.toFixed(1)}  Y ${s.pos[1]?.toFixed(1)}  Z ${s.pos[2]?.toFixed(2)}`);if(document.activeElement!==$("#fan"))$("#fan").value=s.fan;T("#fanV",$("#fan").value+"%");$("#fan").disabled=!ok;$("#bMot").disabled=!free;show("#bCln",s.y.purge_station);$("#bCln").disabled=!free||s.cur<0||s.paused}
+  if(tab==="tools"){const box=$("#tools");box.replaceChildren();if(!s.tools.length)box.append(el("div","empty","Tools appear here when the printer is connected."));
+    s.tools.forEach(t=>{const c=el("div","tool"+(t.use?" use":"")),r=el("div","row"),b=s.bays.find(b=>b.b===t.bay),w=el("span","sw sp");w.style.background=b&&b.in?col(b.color):"transparent";r.append(el("b","","T"+t.i),el("span","mut",t.use?"Mounted":""),w);
+      const h=el("button","b num",t.tg?"Set to "+deg(t.tg):"Heat");h.onclick=()=>askTemp("tool",t.i);const p=el("button","b"+(t.use?"":" go"),t.use?"Park":"Pick up");p.disabled=!free;p.onclick=()=>pick(t);h.disabled=!ok;
+      c.append(r,el("span","t",deg(t.t)),el("span","mut",b?"Bay "+b.b+", "+(b.in?b.type:"empty"):"No bay"),h,p);box.append(c)})}
+  if(tab==="air"){const A=[["HEAT","Heat","Closed and filtered. For ABS, ASA, PC."],["COOL","Cool","Air goes outside through the filter. For PLA."],["FILTER","Filter","Full filtering, air stays inside."],["OFF","Off","Fan stopped."]],box=$("#modes");if(!box.childElementCount||box.dataset.f!==String(s.hasFil)){box.replaceChildren();box.dataset.f=s.hasFil}if(!s.hasFil){A.splice(1,2);A[0][2]="For ABS, ASA, PC. Keep the doors closed, and air the room: there is no filter.";A[1][2]="Not heated. Open the doors for PLA."}if(!box.childElementCount)for(const[k,t,d]of A){const b=el("button","mode");b.append(el("b","",t),el("span","",d));b.dataset.v=k;b.onclick=()=>k==="HEAT"?askTemp("chamber"):run((k==="OFF"?"CHAMBER_OFF\n":S.cham.target>0?"M141 S0\n":"")+(S.hasFil?"AIR_MODE MODE="+k:""),S.hasFil?"Air: "+t.toLowerCase():"Chamber off");box.append(b)}
+    mark("#modes",s.air);$$("#modes button").forEach(b=>b.disabled=!ok);const c=$("#aCha");c.replaceChildren(el("span","","Chamber"),el("b","",deg(s.cham.temperature)),el("span","",s.cham.target?"Target "+deg(s.cham.target)+", tap to change":"Not heated, tap to heat"));c.onclick=()=>askTemp("chamber");c.disabled=!ok;
+    show("#flC",s.hasFil||!ok);T("#door",s.door==="RELEASED"?"The door is open.":"");const u=clamp(s.fUse/s.fLife,0,1);T("#flT",u>=1?"Replace now":Math.round(s.fLife-s.fUse)+" h left");$("#flB").style.width=(1-u)*100+"%";$("#flB").style.background=u>.9?"var(--warn)":"";$("#bLight").classList.toggle("on",s.light);$("#bLight").disabled=$("#flR").disabled=!ok}
+  if(tab==="cal")calHome(s,ok);if(STEPS[tab])step(s,free);
+  if(tab==="belt")belt(s,free);
+  if(tab==="level"){mesh(s.mesh);$("#bLev").disabled=!free;T("#bLev",s.leveling?"Leveling…":"Level the bed now");T("#bEvery",s.every?"Before every print: on":"Before every print: off");$("#bEvery").classList.toggle("on",s.every);$("#bEvery").disabled=!ok;T("#zo",s.zo==null?"No tool":(s.zo>0?"+":"")+s.zo.toFixed(2)+" mm");$$("[data-z]").forEach(b=>{b.disabled=!ok||s.zo==null||s.homed.length<3;b.hidden=s.act&&Math.abs(b.dataset.z)>.1});$("#zSave").disabled=!free||!s.zo}}
+/* First-run setup and calibration. Each step: what to do, which tool, and its buttons. The printer
+   itself refuses to home or print until the required steps are done; this page only guides. */
+const each=(s,f,from=0)=>s.tools.length>0&&s.tools.every(t=>t.i<from||f(t.i,t));
+const CALS=[["check","Safety checks",1,s=>s.sv.ok_motors&&s.sv.ok_switches&&s.sv.ok_bed&&each(s,i=>s.sv["ok_t"+i])&&(!s.hasCh||s.sv.ok_chamber)&&(!s.hasDry||s.sv.ok_dryer)],
+ ["belt","Belts",0,s=>s.sv.ok_belts],["heat","Heater tuning",1,s=>s.sv.pid_heater_bed&&each(s,(i,t)=>s.sv["pid_"+t.e])],["dock","Tool docks",1,s=>s.y.docks_calibrated],
+ ["height","Nozzle height",1,s=>s.sv.ok_height&&each(s,i=>s.sv[`t${i}_offset_z`]!=null,1)],["level","Bed leveling",0,s=>(s.mesh.probed_matrix||[]).some(r=>r.length)],["ext","Extruder",1,s=>s.sv.rotation_distance!=null],
+ ["offs","Tool offsets",1,s=>each(s,i=>s.sv[`t${i}_offset_x`]!=null,1)],["pa","Pressure",0,s=>each(s,i=>s.sv[`t${i}_pressure_advance`]!=null)],["vib","Vibration",0,s=>s.sv.shaper_x>0||(s.set.input_shaper||{}).shaper_freq_x>0]];
+const need=s=>P.ready&&s.y.setup_required?CALS.filter(c=>c[2]&&!c[3](s)):[];
+function calHome(s,ok){const lack=need(s),next=CALS.find(c=>!c[3](s)&&(c[2]||!lack.length||c[0]==="belt"&&s.sv.ok_motors&&s.sv.ok_switches&&lack[0][0]!=="check"));show("#cDemo",DEMO);
+  T("#cMsg",!ok?"Connect the printer first.":lack.length?`First start: ${lack.length} required step${lack.length>1?"s":""} left. Printing unlocks after the last one.`:"All required steps are done. Redo any step here.");
+  $("#cals").replaceChildren(...CALS.map(([k,n,r,f],i)=>{const d=f(s),e=el("button","cal"+(d?" ok":"")+(next&&next[0]===k?" next":""));e.append(el("b","",i+1+". "+n),el("span","",d?"Done":k==="level"?"Runs before every print":r?"Required":"Recommended"));e.disabled=!ok;e.onclick=()=>{sub_=null;go("ctl",k)};return e}))}
+$("#cDemo").onclick=()=>{const v=P.st.save_variables.variables;for(const k in v)if(!/^bay|^level/.test(k))delete v[k];const y=P.st["gcode_macro _VNTC"];y.setup_required=true;y.docks_calibrated=false;P.st.toolhead.homed_axes="";P.st["gcode_macro _TOOL"].current=-1;Sim.line("CANCEL_PRINT");draw()};
+$("#stX").onclick=()=>go("ctl","cal");
+let sub_=null,jog=1,vals={},sw=null,buzzed={};
+const B=(t,fn,o={})=>{const b=el("button","b"+(o.go?" go":""),t);b.onclick=fn;b.disabled=!!o.off;return b};
+const two=(...a)=>{const d=el("div","two");d.append(...a);return d};
+const stepper=(name,k,d,lo,hi,by=1,unit="")=>{if(vals[k]==null)vals[k]=d;const w=el("div"),r=el("div","stp"),mv=q=>()=>{vals[k]=+clamp(vals[k]+q,lo,hi).toFixed(2);draw()};r.append(B("\u2212",mv(-by)),el("b","num",(lo<0&&vals[k]>0?"+":"")+vals[k]+unit),B("+",mv(by)));w.append(el("div","mut",name),r);return w};
+const move=(a,d,f=600)=>run(`SAVE_GCODE_STATE NAME=touch\nG91\nG1 ${a}${d} F${f}\nRESTORE_GCODE_STATE NAME=touch`);
+const toolOpts=(s,from=0)=>s.tools.filter(t=>t.i>=from).map(t=>["T"+t.i,"T"+t.i]);
+const temp=t=>tempFor(t),bedFor=t=>({PLA:60,PETG:75,TPU:50}[(S.bays.find(b=>b.b===t.bay)||{}).type]||70);
+const STEPS={
+check:(s,free)=>{const O=[["m","Motors"],["s","Switches"],["h","Heaters"]],o=sub_||"m";
+  if(o==="m"){const m=Object.keys(s.set).filter(k=>/^stepper_[xyz]\d?$/.test(k)).concat("extruder"),nm=k=>k==="extruder"?"Extruder":k==="stepper_x"?"X (back left)":k==="stepper_y"?"Y (back right)":k.slice(8).toUpperCase();
+    return{O,on:o,steps:["Take every tool off. Hold a hand on the power switch.","Push the head to the middle, about 10 cm above the bed.","Tap each motor. Only that motor may move, a few times back and forth.","A lift motor (Z) must go up first, then down."],b:[...m.reduce((a,k,i)=>{const x=B((buzzed[k]?"\u2713 ":"")+nm(k),()=>{buzzed[k]=1;run("STEPPER_BUZZ STEPPER="+k);draw()},{off:!free});i%2?a[a.length-1].append(x):a.push(two(x));return a},[]),B("All motors are right",()=>run("SETUP_DONE STEP=motors","Saved").then(()=>{sub_="s";draw()}),{go:1,off:!free||m.some(k=>!buzzed[k])})],done:s.sv.ok_motors}}
+  if(o==="s")return{O,on:o,steps:["Nothing pressed: every switch must say open.","Push the head all the way right. X must say pressed.","Push it all the way to the back. Y must say pressed.","Press the bed switch under the fan duct with a finger. Z must say pressed.","Hold a hand on the power switch at the first homing."],b:[...Object.entries(sw||{}).map(([k,v])=>{const r=el("div","li");r.append(el("span","n",k.toUpperCase()),el("b","",/^open$/i.test(v)?"open":"pressed"));return r}),B("All switches are right",()=>run("SETUP_DONE STEP=switches","Saved").then(()=>{sub_="h";draw()}),{go:1,off:!free||!sw})],done:s.sv.ok_switches};
+  const L=[["heater_bed","Bed","ok_bed",s.bed.temperature],...s.tools.map(t=>[t.e,"T"+t.i,"ok_t"+t.i,t.t]),...(s.hasCh?[["heater_generic chamber","Chamber","ok_chamber",s.cham.temperature]]:[]),...(s.hasDry?[["heater_generic dryer","Dryer","ok_dryer",s.dry.t]]:[])];
+  return{O,on:o,steps:["Cold printer: every number must be close to the room's temperature.","Tap one heater. It warms to 40\u00b0 and turns off again.","The printer stops by itself if the wrong sensor gets warm."],b:L.map(([h,n,k,v])=>B(`${s.sv[k]?"\u2713 ":""}${n} ${deg(v)}`,()=>run(`SETUP_HEAT HEATER="${h}"`,"Warming "+n),{off:!free})),done:L.every(l=>s.sv[l[2]])}},
+heat:(s,free)=>({steps:["Clear the bed. Nobody touches the printer: nozzles reach 230\u00b0.","The printer heats each part several times and saves the result. Allow about 10 minutes for each heater.","It restarts at the end. Home it again afterwards."],b:[B("Tune everything",()=>ask("Tune all heaters?","The bed and every nozzle get hot. Stay nearby.","Start",()=>run("CAL_PID HEATER=all","Tuning")),{go:1,off:!free}),B("Bed only",()=>run("CAL_PID HEATER=heater_bed","Tuning"),{off:!free}),...s.tools.map(t=>B((s.sv["pid_"+t.e]?"\u2713 ":"")+"T"+t.i+" only",()=>run("CAL_PID HEATER="+t.e,"Tuning"),{off:!free}))]}),
+dock:(s,free)=>{const O=toolOpts(s),[dkA,dk_]=s.y.dock_direction||"Y-",dkS=dk_==="+"?1:-1,t=s.tools[+(sub_||"T0").slice(1)]||{};return{O,on:"T"+t.i,tick:i=>s.sv[`t${i}_dock_x`]!=null,steps:["Cold printer, all tools in their docks, head empty, no filament in the head.","Go to the dock. The head stops in front of it and opens the gears.","Jog sideways until the head lines up. Then jog in slowly until it sits on the tool without pushing it.","Save. The head backs out and closes the gears."],b:[B("Go to dock T"+t.i,()=>ask("Go to dock T"+t.i+"?","The head must be empty. Keep a hand on the power switch.","Go",()=>run("CAL_DOCK_GO TOOL="+t.i,"Moving")),{go:1,off:!free}),(()=>{const w=two(...[.1,1,10].map(v=>{const b=B(v+" mm",()=>{jog=v;draw()});b.classList.toggle("on",jog===v);return b}));w.style.gridTemplateColumns="repeat(3,1fr)";return w})(),two(B("Left",()=>move("X",-jog),{off:!free}),B("Right",()=>move("X",jog),{off:!free})),two(B("Out",()=>move(dkA,-dkS*jog),{off:!free}),B("In",()=>move(dkA,dkS*jog),{off:!free})),two(B("Back out",()=>run("CAL_DOCK_LEAVE"),{off:!free}),B("Save dock T"+t.i,()=>run("CAL_DOCK_SAVE","Saved"),{off:!free}))]}},
+height:(s,free)=>{const O=toolOpts(s),t=s.tools[+(sub_||"T0").slice(1)]||{},go_=s.cur===t.i;return{O,on:"T"+t.i,tick:i=>i?s.sv[`t${i}_offset_z`]!=null:s.sv.ok_height,steps:["Do T0 first. It is the reference.","Lay a sheet of paper in the middle of the bed. Go to the bed: the nozzle heats and stops above it.","Lower it until the paper just drags. Use small steps near the bed.",t.i?"Save.":"Save. The printer restarts, so home it again."],b:[B("Go to the bed with T"+t.i,()=>run(`CAL_HEIGHT_GO TOOL=${t.i} TEMP=${temp(t)}`,"Heating T"+t.i),{go:1,off:!free}),two(B("Down 1",()=>move("Z",-1,300),{off:!free||!go_}),B("Up 1",()=>move("Z",1,300),{off:!free||!go_})),two(B("Down 0.1",()=>move("Z",-.1,300),{off:!free||!go_}),B("Up 0.1",()=>move("Z",.1,300),{off:!free||!go_})),two(B("Down 0.02",()=>move("Z",-.02,300),{off:!free||!go_}),B("Up 0.02",()=>move("Z",.02,300),{off:!free||!go_})),B("Save height of T"+t.i,()=>run("CAL_HEIGHT_SAVE","Saving"),{off:!free||!go_}),...(s.hasTouch?[B((each(s,i=>s.sv[`t${i}_touch`]!=null)?"\u2713 ":"")+"Save the nozzle touch, all tools",()=>run("TOUCH_SAVE","Touching with every tool"),{off:!free||need(s).length>0})]:[])]}},
+ext:(s,free)=>{const t=s.tools[0]||{};return{steps:["Load filament into T0.","Mark the filament 120 mm above the point where it enters the head.","Push 100 mm. This takes about a minute.","Measure from the entry to your mark. 20 mm is perfect. Enter what you see."],b:[B("Push 100 mm",()=>run("CAL_EXTRUDE TEMP="+temp(t),"Heating T0"),{go:1,off:!free}),stepper("Left to the mark","left",20,1,60,.5," mm"),B("Save",()=>run("CAL_EXTRUDE_SAVE LEFT="+vals.left,"Saved"),{off:!free})]}},
+offs:(s,free)=>{const O=toolOpts(s,1),t=s.tools[+(sub_||"T1").slice(1)]||{};return{O,on:"T"+t.i,tick:i=>s.sv[`t${i}_offset_x`]!=null,steps:["Load filament into T0 and T"+t.i+", best in two colors.","Print the test: two rows of lines face each other. The longest line is the middle, 0.","Find the pair that lines up best. Count lines from the middle: right and back are plus, left and front are minus.","Save, then print it once more. Both must be 0."],b:[B("Print the test",()=>ask("Print the offset test?","Clear the bed. Both nozzles heat up.","Print",()=>run(`CAL_OFFSET TOOL=${t.i} TEMP=${temp(t)} BED=${bedFor(t)}`,"Printing")),{go:1,off:!free}),stepper("Best pair, left to right","ox",0,-10,10),stepper("Best pair, front to back","oy",0,-10,10),B("Save T"+t.i,()=>run(`CAL_OFFSET_SAVE TOOL=${t.i} X=${vals.ox} Y=${vals.oy}`,"Saved").then(()=>{vals.ox=vals.oy=0;draw()}),{off:!free})]}},
+pa:(s,free)=>{const O=toolOpts(s),t=s.tools[+(sub_||"T0").slice(1)]||{};return{O,on:"T"+t.i,tick:i=>s.sv[`t${i}_pressure_advance`]!=null,steps:["Load T"+t.i+" and print the test: 17 lines.","Each line is slow, fast, slow. Find the one with the most even width where the speed changes.","Count from the front, starting at 0. Every fifth line is longer.","Do it again for a very different filament. For flow, use Calibration, Flow rate in OrcaSlicer."],b:[B("Print the test",()=>ask("Print the pressure test?","Clear the bed first.","Print",()=>run(`CAL_PRESSURE TOOL=${t.i} TEMP=${temp(t)} BED=${bedFor(t)}`,"Printing")),{go:1,off:!free}),stepper("Most even line","pa",8,0,16),B("Save T"+t.i,()=>run(`CAL_PRESSURE_SAVE TOOL=${t.i} LINE=${vals.pa}`,"Saved"),{off:!free})]}},
+vib:(s,free)=>{const acc=!!s.set.resonance_tester,O=[["r","With a ruler"],["a","With a sensor"]],o=sub_||(acc?"a":"r");if(o==="a")return{O,on:o,steps:["Needs an ADXL345 sensor on the head. It is optional.",acc?"Clear the bed. The printer shakes loudly for a few minutes.":"Wire it, then switch on accelerometer.cfg in printer.cfg.","The result is saved and the printer restarts."],b:[B("Measure",()=>run("CAL_VIBRATION_AUTO","Measuring"),{go:1,off:!free||!acc})]};
+  const f=a=>vals["n"+a]&&vals["d"+a]?Math.round(1000*vals["n"+a]/vals["d"+a])/10:0;return{O,on:o,steps:["Slice ringing_tower.stl from Klipper's docs/prints folder: 100 mm/s outer walls, 0.2 mm layers, no speed-up for small walls.","Tap Prepare, then print it.","On the side marked X, measure the distance over several ripples. Then the side marked Y.","Enter ripples and distance."],b:[B("Prepare",()=>run("CAL_VIBRATION_PREPARE","Ready to print the tower"),{go:1,off:!free}),two(stepper("X ripples","nx",6,1,20),stepper("X distance","dx",12,2,60,.5)),two(stepper("Y ripples","ny",6,1,20),stepper("Y distance","dy",12,2,60,.5)),B(`Save X ${f("x")} Hz, Y ${f("y")} Hz`,()=>run(`CAL_VIBRATION_SAVE X=${f("x")} Y=${f("y")}`,"Saved"),{off:!free})]}}};
+function step(s,free){const c=CALS.find(c=>c[0]===tab),r=STEPS[tab](s,free),n=CALS.indexOf(c);T("#stT",n+1+". "+c[1]);T("#stD",c[3](s)?"Done":"");
+  show("#stO",!!r.O);$("#stO").replaceChildren(...(r.O||[]).map(([v,t])=>{const b=el("button",v===r.on?"on":"",(r.tick&&r.tick(+v.slice(1))?"\u2713 ":"")+t);b.onclick=()=>{sub_=v;draw()};return b}));
+  const k=r.steps.join("|");if($("#stS").dataset.k!==k){$("#stS").dataset.k=k;$("#stS").replaceChildren(...r.steps.map(t=>el("li","",t)))}$("#stB").replaceChildren(...r.b)}
+setInterval(async()=>{if(scr!=="ctl"||tab!=="check"||sub_!=="s"||!P.ready||S.act)return;const r=await req("printer.query_endstops.status");if(r.ok){sw=r.ok;draw()}},1500);
+/* Belts: 150 mm of free belt, plucked, measured with a phone app. Figures from the Voron tuning guide. */
+let belts="AB";const hz=store.get("yudx_belts",{});
+const BELT={AB:{hz:110,names:["Left","Right"],mv:["Y",-5,5],bk:"\u22125 mm",fw:"+5 mm",how:"Go to the check position.","m":"With a ruler, check 150 mm from the front idler centre to the X/Y idler centre. Adjust and save.",s:"Enter the numbers. Turn the M3 screws on the two front idlers a little (2.5 mm hex key). One affects the other, so alternate, then go there again and recheck."},Z:{hz:140,names:["Front left","Front right","Back left","Back right"],mv:["Z",-5,5],bk:"\u22125 mm",fw:"+5 mm",how:"Go to the check position.",m:"Check 150 mm of free belt from the fixed end to the Z idler centre. Adjust and save.",s:"Enter the numbers. Turn the screws in the four top corners a little (2.5 mm hex key), then go there again and recheck."}};
+seg("#bWhich",[["AB","Front belts"],["Z","Lift belts"]],v=>{belts=v;draw()});
+function belt(s,free){const B=BELT[belts],h=s.homed.length===3;mark("#bWhich",belts);$("#bSteps").replaceChildren(...[B.how,B.m,"Pluck each belt like a guitar string and read the lowest tone in a phone app, such as Spectroid (Android) or Sound Spectrum Analysis (iOS).",B.s].map(t=>el("li","",t)));
+  T("#bBk",B.bk);T("#bFw",B.fw);$("#bGo").disabled=!free;for(const i of["#bBk","#bFw","#bSv"])$(i).disabled=!free||!h;T("#bTg","Target "+B.hz+" Hz");T("#bTone","Play the "+B.hz+" Hz tone");
+  $("#bVals").replaceChildren(...B.names.map(n=>{const k=belts+n,b=el("button","b num",n+(hz[k]?" "+hz[k]:""));b.onclick=()=>{K={fresh:true,s:String(hz[k]||0),max:400,unit:" Hz",f:v=>{hz[k]=v;store.set("yudx_belts",hz);const Q=BELT[belts],q=Q.names.map(n=>hz[belts+n]||0);if(belts==="AB"&&q.every(v=>Math.abs(v-Q.hz)<=5)&&Math.abs(q[0]-q[1])<=3)run("SETUP_DONE STEP=belts");draw()}};T("#kT",n+" belt");T("#kM","");$("#kP").replaceChildren();kv();open_("#kS")};return b}));
+  const v=B.names.map(n=>hz[belts+n]).filter(Boolean),lo=Math.min(...v),hi=Math.max(...v);
+  T("#bSay",v.length<B.names.length?"Tap a belt to enter its tone.":B.names.filter(n=>Math.abs(hz[belts+n]-B.hz)>5).map(n=>n+": "+(hz[belts+n]<B.hz?"tighten":"loosen")).join(". ")||(hi-lo>3?"Close. Now make them equal.":"Good. All belts match."))}
+$("#bGo").onclick=()=>ask("Move to the check position?","The heaters turn off. Keep hands clear until it stops, and don't tap move buttons while a hand is inside.","Move",()=>run("BELT_CHECK BELTS="+belts,"Moving"));
+[["#bBk",1],["#bFw",2]].forEach(([i,j])=>$(i).onclick=()=>{const m=BELT[belts].mv;run(`SAVE_GCODE_STATE NAME=touch\nG91\nG1 ${m[0]}${m[j]} F600\nRESTORE_GCODE_STATE NAME=touch`)});
+$("#bSv").onclick=()=>run("BELT_CHECK_SAVE BELTS="+belts,"Position saved");
+$("#bTone").onclick=()=>{try{const a=new AudioContext(),o=a.createOscillator(),g=a.createGain();o.type="triangle";o.frequency.value=BELT[belts].hz;g.gain.value=.4;o.connect(g).connect(a.destination);o.start();o.stop(a.currentTime+3);o.onended=()=>a.close()}catch(e){toast("This screen has no sound",1)}};
+/* Low is blue, level is grey, high is red; every cell also prints its height. */
+function mesh(m){const M=(m.probed_matrix||[]).filter(r=>r.length),box=$("#mesh");if(!M.length){box.style.gridTemplateColumns="1fr";box.replaceChildren(el("p","empty","No height map yet. Level the bed to make one."));T("#mR","");return}
+  const f=M.flat(),top=Math.max(.05,...f.map(Math.abs));box.style.gridTemplateColumns=`repeat(${M[0].length},1fr)`;
+  box.replaceChildren(...[...M].reverse().flatMap(r=>r.map(v=>{const k=Math.abs(v)/top,a=[56,64,72],z=v<0?[42,120,214]:[214,69,65],c=el("div","",(v>=.005?"+":"")+(Math.abs(v)<.005?"0.00":v.toFixed(2)));c.style.background=`rgb(${a.map((q,i)=>Math.round(q+(z[i]-q)*k))})`;return c})));T("#mR","Range "+(Math.max(...f)-Math.min(...f)).toFixed(2)+" mm")}
+/* Side view of a spool, as it stands in the rack. */
+function side(b){const c=b.in?col(b.color):"#262d33";return`<svg class="sp_" viewBox="0 0 74 78" aria-hidden="true"><rect x="16" y="${b.in?9:29}" width="42" height="${b.in?60:20}" fill="${c}" stroke="#5a656e" stroke-width=".8"/>${b.in?[...Array(9)].map((_,i)=>`<path d="M${20.5+i*4.2} 9v60" stroke="${i%2?"#fff3":"#0004"}" stroke-width="1.6"/>`).join("")+`<rect x="16" y="9" width="42" height="60" fill="url(#sh)"/>`:""}${[8,58].map(x=>`<rect x="${x}" y="2" width="8" height="74" rx="3" fill="${b.in?"#59636c":"#333c44"}"/><rect x="${x+1.5}" y="4" width="2" height="70" rx="1" fill="#fff2"/>`).join("")}<defs><linearGradient id="sh" x2="0" y2="1"><stop stop-color="#0005"/><stop offset=".3" stop-color="#fff3"/><stop offset=".6" stop-color="#0000"/><stop offset="1" stop-color="#0007"/></linearGradient></defs></svg>`}
+/* The tool that can carry on when the spool of t runs out: same material and color, and filament in the tool. */
+const standIn=(s,t)=>{const m=s.bays.find(b=>b.tool===t);return m&&m.known&&s.bays.find(b=>b!==m&&b.known&&b.tool&&b.in&&b.type===m.type&&b.color===m.color&&b.st==="loaded"&&!(s.swap.stage!=="idle"&&s.swap.tool===b.tool.i))};
+let rackSig="";
+function fil(s,ok){const box=$("#rack"),swp=b=>b.tool&&s.swap.stage!=="idle"&&s.swap.tool===b.tool.i,sig=JSON.stringify([s.bays.map(b=>[b,b.tool&&b.tool.use,swp(b)]).map(([b,u,w])=>[b.b,b.type,b.color,b.in,b.dry,b.tool&&b.tool.i,b.tool&&b.tool.hot,u,w,b.st,s.load.stage==="idle"?-1:s.load.tool+s.load.stage]),s.phase,s.dry.active,ok]);
+  if(sig!==rackSig){rackSig=sig;box.style.setProperty("--n",s.bays.length||1);
+  box.replaceChildren(...(s.bays.length?s.bays.map(b=>{const t=b.tool,u=t&&t.use&&b.in,e=el("button","bay"+(u?" use":"")+(u&&s.phase==="printing"?" run":"")+(b.dry?" dry":""));e.style.setProperty("--fc",b.in&&!/^#(151515)$/.test(b.color)?col(b.color):"#a2adb8");e.innerHTML=side(b);
+    e.append(el("b","",b.in?b.type:"Empty"),swp(b)?el("span","pill w","Swapping"):u?el("span","pill","In use"):s.load.stage!=="idle"&&b.tool&&s.load.tool===b.tool.i?el("span","pill w",/soften|pull/.test(s.load.stage)?"Unloading":"Loading"):b.st==="out"?el("span","pill w","Pull out"):b.dry&&s.dry.active&&b.in?el("span","pill w","Drying"):el("small","","Bay "+b.b),el("i","ln"+(t?"":" none")));
+    if(t)e.insertAdjacentHTML("beforeend",`<svg class="nz" viewBox="0 0 26 26" aria-hidden="true"><path d="M6 2h14v10l-4 5v5l-3 3-3-3v-5l-4-5z" fill="${t.hot?"#f0a63a":"#7b858e"}"/></svg>`);
+    e.append(el("small","",t?"T"+t.i:b.dry?"Dryer":"Spare"));e.setAttribute("aria-label",`Bay ${b.b}, ${b.in?b.type:"empty"}${t?", feeds T"+t.i:""}${u?", in use":""}`);e.onclick=()=>{bay=b.b;bayInfo(S,P.ready);open_("#bS")};return e}):[el("div","empty","Spools appear here when the printer is connected.")]))}
+  const u=s.bays.find(b=>b.tool&&b.tool.use),w=s.swap.stage!=="idle";T("#rkS",!ok?"":s.load.stage!=="idle"?`T${s.load.tool} is being ${/soften|pull/.test(s.load.stage)?"unloaded":"loaded"}. Tap its spool to see the next step.`:w?`T${s.swap.tool} is getting new filament. Tap its spool to see the next step.`:u?(u.in?`${u.type} from bay ${u.b} is in the nozzle of T${u.tool.i}`:`The spool of T${u.tool.i} is empty`):"No tool is mounted. Tap a spool to load it.");
+  show("#rfB",s.canRefill);const on=!!s.sv.auto_refill;$("#rfB").setAttribute("aria-checked",on);$("#rfT").classList.toggle("on",on);$("#rfB").disabled=!ok;
+  const pairs=[];for(const b of s.bays)if(b.tool&&b.in){const o=standIn(s,b.tool);if(o&&b.b<o.b&&!pairs.some(p=>p[1]===o.tool.i))pairs.push([b.tool.i,o.tool.i])}
+  show("#rfS",on&&s.canRefill);T("#rfS",pairs.length?pairs.map(p=>`T${p[0]} and T${p[1]}`).join(", ")+" hold the same filament. If one runs out, the other carries on.":"Auto refill needs two tools loaded with the same material and color.");
+  const d=s.dry,db=s.bays.filter(b=>b.dry).map(b=>b.b);T("#dH","Dryer"+(db.length?", bays "+db.join(" and "):""));T("#dS",d.active?time(d.minutes_left)+" left":"Off");T("#dT",deg(d.t)+(d.active?" / "+Math.round(d.target)+"\u00b0":""));T("#dR",d.rh==null?"--":Math.round(d.rh)+"% RH");T("#bDry",d.active?"Stop drying":"Dry filament");$("#bDry").disabled=!ok}
+/* One spool: what it feeds and what can be done with it now. */
+let baySig="";const TIP=" Cut the tip at an angle and straighten the last 10 cm. Push gently and stop when you first feel it stop. If that is too early, twist it gently.";
+function bayInfo(s,ok){const b=s.bays[bay-1];if(!b)return shut();const t=b.tool,w=s.swap,mine=t&&w.stage!=="idle"&&w.tool===t.i,idle=ok&&!s.act&&!s.leveling&&w.stage==="idle",A=[];let I;
+  $("#bSw").style.background=b.in?col(b.color):"transparent";T("#bN",`Bay ${b.b}, ${b.in?b.type:"empty"}`+(t?`, feeds T${t.i}`:""));
+  const edit=["Change material and color",editBay],more=["Push 20 mm more",()=>run("PUSH_MORE","Pushing")];
+  if(mine){const wait=w.pending===t.i?" The print waits for this tool: tap Resume when the swap is done.":s.act?" The print goes on meanwhile.":"";
+    I={heat:`1 of 3. T${t.i} warms up so that the old filament comes out cleanly.`,pull:`2 of 3. ${t.rack?"Open the lever of the rack extruder. ":""}Pull the old filament out at bay ${b.b}, quickly and in one motion. If a firm pull does not move it, wait a little and try again.`+(b.sw?" The next step follows by itself.":" Then tap Done."),change:(b.sw&&!b.in?`3 of 3. Pull out any filament that is left and put the new spool in. Push its filament into bay ${b.b} until it stops in T${t.i}.`+TIP:`3 of 3. Push the new filament in until it stops in T${t.i}.`+TIP+(t.rack?" Close the lever.":"")+" Then tap Done."),warm:`Done. T${t.i} warms up again as soon as the power supply allows it.`}[w.stage]+wait;
+    if(w.stage==="heat")A.push(["Cancel the swap",()=>run("SWAP_CANCEL","Swap canceled")]);if(w.stage==="pull"||w.stage==="change")A.push(["Done",()=>run("SWAP_NEXT"),1,w.stage==="change"&&!b.in]);if(w.stage==="change")A.push(edit)}
+  else if(s.act&&t&&t.use&&!s.paused){I=`Locked: T${t.i} is printing with this spool. You can change any other spool now. For this one, pause the print first.`}
+  else if(s.act&&t&&t.use){I=`The print is paused. To change this filament, T${t.i} goes back to its dock${t.rack?"":", and you pull the filament out there"}. Resume picks it up again.`;A.push(["Swap filament",()=>run(`SWAP_START TOOL=${t.i} TEMP=${tempFor(t)}`,"T"+t.i+" goes to its dock"),1,w.stage!=="idle"||!t.hot]);if(t.hot)A.push(more);A.push(edit)}
+  else if(!t){I=b.dry?"Inside the dryer. No tool is fed from this bay, so you can change the spool at any time.":"Spare bay. No tool is fed from here, so you can change the spool at any time.";A.push(edit)}
+  else if(s.act){I=w.stage!=="idle"?`T${w.tool} is being swapped. Finish that one first.`:`T${t.i} is in its dock, so you can swap this spool while the print goes on. The new color is purged when T${t.i} is used next.`;A.push(["Swap filament",()=>run(`SWAP_START TOOL=${t.i} TEMP=${tempFor(t)}`,"Warming T"+t.i),1,w.stage!=="idle"||s.leveling],edit)}
+  else{const L=s.load,full=b.st==="loaded"&&b.in;
+    if(L.stage!=="idle"&&L.tool===t.i){I=L.stage==="soften"?`1 of 2. T${t.i} warms up in its dock. Its filament comes out only when it is hot.`:L.stage==="pull"?`2 of 2. Pull the filament out at bay ${b.b} now, in one steady pull. If a firm pull does not move it, wait a little and try again.`+(b.sw?" The next step follows by itself.":" Then tap Done.")+" Cut off the thin tip before you use it again.":L.stage==="heat"?`1 of 2. The printer picks up T${t.i} and heats it. Cut the filament tip at an angle and straighten the last 10 cm meanwhile.`:`2 of 2. Push the filament into ${t.rack?"the rack extruder":"bay "+b.b} until you feel the gears pull it. If it stops early, twist it gently.`+(t.i===5&&!t.rack?" From the funnel to the gears it is about 60 cm.":"");
+      if(L.stage==="push")A.push(["The gears pull it",()=>run("LOAD_NEXT","Loading"),1,b.sw&&!b.in],["Cancel",()=>run("LOAD_CANCEL","Canceled")]);if(L.stage==="pull")A.push(["Done",()=>run("UNLOAD_NEXT"),1]);if(L.stage==="pull"||L.stage==="soften")A.push(["Cancel",()=>run("LOAD_CANCEL","Canceled")])}
+    else if(L.stage!=="idle")I=`T${L.tool} is being ${/soften|pull/.test(L.stage)?"unloaded":"loaded"}. Finish that one first.`;
+    else{I=full?`Loaded in T${t.i}.`+(t.use&&t.hot?" If nothing came out of the nozzle, push a little more.":""):b.st==="out"?`T${t.i} let go. Pull the filament out at bay ${b.b} in one smooth pull and cut off its thin tip at an angle. Then you can load a new one.`:b.st==="rest"?`The spool ran out, and the end is still in T${t.i}. Unload it first.`:t.rack&&s.tpu?"Tap Feed by hand to bring the filament to T5 while it is cold. Load does it in one go with a hot nozzle.":`Tap Load. The printer picks up T${t.i}, heats it and tells you when to push the filament in.`;
+      if(t.rack&&s.tpu)A.push(["Feed by hand",()=>{shut();draw();open_("#tS");tpuInfo(S,P.ready)},!full,!idle]);if(!full)A.push(["Load",()=>load(b),!(t.rack&&s.tpu)&&b.st!=="rest",!idle]);if(b.st!=="empty")A.push([b.st==="out"?"It is stuck: heat and pull again":"Unload",()=>unload(b),full,!idle]);if(full&&t.use&&t.hot)A.push([more[0],more[1],0,!idle]);
+      const many=s.bays.filter(q=>q.tool&&q.st==="loaded");if(full&&many.length>1)A.push(["Unload several",()=>batch(many),0,!idle]);A.push(edit)}}
+  T("#bI",I);const sig=JSON.stringify([b.b,I,A.map(a=>[a[0],a[2],a[3]]),ok]);if(sig===baySig)return;baySig=sig;
+  $("#bA").replaceChildren(...A.map(([n,f,go,off])=>{const e=B(n,f,{go,off:!ok||off});e.style.minHeight="54px";return e}))}
+function als(){const L=$("#alL");L.replaceChildren(...(P.alerts.length?P.alerts.map(a=>{const e=el("div","li"),i=icon(a.bad?"al":"info");i.style.color=a.bad?"var(--bad)":"var(--mut)";const n=el("span","n",a.text);n.style.whiteSpace="normal";e.append(i,n,el("span","mut num",new Date(a.at).toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"})));return e}):[el("p","empty","Nothing to report.")]))}
+
+/* ---------- actions ---------- */
+let tt;function toast(t,bad){const e=$("#toast");e.textContent=t;e.className="on"+(bad?" bad":"");clearTimeout(tt);tt=setTimeout(()=>e.className="",bad?6000:2500)}
+const open_=id=>{$("#hero").classList.remove("big");$(id).classList.add("on")},shut=()=>$$(".sheet").forEach(e=>e.classList.remove("on"));
+$$("[data-x]").forEach(b=>b.onclick=shut);$$(".sheet").forEach(s=>s.onclick=e=>{if(e.target===s)shut()});
+function ask(title,body,yes,fn,danger){T("#cT",title);T("#cB",body);T("#cY",yes);$("#cY").className="b grow "+(danger?"stop":"go");$("#cY").onclick=()=>{shut();fn()};open_("#cS")}
+[["up","y",1,2,1],["lt","x",-1,1,2],["home","",0,2,2],["rt","x",1,3,2],["dn","y",-1,2,3],["Z up","z",1,4,1],["Z down","z",-1,4,3]].forEach(([i,a,d,c,r])=>{const b=el("button",a?"":"h");if(ICON[i])b.append(icon(i));else b.textContent=i;b.style.gridArea=r+"/"+c;b.setAttribute("aria-label",a?a.toUpperCase()+(d>0?" plus":" minus"):"Home all axes");if(!a)b.dataset.home=1;
+  b.onclick=()=>a?run(`SAVE_GCODE_STATE NAME=touch\nG91\nG1 ${a.toUpperCase()}${d*mm} F${a==="z"?600:6000}\nRESTORE_GCODE_STATE NAME=touch`):run("G28","Homing");$("#pad").append(b)});
+$("#fan").oninput=()=>T("#fanV",$("#fan").value+"%");$("#fan").onchange=e=>{run("M106 S"+Math.round(e.target.value*2.55));e.target.blur()};
+$("#bMot").onclick=()=>ask("Turn the motors off?","The printer must be homed again before it can move.","Turn off",()=>run("M84","Motors off"));
+$("#bCln").onclick=()=>{const t=S.tools[S.cur];ask("Clean the nozzle?","It purges into the chute and wipes. Clear the bed first.","Clean",()=>run((t.hot?"":heatTo(t))+"CLEAN_NOZZLE","Cleaning"))};
+$("#bPause").onclick=()=>run(S.paused?"RESUME":"PAUSE",S.paused?"Resuming":"Pausing");
+$("#bStop").onclick=()=>ask("Stop this print?","It cannot be continued afterwards.","Stop print",()=>run("CANCEL_PRINT","Stopping"),1);
+$("#bLight").onclick=()=>run("SET_PIN PIN=chamber_light VALUE="+(S.light?0:1));
+$("#flR").onclick=()=>ask("Filter replaced?","This sets the filter counter back to full.","Yes, replaced",()=>run("FILTER_REPLACED","Counter reset"));
+$("#bLev").onclick=()=>ask("Level the bed?","The mounted tool is parked first. Clear the bed.","Start",()=>run("BED_LEVEL","Leveling"));
+$("#bEvery").onclick=()=>run("LEVEL_EVERY_PRINT ON="+(S.every?0:1));
+$$("[data-z]").forEach(b=>b.onclick=()=>run(`SET_GCODE_OFFSET Z_ADJUST=${b.dataset.z} MOVE=1`));
+$("#zSave").onclick=()=>{if(S.cur>0)return toast("Use Calibrate, Nozzle height for this tool",1);if(S.cur!==0)return toast("Mount T0 to save the height. T0 is the reference.",1);ask("Save this height?","The firmware restarts and the printer must be homed again.","Save",()=>run("SETUP_DONE STEP=height\nZ_OFFSET_APPLY_PROBE\nSAVE_CONFIG"))};
+function pick(t){if(t.use)return t.hot?run("PARK_TOOL","Parking T"+t.i):ask("Heat T"+t.i+" to park it?","The gears only let go of warm filament.","Heat and park",()=>run(heatTo(t)+"PARK_TOOL","Heating T"+t.i));
+  const cur=S.tools[S.cur];if(t.hot&&(!cur||cur.hot))return run("T"+t.i,"Picking up T"+t.i);ask("Heat and pick up T"+t.i+"?","Tool changes need warm nozzles.","Heat and pick up",()=>run((cur&&!cur.hot?heatTo(cur):"")+(t.hot?"":heatTo(t))+"T"+t.i,"Heating T"+t.i))}
+const matT={PLA:210,PETG:240,TPU:220,ABS:250,ASA:250,PC:265,PA:260,PVA:210},tempFor=t=>{const b=S.bays.find(b=>b.b===t.bay)||{};return Math.min(matT[b.type]||220,t.max)};
+const heatTo=t=>`SET_HEATER_TEMPERATURE HEATER=${t.e} TARGET=${tempFor(t)}\nTEMPERATURE_WAIT SENSOR=${t.e} MINIMUM=${tempFor(t)-3}\n`;
+/* keypad */
+let K={};function askTemp(what,i){const t=S.tools[i],o={tool:t&&{n:"T"+i+" nozzle",v:t.tg,max:t.max,p:[["Off",0],["PLA",210],["PETG",240],["ABS",250]],g:v=>`SET_HEATER_TEMPERATURE HEATER=${t.e} TARGET=${v}`},bed:{n:"Bed",v:S.bed.target||0,max:S.bedMax,p:[["Off",0],["PLA",60],["PETG",75],["ABS",100]],g:v=>"M140 S"+v},chamber:{n:"Chamber",v:S.cham.target||0,max:S.y.chamber_max||60,p:[["Off",0],["ASA",50],["ABS",55],["PC",60],["Limit",S.y.chamber_max||60]],g:v=>"M141 S"+v}}[what];
+  K=Object.assign({fresh:true,s:String(Math.round(o.v))},o);T("#kT",o.n+" temperature");T("#kM","Up to "+o.max+"°");$("#kP").replaceChildren(...o.p.filter(p=>p[1]<=o.max).map(([n,v])=>{const b=el("button","b",n+(v?" "+v+"°":""));b.onclick=()=>{K.s=String(v);K.fresh=true;kv()};return b}));kv();open_("#kS")}
+const kv=()=>T("#kpV",K.s+(K.unit||"°"));
+["1","2","3","4","5","6","7","8","9","Clear","0","⌫"].forEach(k=>{const b=el("button","",k);if(k==="Clear")b.style.fontSize="15px";b.onclick=()=>{K.s=k==="Clear"?"0":k==="⌫"?K.s.slice(0,-1)||"0":((K.fresh||K.s==="0"?"":K.s)+k).slice(0,3);K.fresh=false;kv()};$("#kK").append(b)});
+$("#kOk").onclick=()=>{const v=+K.s;if(v>K.max)return toast("The limit is "+K.max+(K.unit||"°"),1);shut();if(K.f)return K.f(v);run(K.g(v),K.n+(v?" set to "+v+"°":" off"))};
+$("#cNoz").onclick=()=>S.cur>=0&&P.ready?askTemp("tool",S.cur):go("ctl","tools");$("#cBed").onclick=()=>P.ready&&askTemp("bed");$("#cCha").onclick=()=>go("ctl","air");
+/* filament */
+const load=b=>{const t=b.tool;run(`LOAD_FILAMENT TOOL=${t.i} TEMP=${tempFor(t)}`,"Heating T"+t.i)};
+/* several tools at once: tap the ones to unload */
+const batch=list=>{const on=new Set(list.map(b=>b.b)),dr=()=>{$("#uL").replaceChildren(...list.map(b=>{const e=el("button","b"+(on.has(b.b)?" on":"")),w=el("span","sw");w.style.background=col(b.color);e.append(w,el("span","",`T${b.tool.i} ${b.type}`));e.onclick=()=>{on.has(b.b)?on.delete(b.b):on.add(b.b);dr()};return e}));$("#uY").disabled=!on.size;T("#uY",on.size>1?`Unload ${on.size} tools`:"Unload")};
+  $("#uY").onclick=()=>{shut();run("UNLOAD_TOOLS TOOLS="+list.filter(b=>on.has(b.b)).map(b=>b.tool.i+":"+tempFor(b.tool)).join(","),"Preparing the tools")};dr();shut();open_("#uS")};
+const unload=b=>{const t=b.tool;ask("Unload T"+t.i+"?",t.rack?`T5 heats to ${tempFor(t)}°, and its extruder pulls the filament out, which takes about two minutes. Pull the rest out at bay ${b.b} afterwards.`:`T${t.i} heats to ${tempFor(t)}° in its dock. Then the screen tells you to pull the filament out at bay ${b.b}.`,"Unload",()=>run(`UNLOAD_FILAMENT TOOL=${t.i} TEMP=${tempFor(t)}`,"Unloading"))};
+/* T5 by hand: its own extruder at the rack moves the filament, cold in the tube, slowly at the nozzle */
+let tmm=5,tSig="";seg("#tM",[[1,"1"],[5,"5"],[20,"20"]],v=>{tmm=v;draw()});
+$("#tF").onclick=()=>run("TPU_FEED MM="+tmm);$("#tO").onclick=()=>run("TPU_FEED MM=-"+tmm);
+function tpuInfo(s,ok){const p=s.tpu,b=p&&s.bays.find(q=>q.tool&&q.tool.i===5);if(!b)return shut();const t=b.tool,lim=p.len-p.stop,busy=p.run!=="idle",hot=t.use&&t.hot,near=p.fed>=lim,full=p.fed>=p.len,A=[];
+  const locked=!ok||s.phase==="printing"||s.leveling||s.swap.stage!=="idle"||s.load.stage!=="idle",none=b.sw&&!b.in;
+  $("#tB").style.width=Math.min(100,p.fed/p.len*100)+"%";T("#tP",`Tip about ${Math.round(p.fed)} of ${Math.round(p.len)} mm`);T("#tN",hot?`T5 ${Math.round(t.t)}\u00b0`:t.tg?`T5 warming, ${Math.round(t.t)}\u00b0`:"T5 cold");
+  const I=locked&&s.phase==="printing"?"Not while printing: it would make the print stutter. Pause the print first.":
+    p.run==="grab"?`Push the filament into the funnel of bay ${b.b} until the rack extruder pulls it. Then tap It grips.`:p.run==="in"?`Feeding slowly to T5. It stops by itself ${p.stop} mm before the nozzle.`:p.run==="out"?"Taking the filament back out of the tube.":
+    none&&p.fed<=0?`Put the end of the filament into the funnel of bay ${b.b}. Cut it at an angle first.`:p.fed<=0?"Start here. The rack extruder turns slowly while you push the filament in.":!near?"The filament is in the tube, and T5 can stay cold.":
+    full?"The filament is at the nozzle. Push in until clean TPU comes out, then tap Done.":hot?"Push in small steps until TPU comes out of the nozzle.":"The tip is just above the nozzle. T5 must be hot for the rest.";
+  if(busy){if(p.run==="grab")A.push(["It grips",()=>run("TPU_GRIPPED","Now feed it to T5"),1]);A.push(["Stop",()=>run("TPU_STOP","Stopped"),p.run!=="grab"])}
+  else{if(p.fed<=0)A.push(["Turn until it grips",()=>run("TPU_RUN GO=grab"),1,none]);if(!near)A.push(["Feed to T5",()=>run("TPU_RUN GO=in"),p.fed>0,none]);
+    if(near&&!hot)A.push(["Heat and pick up T5",()=>run("TPU_READY TEMP="+tempFor(t),"Heating T5"),1,s.act]);if(t.use&&!s.act)A.push(["Done, park T5",()=>run("TPU_DONE","Parking T5"),full]);if(p.fed>0&&p.fed<=lim)A.push(["Take it out",()=>run("TPU_RUN GO=out")])}
+  T("#tI",I);mark("#tM",tmm);T("#tO",`Pull ${tmm} mm`);T("#tF",`Push ${tmm} mm`);$("#tF").disabled=locked||busy||none||near&&!hot;$("#tO").disabled=locked||busy||p.fed>lim&&!hot;
+  const g=JSON.stringify([A.map(a=>[a[0],a[2],a[3]]),locked]);if(g===tSig)return;tSig=g;$("#tA").replaceChildren(...A.map(([n,f,go,off])=>{const e=B(n,f,{go,off:locked||off});e.style.minHeight="54px";return e}))}
+/* the printer keeps the kind of each spool too, for Auto refill */
+const kind=(b,m)=>`SAVE_VARIABLE VARIABLE=bay${b}_filament VALUE='"${m.type}_${m.color.slice(1)}"'`;
+$("#rfB").onclick=()=>{const on=S.sv.auto_refill?0:1;run((on?Object.entries(P.bays).map(([b,m])=>kind(b,m)+"\n").join(""):"")+"AUTO_REFILL ON="+on,"Auto refill "+(on?"on":"off"))};
+let eCol="";for(const m of Object.keys(matT))$("#eM").append(new Option(m,m));
+for(const c of["#ffffff","#c8c8c8","#7a7d80","#151515","#d3222a","#f2711c","#f7c600","#8a5a35","#5e8c31","#00a651","#46bcc2","#1e88e5","#1b3a8c","#7b3fa0","#e86aa6","#ead9b8"]){const b=el("button");b.style.background=c;b.dataset.c=c;b.setAttribute("aria-label","Colour "+c);b.onclick=()=>{eCol=c;eMark()};$("#eC").append(b)}
+const eMark=()=>$$("#eC button").forEach(b=>b.classList.toggle("on",b.dataset.c===eCol));
+const editBay=()=>{const b=S.bays[bay-1];shut();T("#eT","Bay "+bay);$("#eM").value=b.type;eCol=b.color;eMark();open_("#eS")};
+$("#eOk").onclick=async()=>{P.bays=Object.assign({},P.bays,{[bay]:{type:$("#eM").value,color:eCol}});shut();draw();const r=await req("server.database.post_item",{namespace:"yudx_touch",key:"bays",value:P.bays});if(r.error)toast("Not saved: "+r.error,1);else if(S.canRefill)run(kind(bay,P.bays[bay]))};
+/* idle and sleep: the printer decides, the screen follows. A tap wakes both. */
+let touched=Date.now(),told=0;
+function awake(){const p=P.st["gcode_macro _POWER"];if(!P.ready||!p)return;p.quiet=0;const was=p.mode!=="awake";p.mode="awake";if(was||Date.now()-told>30000){told=Date.now();if(was||!S.act)run("_AWAKE")}}
+document.addEventListener("pointerdown",()=>{touched=Date.now();awake()},true);
+$("#rest").addEventListener("click",e=>{e.stopPropagation();draw()});
+/* somebody reading a calibration step is not away */
+setInterval(()=>{if(scr==="ctl"&&(STEPS[tab]||tab==="belt")&&Date.now()-touched<36e5)awake()},60000);
+function rest(s,ok){const m=ok&&s.power&&!s.act?s.power.mode:"awake",e=$("#rest");if(m!=="awake"&&!e.classList.contains("on"))shut();e.className=m==="awake"?"":"on "+m;if(m==="idle"){T("#rC",$("#clock").textContent);const c=s.tools[s.cur]||s.tools[0]||{};T("#rT",`Nozzle ${deg(c.t)}  Bed ${deg(s.bed.temperature)}`+(s.dry.active?`  Dryer ${time(s.dry.minutes_left)} left`:""))}}
+const MIN=[["pI","IDLE","idle_minutes",10,[5,10,20,30,60]],["pS","SLEEP","sleep_minutes",30,[15,30,60,120,240]]];
+for(const[id,k,,,o]of MIN){const e=$("#"+id);for(const m of[...o,0])e.append(new Option(m?m<60?m+" min":m/60+" h":"Never",m));e.onchange=()=>{run(`POWER_TIMES ${k}=${e.value}`,"Saved");e.blur()}}
+let seW="pw";seg("#seT",[["pw","Power saving"],["cm","Camera"],["ex","Extras"]],v=>{seW=v;draw()});
+/* The air filter and the nozzle touch are one line each in printer.cfg. The printer keeps a copy of the file, then restarts. */
+const cfgUrl=p=>(cfg.host?"http://"+cfg.host.replace(/^\w+:\/\/|\/.*$/g,"").replace(/^([^:]+)$/,"$1:7125"):"")+"/server/files/"+p;
+const XTRA={filter:["FILTER","air_filter","Air filter"],touch:["TOUCH","nozzle_touch","Nozzle touch"]};
+async function setExtra(k,on){const[tag,file,name]=XTRA[k];
+  if(DEMO){Sim[k](on);toast(name+(on?" on":" off"));draw();return}
+  try{const r=await fetch(cfgUrl("config/printer.cfg"),{cache:"no-store"});if(!r.ok)throw 0;const t=await r.text(),n=on?t.replace(RegExp("^#"+tag+" (?=\\[include )","gm"),""):t.replace(RegExp("^(?=\\[include vntc/"+file+"\\.cfg\\])","gm"),"#"+tag+" ");
+    if(n===t)return toast("printer.cfg has no line to switch. See the README",1);
+    if(S.act)return toast("A print is running",1);
+    const c=await req("server.files.copy",{source:"config/printer.cfg",dest:"config/printer.cfg.before-"+k+"-"+Date.now()});if(!c.ok)throw 0;
+    const f=new FormData();f.append("root","config");f.append("file",new Blob([n],{type:"text/plain"}),"printer.cfg");const u=await fetch(cfgUrl("upload"),{method:"POST",body:f});if(!u.ok)throw 0;
+    const q=await req("printer.firmware_restart");toast(q.error?clean(q.error):name+(on?" on":" off")+". Restarting",q.error)
+  }catch(e){toast("Could not change printer.cfg. Nothing was switched",1)}}
+$("#exB").onclick=()=>{const on=!S.hasFil;ask(on?"Is the air filter fitted?":"Switch the air filter off?",on?"Only switch it on once the filter, fan and flap are fitted and wired. The printer restarts.":"The fan and the flap stop. The printer restarts.",on?"Switch on":"Switch off",()=>setExtra("filter",on))};
+$("#etB").onclick=()=>{const on=!S.hasTouch;ask(on?"Is the nozzle switch fitted?":"Switch the nozzle touch off?",on?"Only switch it on once the small switch beside the bed is fitted and wired. The printer restarts. Then save the touch under Control, Calibrate, Nozzle height.":"Prints then use the paper heights. The printer restarts.",on?"Switch on":"Switch off",()=>setExtra("touch",on))};
+function power(s,ok){mark("#seT",seW);show("#cmC",seW==="cm");show("#exC",seW==="ex");$("#exT").classList.toggle("on",ok&&s.hasFil);$("#etT").classList.toggle("on",ok&&s.hasTouch);$("#etB").setAttribute("aria-checked",String(!!(ok&&s.hasTouch)));$("#etB").disabled=!ok||s.act||s.swap.stage!=="idle";T("#etI",!ok?"":s.act?"Not during a print.":s.hasTouch?"On. Each print sets its height with the first tool.":"Off. Prints use the paper heights.");$("#exB").setAttribute("aria-checked",String(!!(ok&&s.hasFil)));$("#exB").disabled=!ok||s.act||!s.hasCh||s.swap.stage!=="idle";T("#exI",!ok?"":!s.hasCh?"Needs the second control board.":s.act?"Not during a print.":s.hasFil?"On. Its modes are under Control, Air.":"Off. Switch it on after you fit it.");show("#pwC",seW==="pw"&&(!ok||!!s.power));for(const[id,,k,d]of MIN){const e=$("#"+id);if(document.activeElement!==e)e.value=String(s.sv[k]??d);e.disabled=!ok}$("#bSlp").disabled=!ok||s.act||s.swap.stage!=="idle"}
+$("#bSlp").onclick=()=>run("SLEEP_NOW","Going to sleep when the nozzles are cool");
+/* dryer */
+const dv=()=>{T("#dTv",$("#dTr").value+"°");T("#dHv",$("#dHr").value+" h")};$("#dTr").oninput=$("#dHr").oninput=dv;
+$("#bDry").onclick=()=>{if(S.dry.active)return ask("Stop drying?","The dryer heater turns off now.","Stop drying",()=>run("DRY_STOP","Drying stopped"));
+  const max=S.y.dryer_max||60;$("#dTr").max=max;T("#dNote","Up to "+max+"°. "+(max<70?"Greyed-out materials need a higher limit.":"The presets are starting points: follow the label on your spool."));
+  $("#dP").replaceChildren(...[["PLA",45,6],["PETG",65,6],["TPU",60,8],["ABS",70,6],["PA",70,12],["PC",70,8],["PVA",45,12]].map(([n,t,h])=>{const b=el("button","b",n);b.disabled=t>max;b.onclick=()=>{$("#dTr").value=t;$("#dHr").value=h;dv()};return b}));$("#dTr").value=45;$("#dHr").value=6;dv();open_("#dSh")};
+$("#dOk").onclick=()=>{shut();run(`DRY_START TEMP=${$("#dTr").value} HOURS=${$("#dHr").value}`,"Drying started")};
+/* files */
+const GC=/\.(gcode|g|gco)$/i,dirOf=async p=>{const r=await req("server.files.get_directory",{path:"gcodes"+(p?"/"+p:"")});return r.ok&&Array.isArray(r.ok.files)?r.ok:null};
+/* the printer's own files, folder by folder; a stick in USB/ has its own list */
+async function loadFiles(){const L=[],walk=async(p,deep)=>{const d=await dirOf(p);if(!d)return p!=="";if(!p&&d.disk_usage)P.free=d.disk_usage.free;for(const f of d.files)if(GC.test(f.filename))L.push({path:(p?p+"/":"")+f.filename,size:f.size,modified:f.modified});if(deep<4)for(const q of d.dirs)if(q.dirname[0]!=="."&&(p||q.dirname!=="USB"))await walk((p?p+"/":"")+q.dirname,deep+1);return true};
+  if(await walk("",0))P.files=L.sort((a,b)=>b.modified-a.modified);if(isOn("#fS"))files()}
+let metaFor="";async function getMeta(name){if(!name||metaFor===name)return;metaFor=name;const r=await req("server.files.metadata",{filename:name});P.meta={name,est:r.ok&&r.ok.estimated_time};soon()}
+const isOn=id=>$(id).classList.contains("on"),mb=n=>(n/1e6).toFixed(1)+" MB",gname=p=>p.split("/").pop().replace(GC,"");
+let from="own",stick=[],udir="",ulist=null,copying=null,usbN=0;
+seg("#fW",[["own","On the printer"],["usb","USB stick"],["vid","Timelapse"]],v=>{from=v;if(v==="usb"){udir="";ulist=null;usb(1)}if(v==="vid")videos();files()});
+function files(){mark("#fW",from);const row=(n,info,fn)=>{const b=el("button","li");b.append(el("span","n",n),el("span","mut num",info));b.onclick=fn;return b};
+  if(from==="usb"){const L=[];if(udir&&stick.length)L.push(row("Up one folder","",()=>{const up=udir.split("/").slice(0,-1).join("/");udir=up.split("/").length<2?"":up;ulist=null;files();folder()}));
+    if(ulist){for(const d of ulist.dirs)L.push(row(d.name,"Folder",()=>{udir=d.path;ulist=null;files();folder()}));for(const f of ulist.files)L.push(row(gname(f.path),mb(f.size),()=>pick(f)))}
+    if(!stick.length)L.push(el("p","empty","No USB stick found. Plug one into the printer's computer."));else if(!ulist)L.push(el("p","empty","Reading the stick"));else if(!ulist.dirs.length&&!ulist.files.length)L.push(el("p","empty","No G-code files here."));
+    return $("#fL").replaceChildren(...L)}
+  if(from==="vid")return $("#fL").replaceChildren(...(cs.rendering?[el("p","mut","Making a video: "+cs.rendering)]:[]),...(vids&&vids.length?vids.map(f=>row(f.filename.replace(/\.mp4$/,""),mb(f.size),()=>play(f))):[el("p","empty",vids?"No timelapse yet. A video appears here after each print.":"Reading")]));
+  $("#fL").replaceChildren(...(P.files.length?P.files.map(f=>row(f.path.replace(GC,""),new Date(f.modified*1000).toLocaleDateString()+", "+mb(f.size),()=>ask("Print "+f.path.replace(GC,"")+"?",clearBed(),"Print",()=>printFile(f.path)))):[el("p","empty","No files yet. Send one from your slicer, or use a USB stick.")]))}
+const clearBed=()=>S.door==="RELEASED"?"The door is open. Close it and clear the bed first.":"Check that the bed is empty.";
+const printFile=async name=>{const r=await req("printer.print.start",{filename:name},4000);if(r.error)toast(clean(r.error),1);else{toast("Starting");go("home")}};
+/* USB stick: the computer opens each one in gcodes/USB/1 to 4, and an empty folder means no stick */
+async function usb(now){if(!DEMO&&!(P.ws&&P.ws.readyState===1)||copying||!now&&!isOn("#fS")&&usbN++%3)return;const had=stick.length,L=[];for(const n of[1,2,3,4]){const d=await dirOf("USB/"+n);if(d&&d.files.length+d.dirs.length)L.push("USB/"+n)}
+  const same=L.join()===stick.join();stick=L;if(!had&&L.length&&!now&&!S.act)toast("USB stick found. Open Print files.");if(!same||now){if(udir&&!L.some(m=>udir.startsWith(m)))udir="";ulist=null;if(isOn("#fS")&&from==="usb"){files();folder()}}}
+setInterval(()=>usb(),4000);
+async function folder(){const at=udir,out={dirs:[],files:[]};for(const p of at?[at]:stick){const d=await dirOf(p);if(!d)continue;for(const q of d.dirs)if(!/^[.$]|^System Volume/.test(q.dirname))out.dirs.push({name:q.dirname,path:p+"/"+q.dirname});for(const f of d.files)if(f.filename[0]!=="."&&GC.test(f.filename))out.files.push({path:p+"/"+f.filename,size:f.size,modified:f.modified})}
+  if(at!==udir)return;out.dirs.sort((a,b)=>a.name.localeCompare(b.name));out.files.sort((a,b)=>b.modified-a.modified);ulist=out;if(isOn("#fS"))files()}
+function pick(f){const name=f.path.split("/").pop().replace(/["\\]/g,"_"),old=P.files.find(q=>q.path===name),full=P.free&&f.size>P.free-5e8;T("#gT",gname(f.path));T("#gI",full?`The printer's disk is full: this file needs ${mb(f.size)}.`:`${mb(f.size)}. `+(old?"The printer already has a file with this name. It will be replaced. ":"")+clearBed());
+  const lock=v=>["#gP","#gC","#gX"].forEach(i=>$(i).disabled=v);lock(false);$("#gP").disabled=full||S.act||need(S).length>0;$("#gC").disabled=full;
+  const take=async print=>{copying=name;lock(true);T("#gI","Copying. Leave the stick in.");const e=await copy(f,name);copying=null;lock(false);await loadFiles();if(!isOn("#gS")&&!e&&!print)return;if(e){shut();return toast(e,1)}shut();if(print)printFile(name);else{toast("Copied. The stick may be pulled out.");from="own";files();open_("#fS")}};
+  $("#gP").onclick=()=>take(true);$("#gC").onclick=()=>take(false);$("#gX").onclick=()=>{shut();open_("#fS")};shut();open_("#gS")}
+/* first under another name, so that a stick pulled out halfway never leaves half a print behind */
+async function copy(f,name){const tmp="gcodes/usb-copy.part",r=await req("server.files.copy",{source:"gcodes/"+f.path,dest:tmp},18e5),d=await dirOf(""),got=d&&d.files.find(q=>q.filename==="usb-copy.part");
+  if(r.ok&&got&&got.size===f.size){const m=await req("server.files.move",{source:tmp,dest:"gcodes/"+name},60000);if(m.ok)return"";if(m.error)r.error=m.error}
+  if(got)await req("server.files.delete_file",{path:tmp});return"Not copied. "+(r.error?clean(r.error):"Was the stick pulled out? Plug it in and try again.")}
+$("#bFiles").onclick=()=>{if(need(S).length)return go("ctl","cal");from="own";files();open_("#fS");loadFiles();usb(1).then(()=>{if(stick.length&&isOn("#fS")&&!P.files.length){from="usb";files();folder()}})};
+/* settings */
+/* The PC or Pi opens the page with ?kiosk. Chromium has no keyboard of its own there, and no use for a pointer. */
+if(/[?&]kiosk/.test(location.search)){const R=document.documentElement;let inp=null;R.classList.add("touch");
+  addEventListener("pointermove",e=>{if(e.pointerType==="mouse"&&(e.movementX||e.movementY))R.classList.remove("touch")});addEventListener("pointerdown",e=>{R.classList.toggle("touch",e.pointerType!=="mouse")},true);addEventListener("contextmenu",e=>e.preventDefault());
+  const kb=$("#kb"),V=()=>T("#kbV",inp.value),end=()=>{kb.classList.remove("on");if(inp)inp.blur();inp=null};
+  for(const r of["1234567890","qwertyuiop","asdfghjkl-","zxcvbnm./:","?=&_"]){const d=el("div");for(const k of r){const b=el("button","",k);b.onclick=()=>{inp.value+=k;V()};d.append(b)}if(r==="?=&_"){for(const[n,f,c]of[["Clear",()=>{inp.value="";V()},""],["Delete",()=>{inp.value=inp.value.slice(0,-1);V()},""],["Done",end,"go"]]){const b=el("button","w "+c,n);b.onclick=f;d.append(b)}}kb.append(d)}
+  for(const i of["#host","#camU"])$(i).addEventListener("click",()=>{if(!R.classList.contains("touch"))return;inp=$(i);kb.classList.add("on");V()})}
+$("#host").value=cfg.host;$("#camU").value=cfg.cam;$("#bConn").onclick=()=>{store.set("yudx_conn",{host:$("#host").value.trim(),cam:$("#camU").value.trim()});location.reload()};
+$("#bRest").onclick=()=>ask("Restart the firmware?","A running print is lost.","Restart",()=>req("printer.firmware_restart").then(r=>toast(r.error?clean(r.error):"Restarting",r.error)));
+$("#bOff").onclick=()=>ask("Turn all heaters off?",S.hasDry?"This includes the bed, the chamber and the dryer.":"This includes the bed"+(S.hasCh?" and the chamber.":"."),"Turn off",()=>run((S.hasDry?"DRY_STOP\n":"")+"TURN_OFF_HEATERS","Heaters off"));
+$("#bEst").onclick=()=>ask("Emergency stop?","Everything stops at once: motors and heaters. A running print is lost. Afterwards tap Restart firmware in Settings.","Stop now",()=>req("printer.emergency_stop").then(r=>toast(r.error?clean(r.error):"Stopped",1)),1);
+$("#alC").onclick=()=>{P.alerts=[];draw()};
+
+/* ---------- simulated printer, for the preview only ---------- */
+const Sim={t:0,start(small){const H=(t,tg)=>({temperature:t,target:tg,can_extrude:t>170}),st=P.st={};
+  st["gcode_macro _VNTC"]={setup_required:true,docks_calibrated:true,tool_count:6,rack_bays:8,dryer_bays:[7,8],chamber_max:45,dryer_max:50,purge_station:true,filter_life_hours:400};st["gcode_macro _TOOL"]={current:1};st["gcode_macro _SWAP"]={stage:"idle",tool:-1,pending:-1};st["gcode_macro _LOAD"]={stage:"idle",tool:-1};st["gcode_macro _REFILL"]={map:{}};st["gcode_macro _POWER"]={mode:"awake",quiet:0};
+  [28,239,180,27,26,25].forEach((t,i)=>{st["extruder"+(i||"")]=H(t,[0,240,180,0,0,0][i]);st["gcode_macro _VARS_T"+i]={bay:i===5?8:i+1,offset_z:0,manual_feed:false}});Object.assign(st["gcode_macro _VARS_T5"],{rack_drive:true,load_length:561,cold_stop:50,purge_speed:.5});st["gcode_macro _TPU"]={run:"idle"};
+  st.configfile={settings:{heater_bed:{max_temp:120},stepper_x:{},stepper_y:{},stepper_z:{},stepper_z1:{},stepper_z2:{},stepper_z3:{}}};st.heater_bed=H(80,80);st["heater_generic chamber"]=H(43,45);st["heater_generic dryer"]=H(44,45);st["sht3x dryer"]={humidity:19};
+  st["gcode_macro _DRYER"]={active:true,target:45,minutes_left:214};st["gcode_macro _AIR"]={mode:"HEAT",filter_minutes:7320};st["gcode_macro _LEVELING"]={running:false};st.save_variables={variables:{level_every_print:1,bay1_state:"loaded",bay2_state:"loaded",bay3_state:"loaded",auto_refill:1,bay4_state:"loaded",ok_motors:1,ok_switches:1,ok_bed:1,ok_chamber:1,ok_dryer:1,ok_height:1,rotation_distance:9.9,pid_heater_bed:1}};st.save_variables.variables.t5_fed=0;for(let i=0;i<6;i++)Object.assign(st.save_variables.variables,{["ok_t"+i]:1,["pid_extruder"+(i||"")]:1,[`t${i}_dock_x`]:1,[`t${i}_offset_x`]:0,[`t${i}_offset_z`]:0});
+  for(let b=1;b<=8;b++)st["filament_switch_sensor bay"+b]={filament_detected:b!==6};
+  P.bays={1:{type:"PLA",color:"#ffffff"},2:{type:"PETG",color:"#1e88e5"},3:{type:"PETG",color:"#f2711c"},4:{type:"PETG",color:"#1e88e5"},5:{type:"PLA",color:"#f7c600"},7:{type:"PLA",color:"#151515"},8:{type:"TPU",color:"#d3222a"}};
+  st.print_stats={state:"printing",filename:"gearbox_housing.gcode",print_duration:4300,info:{current_layer:87,total_layer:210}};st.virtual_sdcard={progress:.41};st.fan={speed:.3};st.toolhead={homed_axes:"xyz"};st.idle_timeout={state:"Printing"};
+  st.gcode_move={speed_factor:1,gcode_position:[118,96,17.4],homing_origin:[0,0,0]};st["gcode_button door"]={state:"PRESSED"};st["output_pin chamber_light"]={value:1};this.mesh();
+  if(location.hash==="#full")st["fan_generic filter_fan"]={speed:.4};else{delete st["gcode_macro _AIR"];st["gcode_macro _AIR_NOTE"]={note:"Air the room: there is no air filter"}}
+  if(small||location.hash==="#stage1"){for(const k in st)if(/chamber|dryer|_DRYER|_AIR|door|switch|extruder[45]|_T[45]$|_TPU/.test(k))delete st[k];Object.assign(st["gcode_macro _VNTC"],{tool_count:4,rack_bays:4,dryer_bays:[],purge_station:false,chamber_max:undefined})}
+  P.files=[["gearbox_housing",9.4],["cable_clip_x20",2.2],["four_colour_vase",31.7],["calibration_cube",.6]].map(([n,s],i)=>({path:n+".gcode",size:s*1e6,modified:Date.now()/1e3-i*9e4}));P.meta={name:"gearbox_housing.gcode",est:10800};
+  P.ready=true;P.alerts=[{text:"Bay 6 is empty",bad:false,at:Date.now()-6e5,seen:false}];setInterval(()=>this.tick(),1000)},
+ mesh(){P.st.bed_mesh={probed_matrix:[...Array(7)].map((_,y)=>[...Array(7)].map((_,x)=>+(.09*Math.sin((x-1)/2.4)-.07*Math.cos((y+1)/2)+.02*((x*7+y*3)%4-1.5)).toFixed(3)))}},
+ tick(){const s=P.st,q=s["gcode_macro _TPU"],V=s.save_variables.variables;if(q&&q.run==="in"){V.t5_fed=Math.min(511,V.t5_fed+25);if(V.t5_fed>=511)q.run="idle"}else if(q&&q.run==="out"){V.t5_fed=Math.max(0,V.t5_fed-25);if(!V.t5_fed)q.run="idle"}const w=s["gcode_macro _SWAP"],p=s["gcode_macro _POWER"],v_=s.save_variables.variables;
+  if(w.stage==="heat"&&++this.sw>5){this.sw=0;w.stage="pull"}
+  if(s.print_stats.state==="standby"&&w.stage==="idle"&&!s["gcode_macro _LEVELING"].running){p.quiet++;const i=(v_.idle_minutes??10)*60,l=(v_.sleep_minutes??30)*60;if(l&&p.quiet>=l&&!(s["gcode_macro _DRYER"]||{}).active)p.mode="sleep";else if(i&&p.quiet>=i&&p.mode==="awake")p.mode="idle"}else p.quiet=0;for(const k in s)if(s[k].target!=null&&s[k].temperature!=null){const h=s[k],g=h.target||(k.includes("chamber")?30:26),r=/extruder/.test(k)?9:/bed/.test(k)?3:1;h.temperature+=clamp(g-h.temperature,-r/2,r);h.can_extrude=h.temperature>170}
+  if(s.print_stats.state==="printing"){const v=s.virtual_sdcard;v.progress=Math.min(1,v.progress+.0006*s.gcode_move.speed_factor);s.print_stats.info.current_layer=Math.ceil(v.progress*210);if(v.progress>=1)this.line("CANCEL_PRINT")}
+  if(++this.t%60===0&&(s["gcode_macro _DRYER"]||{}).active)s["gcode_macro _DRYER"].minutes_left--;draw()},
+ out(){const s=P.st,w=s["gcode_macro _SWAP"],k=s["filament_switch_sensor bay"+(w.tool+1)];w.stage="change";s["extruder"+(w.tool||"")].target=0;s.save_variables.variables["bay"+(w.tool+1)+"_state"]="empty";if(k){k.filament_detected=false;setTimeout(()=>{k.filament_detected=true;draw()},6000)}},
+ unl(){const s=P.st,L=s["gcode_macro _LOAD"],t=s["gcode_macro _TOOL"],n=L.q.shift();if(n==null){L.stage="idle";return}L.tool=n;L.stage="soften";s["extruder"+(n||"")].target=230;setTimeout(()=>{if(L.stage!=="soften")return;if(t.current===n)t.current=-1;L.stage="pull";draw()},4000)},
+ photo(){return"data:image/svg+xml,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#1a2025"/><path d="M90 320L190 170H450L550 320Z" fill="#39434b"/><path d="M270 250V180L300 165H370V235L345 250Z" fill="#2fb36b"/><path d="M270 180L300 165H370L345 180Z" fill="#5bd693"/><path d="M345 165Q400 90 372 120T420 150T360 140T430 170" fill="none" stroke="#5bd693" stroke-width="3"/><text x="16" y="344" fill="#8a9299" font-family="sans-serif" font-size="16">Pretend camera</text></svg>')},alert:null,
+ async req(m,p){if(m==="server.extensions.request"){if(p.method==="fine")this.alert=null;if(p.method==="picture")return{ok:{jpeg:this.photo()}};const on=P.st.print_stats&&P.st.print_stats.state==="printing";return{ok:{camera:true,watching:on&&(P.st.save_variables.variables.cam_watch??2)>0,learning:false,score:.1,alert:this.alert}}}
+  if(m==="server.files.get_directory"&&p.path==="gcodes/Timelapse")return{ok:{dirs:[],files:[]}};if(m==="server.files.get_directory"){const q=p.path.slice(7),F=(n,z)=>({filename:n,size:z*1e6,modified:Date.now()/1e3-864e3}),D=n=>({dirname:n}),disk_usage={free:9e10};
+   return{ok:q===""?{disk_usage,dirs:[D("USB")],files:[...P.files.map(f=>({filename:f.path,size:f.size,modified:f.modified})),...(this.part?[{filename:"usb-copy.part",size:this.part}]:[])]}:q==="USB/1"?{files:[F("phone_stand.gcode",6.1),F("gear_16T.gcode",1.4),F("notes.txt",.1)],dirs:[D("Vases")]}:q==="USB/1/Vases"?{files:[F("spiral_vase.gcode",18.2)],dirs:[]}:{files:[],dirs:[]}}}
+  if(m==="server.files.copy"){await new Promise(r=>setTimeout(r,1500));const n=p.source.split("/").pop();this.part=({"phone_stand.gcode":6.1,"gear_16T.gcode":1.4,"spiral_vase.gcode":18.2})[n]*1e6;return{ok:{}}}
+  if(m==="server.files.move"){const n=p.dest.slice(7);P.files=P.files.filter(f=>f.path!==n).concat({path:n,size:this.part,modified:Date.now()/1e3});this.part=0;return{ok:{}}}
+  if(m==="printer.gcode.script"){for(const l of p.script.split("\n")){const e=this.line(l.trim());if(e){alertAdd(e,true);return{error:e}}}soon()}
+  else if(m==="printer.print.start"){const s=P.st;s.print_stats={state:"printing",filename:p.filename,print_duration:0,info:{current_layer:0,total_layer:210}};s.virtual_sdcard.progress=0;s["gcode_macro _TOOL"].current=0;s.extruder.target=210;s.heater_bed.target=60;P.meta={name:p.filename,est:5400}}
+  else if(m==="printer.query_endstops.status")return{ok:{x:"open",y:"open",z:"open"}};else if(m==="printer.emergency_stop"||m==="printer.firmware_restart")return{error:"Not available on the simulated printer"};return{ok:{}}},
+ touch(on){const c=P.st.configfile.settings;if(on)c.vntc_touch={};else delete c.vntc_touch},
+ filter(on){const s=P.st;if(on){s["fan_generic filter_fan"]={speed:0};s["gcode_macro _AIR"]={mode:"OFF",filter_minutes:0};s["gcode_macro _AIR_NOTE"]={note:""}}else{delete s["fan_generic filter_fan"];delete s["gcode_macro _AIR"]}},
+ line(l){const s=P.st,w=l.split(/\s+/),c=w[0],a={};w.slice(1).forEach(x=>{const m=x.match(/^(\w+)=(.*)$/);if(m)a[m[1]]=m[2];else a[x[0]]=x.slice(1)});const mac=n=>s["gcode_macro "+n],tool=mac("_TOOL"),gp=s.gcode_move.gcode_position;
+  const off=()=>{if(mac("_AIR_NOTE"))mac("_AIR_NOTE").note="";for(const k in s)if(/^(extruder|heater_bed|heater_generic chamber)/.test(k))s[k].target=0;if(mac("_AIR"))mac("_AIR").mode="FILTER"};
+  const sw=mac("_SWAP"),pw=mac("_POWER"),V=s.save_variables.variables;
+  if(c==="SWAP_START"){const n=+a.TOOL,h=s["extruder"+(n||"")],st=V["bay"+(n+1)+"_state"];if(n===tool.current&&s.print_stats.state!=="paused")return"T"+n+" is in use";this.sw=0;sw.tool=n;if(n===tool.current){sw.pending=n;tool.current=-1;this.out()}else if(/out|empty/.test(st)){sw.stage="change"}else{sw.stage="heat";h.target=+a.TEMP}}
+  else if(c==="SWAP_CANCEL"){sw.stage="idle";s["extruder"+(sw.tool||"")].target=0}else if(c==="SWAP_NEXT"){if(sw.stage==="pull")this.out();else{const k=s["filament_switch_sensor bay"+(sw.tool+1)];if(k)k.filament_detected=true;sw.stage="idle";V["bay"+(sw.tool+1)+"_state"]="loaded"}}
+  else if(c==="AUTO_REFILL")V.auto_refill=+a.ON;else if(c==="SAVE_VARIABLE");else if(c==="_AWAKE"){pw.mode="awake";pw.quiet=0}else if(c==="SLEEP_NOW")pw.mode="sleep";else if(c==="CAMERA_SET"){if("TIMELAPSE"in a)V.timelapse=+a.TIMELAPSE;if("WATCH"in a)V.cam_watch=+a.WATCH}else if(c==="POWER_TIMES"){if("IDLE"in a)V.idle_minutes=+a.IDLE;if("SLEEP"in a)V.sleep_minutes=+a.SLEEP}
+  else if(/^T\d$/.test(c))tool.current=+c[1];else if(c==="PARK_TOOL")tool.current=-1;else if(c==="SET_HEATER_TEMPERATURE")s[a.HEATER].target=+a.TARGET;else if(c==="TEMPERATURE_WAIT")s[a.SENSOR].temperature=+a.MINIMUM;
+  else if(c==="M140")s.heater_bed.target=+a.S;else if(c==="M141"){s["heater_generic chamber"].target=+a.S;if(mac("_AIR"))mac("_AIR").mode=+a.S?"HEAT":"OFF"}else if(c==="CHAMBER_OFF")s["heater_generic chamber"].target=0;else if(c==="AIR_MODE"&&mac("_AIR"))mac("_AIR").mode=a.MODE;
+  else if(c==="DRY_START"){Object.assign(mac("_DRYER"),{active:true,target:+a.TEMP,minutes_left:a.HOURS*60});s["heater_generic dryer"].target=+a.TEMP}else if(c==="DRY_STOP"){mac("_DRYER").active=false;s["heater_generic dryer"].target=0}
+  else if(c==="PAUSE")s.print_stats.state="paused";else if(c==="RESUME"){if(sw.pending>=0){if(sw.stage!=="idle")return"Finish the filament swap of T"+sw.pending+" first";tool.current=sw.pending;s["extruder"+(sw.pending||"")].target=240;sw.pending=-1}s.print_stats.state="printing"}else if(c==="CANCEL_PRINT"){s.print_stats.state="standby";tool.current=-1;off()}else if(c==="M220")s.gcode_move.speed_factor=a.S/100;else if(c==="M106")s.fan.speed=a.S/255;
+  else if(c==="G28"){s.toolhead.homed_axes="xyz";tool.current=-1;s.gcode_move.gcode_position=[122,113,10]}else if(c==="M84")s.toolhead.homed_axes="";else if(c==="G1")["X","Y","Z"].forEach((k,i)=>{if(k in a)gp[i]=clamp(gp[i]+ +a[k],0,i===2?210:250)});
+  else if(c==="SET_PIN")s["output_pin chamber_light"].value=+a.VALUE;else if(c==="FILTER_REPLACED")mac("_AIR").filter_minutes=0;else if(c==="LEVEL_EVERY_PRINT")s.save_variables.variables.level_every_print=+a.ON;else if(c==="SET_GCODE_OFFSET")s.gcode_move.homing_origin[2]=+(s.gcode_move.homing_origin[2]+ +a.Z_ADJUST).toFixed(3);
+  else if(c==="CAL_DOCK_GO"){this.dock=+a.TOOL;s.toolhead.homed_axes="xyz"}else if(c==="CAL_HEIGHT_GO"){tool.current=+a.TOOL;s["extruder"+(+a.TOOL||"")].target=+a.TEMP;s.toolhead.homed_axes="xyz"}
+  else if(/^(SETUP_|CAL_|TOUCH_)/.test(c)){const v=s.save_variables.variables,n=mac("_VNTC").tool_count,h=(l.match(/HEATER="?([^"]+)"?/)||[])[1];if(c==="SETUP_DONE")v["ok_"+a.STEP]=1;else if(c==="SETUP_HEAT")v[h==="heater_bed"?"ok_bed":/generic/.test(h)?"ok_"+h.split(" ")[1]:"ok_t"+(h.slice(8)||0)]=1;
+    else if(c==="CAL_PID"){for(let i=0;i<n;i++)if(h==="all"||h==="extruder"+(i||""))v["pid_extruder"+(i||"")]=1;if(h==="all"||h==="heater_bed")v.pid_heater_bed=1}
+    else if(c==="CAL_DOCK_SAVE"){if(this.dock==null)return"Go to the dock first";v[`t${this.dock}_dock_x`]=1;this.dock=null;mac("_VNTC").docks_calibrated=[...Array(n).keys()].every(i=>v[`t${i}_dock_x`])}
+    else if(c==="CAL_HEIGHT_SAVE"){if(tool.current>0)v[`t${tool.current}_offset_z`]=0;else v.ok_height=1}else if(c==="TOUCH_SAVE")S.tools.forEach(t=>v[`t${t.i}_touch`]=0);else if(c==="CAL_EXTRUDE_SAVE")v.rotation_distance=10;else if(c==="CAL_OFFSET_SAVE")v[`t${a.TOOL}_offset_x`]=a.X*.1;else if(c==="CAL_PRESSURE_SAVE")v[`t${a.TOOL}_pressure_advance`]=a.LINE*.005;else if(c==="CAL_VIBRATION_SAVE")v.shaper_x=+a.X}
+  else if(c==="BED_LEVEL"){tool.current=-1;mac("_LEVELING").running=true;setTimeout(()=>{mac("_LEVELING").running=false;this.mesh();alertAdd("Bed leveling finished",false)},4000)}
+  else if(c==="LOAD_FILAMENT"){const n=+a.TOOL,L=mac("_LOAD"),k=s["filament_switch_sensor bay"+(n+1)];s["extruder"+(n||"")].target=+a.TEMP;Object.assign(L,{stage:"heat",tool:n});setTimeout(()=>{if(L.stage!=="heat")return;L.stage="push";tool.current=n;if(k)k.filament_detected=true;draw()},5000)}
+  else if(c==="LOAD_NEXT"){const L=mac("_LOAD");V["bay"+(L.tool+1)+"_state"]="loaded";L.stage="idle"}else if(c==="LOAD_CANCEL"){const L=mac("_LOAD");s["extruder"+(L.tool||"")].target=0;L.stage="idle"}
+  else if(c==="UNLOAD_FILAMENT"||c==="UNLOAD_TOOLS"){const L=mac("_LOAD");L.q=(a.TOOLS||a.TOOL).split(",").map(p=>parseInt(p));if(L.q.includes(5)&&mac("_VARS_T5")){V.bay8_state="out";V.t5_fed=0;L.q=L.q.filter(n=>n!==5);if(tool.current===5)tool.current=-1}this.unl()}
+  else if(c==="UNLOAD_NEXT"){const n=mac("_LOAD").tool;s["extruder"+(n||"")].target=0;V["bay"+(n+1)+"_state"]="empty";this.unl()}
+  else if(c==="TPU_RUN")mac("_TPU").run=a.GO;else if(c==="TPU_STOP")mac("_TPU").run="idle";else if(c==="TPU_GRIPPED"){mac("_TPU").run="idle";V.t5_fed=0}
+  else if(c==="TPU_READY"){s.extruder5.target=+a.TEMP;s.extruder5.temperature=+a.TEMP;s.extruder5.can_extrude=true;tool.current=5}else if(c==="TPU_DONE"){tool.current=-1;s.extruder5.target=0}
+  else if(c==="TPU_FEED"){const m=+a.MM,hot=tool.current===5&&s.extruder5.can_extrude;V.t5_fed=clamp(V.t5_fed+m,0,hot?561:511);if(V.t5_fed>=561)V.bay8_state="loaded"}
+  else if(c==="BELT_CHECK")s.toolhead.homed_axes="xyz"}};
+
+const tick=()=>T("#clock",new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit",hour12:false}));tick();setInterval(tick,5000);
+if(DEMO)Sim.start();else connect();draw();
+</script></body></html>

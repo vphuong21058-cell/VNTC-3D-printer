@@ -1,0 +1,14 @@
+const {chromium}=require('/opt/node-tools/node_modules/playwright');const http=require('http'),fs=require('fs'),cp=require('child_process');
+const D='/mnt/project-files/vntc-software/touch/';
+const srv=http.createServer((q,r)=>{const f=D+(q.url.split('?')[0]==='/'?'index.html':q.url.slice(1).split('?')[0]);if(!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':'text/html'});fs.createReadStream(f).pipe(r)}).listen(8130);
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:800,height:480},deviceScaleFactor:2});
+p.on('pageerror',e=>console.log('PAGEERR',e.message));const cache={};await p.addInitScript(()=>{const o=setInterval;window.setInterval=(f,d,...a)=>d===1500&&/query_endstops/.test(f)?0:o(f,d,...a)});
+await p.route(/https:/,async r=>{const u=r.request().url();try{cache[u]??=cp.execFileSync('curl',['-sfL','--max-time','20',u],{maxBuffer:3e7});r.fulfill({body:cache[u],contentType:u.includes('css2')?'text/css':/woff/.test(u)?'font/woff2':'text/javascript',headers:{'access-control-allow-origin':'*'}})}catch(e){r.abort()}});
+await p.goto('http://127.0.0.1:8130/?kiosk#demo');await p.waitForTimeout(2500);
+const shot=async n=>{await p.waitForTimeout(350);await p.screenshot({path:'film/scr/'+n+'.png'})};
+const txt=(t)=>p.evaluate(t=>{const e=[...document.querySelectorAll('button')].filter(b=>b.offsetParent&&b.textContent.trim().includes(t));if(!e[0])return 'none '+t;e[0].click();return e[0].textContent},t);
+const ok=async(t)=>console.log(await txt(t));
+await shot('0home');
+console.log(await p.evaluate(()=>[...document.querySelectorAll('button')].filter(b=>b.offsetParent).map(b=>b.textContent.trim()).join('|')));
+global.p=p;await require('/home/user/film/capsteps.js')(p,shot,ok);
+await b.close();srv.close()})().catch(e=>{console.log(e);process.exit(1)});

@@ -1,0 +1,32 @@
+partdown 3
+part "Screen bracket" {
+// Holds the phone holder on the rack's front wall, at the top left
+ material "PETG"
+ made by print(walls: 4, infill: 40)
+ or made by print(process: "SLS"), material "PA12"
+ color "#3f7ea6"
+ param reach = 22 mm in 21..30 mm "Hinge distance from the wall"
+ // Flat plate that screws to the wall
+ sketch base_plan on xz { outline = rect(64 mm, 56 mm, center: [0, -14 mm], corner: 6 mm) }
+ base = extrude(base_plan, 4 mm)
+ // Two ears carry the hinge bolt
+ sketch ear_plan on yz(-16 mm) { ear = polygon([[-3 mm, -26 mm], [-3 mm, 8 mm], [-reach, 8 mm], [-reach, -8 mm]])
+  tip = circle(d: 16 mm, center: [-reach, 0])
+  outline = ear + tip }
+ left_ear = extrude(ear_plan, 6 mm)
+ sketch ear_plan_2 on yz(10 mm) { ear = polygon([[-3 mm, -26 mm], [-3 mm, 8 mm], [-reach, 8 mm], [-reach, -8 mm]])
+  tip = circle(d: 16 mm, center: [-reach, 0])
+  outline = ear + tip }
+ right_ear = extrude(ear_plan_2, 6 mm)
+ // The M4 hinge bolt goes through both ears
+ sketch bolt_plan on yz(20 mm) { hole = circle(d: 4.4 mm, center: [-reach, 0]) }
+ bolt_way = cut(bolt_plan, depth: 40 mm)
+ // Its six-sided head sinks into the left ear, so it can't turn with the knob
+ sketch head_plan on yz(-13 mm) { seat = ngon(6, across: 7.3 mm, center: [-reach, 0]) }
+ head_seat = cut(head_plan, depth: 4 mm)
+ sketch screw_plan on xz(10 mm) { holes = repeat(circle(d: 3.4 mm), at: grid(center: [0, -12 mm], count: [2, 2], step: [50 mm, 40 mm])) }
+ screws = cut(screw_plan, depth: 20 mm)
+ frame hinge = place(origin: [0, -reach, 0], z: [1, 0, 0], x: [0, 0, 1])
+ frame print_bed = place(base.back, at: [0, 0])
+ frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

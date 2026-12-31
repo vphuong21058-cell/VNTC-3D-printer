@@ -1,0 +1,147 @@
+Material,Stage,From,Part,Copies,Grams each,Grams total,File,Settings,Color
+ABS,1 Printer with 4 tools,Voron,a_drive_frame_lower,1,23.1,23.1,order-in-ABS/stage-1-printer-with-4-tools/voron_a_drive_frame_lower_QTY1.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,a_drive_frame_upper,1,22.5,22.5,order-in-ABS/stage-1-printer-with-4-tools/voron_a_drive_frame_upper_QTY1.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,b_drive_frame_lower,1,21.3,21.3,order-in-ABS/stage-1-printer-with-4-tools/voron_b_drive_frame_lower_QTY1.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,b_drive_frame_upper,1,22.1,22.1,order-in-ABS/stage-1-printer-with-4-tools/voron_b_drive_frame_upper_QTY1.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,belt_tensioner_a,2,1.9,3.8,order-in-ABS/stage-1-printer-with-4-tools/voron_belt_tensioner_a_QTY2.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,belt_tensioner_b,2,1.9,3.8,order-in-ABS/stage-1-printer-with-4-tools/voron_belt_tensioner_b_QTY2.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,cable_cover,1,7.5,7.5,order-in-ABS/stage-1-printer-with-4-tools/voron_cable_cover_QTY1.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,endstop_pod_D2F_switch,1,8.2,8.2,order-in-ABS/stage-1-printer-with-4-tools/voron_endstop_pod_D2F_switch_QTY1.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,front_idler_left_lower,1,7.9,7.9,order-in-ABS/stage-1-printer-with-4-tools/voron_front_idler_left_lower_QTY1.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,front_idler_left_upper,1,13.8,13.8,order-in-ABS/stage-1-printer-with-4-tools/voron_front_idler_left_upper_QTY1.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,front_idler_right_lower,1,13.6,13.6,order-in-ABS/stage-1-printer-with-4-tools/voron_front_idler_right_lower_QTY1.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,front_idler_right_upper,1,8.2,8.2,order-in-ABS/stage-1-printer-with-4-tools/voron_front_idler_right_upper_QTY1.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,nozzle_probe,1,6.8,6.8,order-in-ABS/stage-1-printer-with-4-tools/voron_nozzle_probe_QTY1.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,tensioner_left,1,7.3,7.3,order-in-ABS/stage-1-printer-with-4-tools/voron_tensioner_left_QTY1.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,tensioner_right,1,7.3,7.3,order-in-ABS/stage-1-printer-with-4-tools/voron_tensioner_right_QTY1.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,xy_joint_cable_bridge_2hole,1,8.8,8.8,order-in-ABS/stage-1-printer-with-4-tools/voron_xy_joint_cable_bridge_2hole_QTY1.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,xy_joint_left_lower_MGN12,1,30.9,30.9,order-in-ABS/stage-1-printer-with-4-tools/voron_xy_joint_left_lower_MGN12_QTY1.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,xy_joint_left_upper_MGN12,1,11.7,11.7,order-in-ABS/stage-1-printer-with-4-tools/voron_xy_joint_left_upper_MGN12_QTY1.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,xy_joint_right_lower_MGN12,1,31.5,31.5,order-in-ABS/stage-1-printer-with-4-tools/voron_xy_joint_right_lower_MGN12_QTY1.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,xy_joint_right_upper_MGN12,1,11.2,11.2,order-in-ABS/stage-1-printer-with-4-tools/voron_xy_joint_right_upper_MGN12_QTY1.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,z_belt_clip_lower,4,2.4,9.6,order-in-ABS/stage-1-printer-with-4-tools/voron_z_belt_clip_lower_QTY4.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,z_belt_clip_upper,4,2.5,10.0,order-in-ABS/stage-1-printer-with-4-tools/voron_z_belt_clip_upper_QTY4.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,z_chain_bottom_anchor,1,9.2,9.2,order-in-ABS/stage-1-printer-with-4-tools/voron_z_chain_bottom_anchor_QTY1.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,z_chain_guide,1,5.7,5.7,order-in-ABS/stage-1-printer-with-4-tools/voron_z_chain_guide_QTY1.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,z_chain_retainer_bracket,2,0.5,1.0,order-in-ABS/stage-1-printer-with-4-tools/voron_z_chain_retainer_bracket_QTY2.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,z_drive_baseplate_a,2,10.1,20.2,order-in-ABS/stage-1-printer-with-4-tools/voron_z_drive_baseplate_a_QTY2.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,z_drive_baseplate_b,2,10.1,20.2,order-in-ABS/stage-1-printer-with-4-tools/voron_z_drive_baseplate_b_QTY2.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,z_drive_main_a,2,38.9,77.8,order-in-ABS/stage-1-printer-with-4-tools/voron_z_drive_main_a_QTY2.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,z_drive_main_b,2,38.9,77.8,order-in-ABS/stage-1-printer-with-4-tools/voron_z_drive_main_b_QTY2.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,z_drive_retainer_a,2,19.0,38.0,order-in-ABS/stage-1-printer-with-4-tools/voron_z_drive_retainer_a_QTY2.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,z_drive_retainer_b,2,19.0,38.0,order-in-ABS/stage-1-printer-with-4-tools/voron_z_drive_retainer_b_QTY2.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,z_joint_lower,4,8.8,35.2,order-in-ABS/stage-1-printer-with-4-tools/voron_z_joint_lower_QTY4.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,z_joint_upper,4,6.4,25.6,order-in-ABS/stage-1-printer-with-4-tools/voron_z_joint_upper_QTY4.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,z_motor_mount_a,2,11.5,23.0,order-in-ABS/stage-1-printer-with-4-tools/voron_z_motor_mount_a_QTY2.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,z_motor_mount_b,2,11.5,23.0,order-in-ABS/stage-1-printer-with-4-tools/voron_z_motor_mount_b_QTY2.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,z_tensioner_9mm,4,8.0,32.0,order-in-ABS/stage-1-printer-with-4-tools/voron_z_tensioner_9mm_QTY4.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,z_tensioner_bracket_a,2,12.6,25.2,order-in-ABS/stage-1-printer-with-4-tools/voron_z_tensioner_bracket_a_QTY2.stl,ABS,Black
+ABS,1 Printer with 4 tools,Voron,z_tensioner_bracket_b,2,12.6,25.2,order-in-ABS/stage-1-printer-with-4-tools/voron_z_tensioner_bracket_b_QTY2.stl,ABS,Black
+ABS,1 Printer with 4 tools,YUDX,404_part_fan_mount_slim,1,28.1,28.1,order-in-ABS/stage-1-printer-with-4-tools/yudx_404_part_fan_mount_slim_QTY1.stl,ABS,Black
+ABS,1 Printer with 4 tools,YUDX,410_tool_front,4,9.5,38.0,order-in-ABS/stage-1-printer-with-4-tools/yudx_410_tool_front_QTY4.stl,ABS,Black
+ABS,1 Printer with 4 tools,YUDX,413_dock_air_guide,4,4.4,17.6,order-in-ABS/stage-1-printer-with-4-tools/yudx_413_dock_air_guide_QTY4.stl,ABS,Black
+ABS,1 Printer with 4 tools,YUDX,414_nozzle_cleaner,4,11.1,44.4,order-in-ABS/stage-1-printer-with-4-tools/yudx_414_nozzle_cleaner_QTY4.stl,ABS,Black
+ABS,6 Tools 5 and 6,Upgrade,tpu_tool_front,1,9.6,9.6,order-in-ABS/stage-6-tools-5-and-6/upgrade_tpu_tool_front_QTY1.stl,ABS,Black
+ABS,6 Tools 5 and 6,YUDX,410_tool_front,1,9.5,9.5,order-in-ABS/stage-6-tools-5-and-6/yudx_410_tool_front_QTY1.stl,ABS,Black
+ABS,6 Tools 5 and 6,YUDX,413_dock_air_guide,2,4.4,8.8,order-in-ABS/stage-6-tools-5-and-6/yudx_413_dock_air_guide_QTY2.stl,ABS,Black
+ABS,6 Tools 5 and 6,YUDX,414_nozzle_cleaner,2,11.1,22.2,order-in-ABS/stage-6-tools-5-and-6/yudx_414_nozzle_cleaner_QTY2.stl,ABS,Black
+PETG,1 Printer with 4 tools,Voron,Octopus_bracket_set,1,9.6,9.6,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_Octopus_bracket_set_QTY1.stl,Strong,Green
+PETG,1 Printer with 4 tools,Voron,PSU_stabilizer_50mm,1,4.7,4.7,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_PSU_stabilizer_50mm_QTY1.stl,Strong,Green
+PETG,1 Printer with 4 tools,Voron,belt_guard_a,2,5.4,10.8,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_belt_guard_a_QTY2.stl,Light,Black
+PETG,1 Printer with 4 tools,Voron,belt_guard_b,2,5.4,10.8,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_belt_guard_b_QTY2.stl,Light,Black
+PETG,1 Printer with 4 tools,Voron,bottom_panel_clip,4,4.0,16.0,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_bottom_panel_clip_QTY4.stl,Strong,Black
+PETG,1 Printer with 4 tools,Voron,bottom_panel_hinge,2,5.0,10.0,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_bottom_panel_hinge_QTY2.stl,Strong,Black
+PETG,1 Printer with 4 tools,Voron,corner_panel_clip_4mm,8,3.5,28.0,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_corner_panel_clip_4mm_QTY8.stl,Strong,Black
+PETG,1 Printer with 4 tools,Voron,deck_support_3mm,8,1.4,11.2,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_deck_support_3mm_QTY8.stl,Strong,Black
+PETG,1 Printer with 4 tools,Voron,door_hinge,6,6.3,37.8,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_door_hinge_QTY6.stl,Strong,Black
+PETG,1 Printer with 4 tools,Voron,fan_grill_a,2,6.0,12.0,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_fan_grill_a_QTY2.stl,Light,Black
+PETG,1 Printer with 4 tools,Voron,fan_grill_b,2,6.0,12.0,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_fan_grill_b_QTY2.stl,Light,Black
+PETG,1 Printer with 4 tools,Voron,fan_grill_retainer,2,4.1,8.2,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_fan_grill_retainer_QTY2.stl,Light,Black
+PETG,1 Printer with 4 tools,Voron,front_skirt_a_250,1,25.1,25.1,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_front_skirt_a_250_QTY1.stl,Light,Black
+PETG,1 Printer with 4 tools,Voron,front_skirt_b_250,1,25.1,25.1,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_front_skirt_b_250_QTY1.stl,Light,Black
+PETG,1 Printer with 4 tools,Voron,handle_a,2,5.0,10.0,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_handle_a_QTY2.stl,Strong,Black
+PETG,1 Printer with 4 tools,Voron,handle_b,2,5.0,10.0,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_handle_b_QTY2.stl,Strong,Black
+PETG,1 Printer with 4 tools,Voron,keystone_blank_insert,1,2.9,2.9,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_keystone_blank_insert_QTY1.stl,Strong,Black
+PETG,1 Printer with 4 tools,Voron,keystone_panel,1,35.7,35.7,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_keystone_panel_QTY1.stl,Light,Black
+PETG,1 Printer with 4 tools,Voron,latch,2,4.4,8.8,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_latch_QTY2.stl,Strong,Black
+PETG,1 Printer with 4 tools,Voron,lrs_200_psu_bracket,2,9.4,18.8,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_lrs_200_psu_bracket_QTY2.stl,Strong,Green
+PETG,1 Printer with 4 tools,Voron,midspan_panel_clip_4mm,7,2.3,16.1,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_midspan_panel_clip_4mm_QTY7.stl,Strong,Black
+PETG,1 Printer with 4 tools,Voron,pcb_din_clip,3,6.9,20.7,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_pcb_din_clip_QTY3.stl,Strong,Green
+PETG,1 Printer with 4 tools,Voron,power_inlet_IECGS_1mm,1,44.8,44.8,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_power_inlet_IECGS_1mm_QTY1.stl,Strong,Black
+PETG,1 Printer with 4 tools,Voron,rear_center_skirt_250,1,30.2,30.2,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_rear_center_skirt_250_QTY1.stl,Light,Black
+PETG,1 Printer with 4 tools,Voron,side_fan_support,2,31.3,62.6,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_side_fan_support_QTY2.stl,Light,Green
+PETG,1 Printer with 4 tools,Voron,side_skirt_a_250,2,22.2,44.4,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_side_skirt_a_250_QTY2.stl,Light,Black
+PETG,1 Printer with 4 tools,Voron,side_skirt_b_250,2,22.2,44.4,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_side_skirt_b_250_QTY2.stl,Light,Black
+PETG,1 Printer with 4 tools,Voron,wago_221-415_mount_3by5,1,12.2,12.2,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_wago_221-415_mount_3by5_QTY1.stl,Strong,Green
+PETG,1 Printer with 4 tools,Voron,z_belt_cover_a,2,6.8,13.6,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_z_belt_cover_a_QTY2.stl,Light,Black
+PETG,1 Printer with 4 tools,Voron,z_belt_cover_b,2,6.8,13.6,print-at-home-in-PETG/stage-1-printer-with-4-tools/voron_z_belt_cover_b_QTY2.stl,Light,Black
+PETG,1 Printer with 4 tools,YUDX,401_carriage_mount_slim,1,60.4,60.4,print-at-home-in-PETG/stage-1-printer-with-4-tools/yudx_401_carriage_mount_slim_QTY1.stl,Strong,Black
+PETG,1 Printer with 4 tools,YUDX,402_front_cover_slim,1,18.8,18.8,print-at-home-in-PETG/stage-1-printer-with-4-tools/yudx_402_front_cover_slim_QTY1.stl,Strong,Black
+PETG,1 Printer with 4 tools,YUDX,403_back_cover_slim,1,9.5,9.5,print-at-home-in-PETG/stage-1-printer-with-4-tools/yudx_403_back_cover_slim_QTY1.stl,Strong,Black
+PETG,1 Printer with 4 tools,YUDX,405_hotend_fan_mount,1,7.3,7.3,print-at-home-in-PETG/stage-1-printer-with-4-tools/yudx_405_hotend_fan_mount_QTY1.stl,Strong,Black
+PETG,1 Printer with 4 tools,YUDX,406_extruder_housing,1,24.2,24.2,print-at-home-in-PETG/stage-1-printer-with-4-tools/yudx_406_extruder_housing_QTY1.stl,Strong,Black
+PETG,1 Printer with 4 tools,YUDX,407_gear_spacer,1,3.1,3.1,print-at-home-in-PETG/stage-1-printer-with-4-tools/yudx_407_gear_spacer_QTY1.stl,Strong,Black
+PETG,1 Printer with 4 tools,YUDX,408_gear_spacer_mirror,1,3.1,3.1,print-at-home-in-PETG/stage-1-printer-with-4-tools/yudx_408_gear_spacer_mirror_QTY1.stl,Strong,Black
+PETG,1 Printer with 4 tools,YUDX,409_rack_spacer,1,2.4,2.4,print-at-home-in-PETG/stage-1-printer-with-4-tools/yudx_409_rack_spacer_QTY1.stl,Strong,Black
+PETG,1 Printer with 4 tools,YUDX,411_tool_back,4,4.0,16.0,print-at-home-in-PETG/stage-1-printer-with-4-tools/yudx_411_tool_back_QTY4.stl,Strong,Black
+PETG,1 Printer with 4 tools,YUDX,412_quick_dock,4,51.3,205.2,print-at-home-in-PETG/stage-1-printer-with-4-tools/yudx_412_quick_dock_QTY4.stl,Strong,Black
+PETG,1 Printer with 4 tools,Upgrade,dock_block,4,2.3,9.2,print-at-home-in-PETG/stage-1-printer-with-4-tools/upgrade_dock_block_QTY4.stl,Strong,Black
+PETG,1 Printer with 4 tools,Upgrade,dock_knob,4,1.2,4.8,print-at-home-in-PETG/stage-1-printer-with-4-tools/upgrade_dock_knob_QTY4.stl,Strong,Green
+PETG,1 Printer with 4 tools,Upgrade,tube_holder,4,4.2,16.8,print-at-home-in-PETG/stage-1-printer-with-4-tools/upgrade_tube_holder_QTY4.stl,Strong,Black
+PETG,1 Printer with 4 tools,Upgrade,stage1_tube_guide,1,22.8,22.8,print-at-home-in-PETG/stage-1-printer-with-4-tools/upgrade_stage1_tube_guide_QTY1.stl,Light,Black
+PETG,1 Printer with 4 tools,Upgrade,cable_clip,6,0.6,3.6,print-at-home-in-PETG/stage-1-printer-with-4-tools/upgrade_cable_clip_QTY6.stl,Strong,Black
+PETG,1 Printer with 4 tools,Upgrade,cable_box,1,61.6,61.6,print-at-home-in-PETG/stage-1-printer-with-4-tools/upgrade_cable_box_QTY1.stl,Light,Black
+PETG,1 Printer with 4 tools,Upgrade,cable_box_lid,1,21.3,21.3,print-at-home-in-PETG/stage-1-printer-with-4-tools/upgrade_cable_box_lid_QTY1.stl,Light,Black
+PETG,2 Rack,VNTC,trim_front,2,10.9,21.8,print-at-home-in-PETG/stage-2-rack/vntc_trim_front_QTY2.stl,Light,Green
+PETG,2 Rack,VNTC,trim_side,4,13.1,52.4,print-at-home-in-PETG/stage-2-rack/vntc_trim_side_QTY4.stl,Light,Green
+PETG,2 Rack,VNTC,trim_back,2,11.7,23.4,print-at-home-in-PETG/stage-2-rack/vntc_trim_back_QTY2.stl,Light,Green
+PETG,2 Rack,Upgrade,desiccant_tray,2,34.9,69.8,print-at-home-in-PETG/stage-2-rack/upgrade_desiccant_tray_QTY2.stl,Light,Green
+PETG,2 Rack,Upgrade,dryer_passage,1,9.4,9.4,print-at-home-in-PETG/stage-2-rack/upgrade_dryer_passage_QTY1.stl,Strong,Green
+PETG,2 Rack,Upgrade,filament_passage,6,7.4,44.4,print-at-home-in-PETG/stage-2-rack/upgrade_filament_passage_QTY6.stl,Strong,Green
+PETG,2 Rack,Upgrade,hinge_base,2,24.8,49.6,print-at-home-in-PETG/stage-2-rack/upgrade_hinge_base_QTY2.stl,Strong,Black
+PETG,2 Rack,Upgrade,hinge_leaf,2,10.9,21.8,print-at-home-in-PETG/stage-2-rack/upgrade_hinge_leaf_QTY2.stl,Strong,Black
+PETG,2 Rack,Upgrade,lid_handle,1,29.3,29.3,print-at-home-in-PETG/stage-2-rack/upgrade_lid_handle_QTY1.stl,Light,Black
+PETG,2 Rack,Upgrade,loading_guide,3,28.4,85.2,print-at-home-in-PETG/stage-2-rack/upgrade_loading_guide_QTY3.stl,Light,Green
+PETG,2 Rack,Upgrade,roller_saddle,4,14.2,56.8,print-at-home-in-PETG/stage-2-rack/upgrade_roller_saddle_QTY4.stl,Strong,Green
+PETG,2 Rack,Upgrade,spool_roller,12,6.5,78.0,print-at-home-in-PETG/stage-2-rack/upgrade_spool_roller_QTY12.stl,Light,Green
+PETG,2 Rack,Upgrade,tpu_passage,1,9.5,9.5,print-at-home-in-PETG/stage-2-rack/upgrade_tpu_passage_QTY1.stl,Strong,Green
+PETG,3 Chute,Upgrade,chute,1,25.0,25.0,print-at-home-in-PETG/stage-3-chute/upgrade_chute_QTY1.stl,Light,Green
+PETG,3 Chute,Upgrade,purge_base,1,27.3,27.3,print-at-home-in-PETG/stage-3-chute/upgrade_purge_base_QTY1.stl,Light,Green
+PETG,3 Chute,Upgrade,nozzle_switch_holder,1,14.0,14.0,print-at-home-in-PETG/stage-3-chute/upgrade_nozzle_switch_holder_QTY1.stl,Strong,Black
+PETG,3 Chute,Upgrade,nozzle_switch_arm,1,1.4,1.4,print-at-home-in-PETG/stage-3-chute/upgrade_nozzle_switch_arm_QTY1.stl,Strong,Green
+PETG,3 Chute,Upgrade,purge_flap_clamp,1,0.7,0.7,print-at-home-in-PETG/stage-3-chute/upgrade_purge_flap_clamp_QTY1.stl,Light,Black
+PETG,3 Chute,Upgrade,waste_bin,1,46.1,46.1,print-at-home-in-PETG/stage-3-chute/upgrade_waste_bin_QTY1.stl,Light,Black
+PETG,3 Chute,Upgrade,waste_bin_rail,1,73.7,73.7,print-at-home-in-PETG/stage-3-chute/upgrade_waste_bin_rail_QTY1.stl,Light,Black
+PETG,5 Dryer,VNTC,trim_box_side,2,10.1,20.2,print-at-home-in-PETG/stage-5-dryer/vntc_trim_box_side_QTY2.stl,Light,Green
+PETG,5 Dryer,VNTC,trim_box_end,2,7.8,15.6,print-at-home-in-PETG/stage-5-dryer/vntc_trim_box_end_QTY2.stl,Light,Green
+PETG,5 Dryer,Upgrade,dryer_handle,1,11.6,11.6,print-at-home-in-PETG/stage-5-dryer/upgrade_dryer_handle_QTY1.stl,Light,Black
+PETG,5 Dryer,Upgrade,dryer_roller,4,6.5,26.0,print-at-home-in-PETG/stage-5-dryer/upgrade_dryer_roller_QTY4.stl,Light,Green
+PETG,5 Dryer,Upgrade,dryer_saddle,4,14.2,56.8,print-at-home-in-PETG/stage-5-dryer/upgrade_dryer_saddle_QTY4.stl,Strong,Green
+PETG,5 Dryer,Upgrade,vent_body,1,14.5,14.5,print-at-home-in-PETG/stage-5-dryer/upgrade_vent_body_QTY1.stl,Light,Black
+PETG,5 Dryer,Upgrade,vent_cap,1,5.4,5.4,print-at-home-in-PETG/stage-5-dryer/upgrade_vent_cap_QTY1.stl,Light,Black
+PETG,5 Dryer,Upgrade,vent_shutter,1,2.0,2.0,print-at-home-in-PETG/stage-5-dryer/upgrade_vent_shutter_QTY1.stl,Light,Black
+PETG,5 Dryer,Upgrade,dryer_loading_funnels,1,46.7,46.7,print-at-home-in-PETG/stage-5-dryer/upgrade_dryer_loading_funnels_QTY1.stl,Strong,Black
+PETG,5 Dryer,Upgrade,tpu_hand_wheel,1,4.5,4.5,print-at-home-in-PETG/stage-5-dryer/upgrade_tpu_hand_wheel_QTY1.stl,Strong,Green
+PETG,5 Dryer,Upgrade,tpu_pressure_lever,1,3.1,3.1,print-at-home-in-PETG/stage-5-dryer/upgrade_tpu_pressure_lever_QTY1.stl,Strong,Green
+PETG,5 Dryer,Upgrade,cable_pad,1,1.8,1.8,print-at-home-in-PETG/stage-5-dryer/upgrade_cable_pad_QTY1.stl,Strong,Black
+PETG,5 Dryer,Upgrade,cable_bushing,1,0.9,0.9,print-at-home-in-PETG/stage-5-dryer/upgrade_cable_bushing_QTY1.stl,Strong,Black
+PETG,6 Tools 5 and 6,Upgrade,tpu_extruder_bracket,1,18.7,18.7,print-at-home-in-PETG/stage-6-tools-5-and-6/upgrade_tpu_extruder_bracket_QTY1.stl,Strong,Black
+PETG,6 Tools 5 and 6,Upgrade,tpu_tool_back,1,4.1,4.1,print-at-home-in-PETG/stage-6-tools-5-and-6/upgrade_tpu_tool_back_QTY1.stl,Strong,Black
+PETG,6 Tools 5 and 6,YUDX,411_tool_back,1,4.0,4.0,print-at-home-in-PETG/stage-6-tools-5-and-6/yudx_411_tool_back_QTY1.stl,Strong,Black
+PETG,6 Tools 5 and 6,YUDX,412_quick_dock,2,51.3,102.6,print-at-home-in-PETG/stage-6-tools-5-and-6/yudx_412_quick_dock_QTY2.stl,Strong,Black
+PETG,6 Tools 5 and 6,Upgrade,dock_block,2,2.3,4.6,print-at-home-in-PETG/stage-6-tools-5-and-6/upgrade_dock_block_QTY2.stl,Strong,Black
+PETG,6 Tools 5 and 6,Upgrade,dock_knob,2,1.2,2.4,print-at-home-in-PETG/stage-6-tools-5-and-6/upgrade_dock_knob_QTY2.stl,Strong,Green
+PETG,6 Tools 5 and 6,Upgrade,tube_holder,2,4.2,8.4,print-at-home-in-PETG/stage-6-tools-5-and-6/upgrade_tube_holder_QTY2.stl,Strong,Black
+PETG,2 Rack,Upgrade,screen_bracket,1,20.4,20.4,print-at-home-in-PETG/stage-2-rack/upgrade_screen_bracket_QTY1.stl,Strong,Black
+PETG,2 Rack,Upgrade,screen_back_frame,1,26.7,26.7,print-at-home-in-PETG/stage-2-rack/wait-for-the-screen/upgrade_screen_back_frame_QTY1.stl,Strong,Black
+PETG,2 Rack,Upgrade,screen_front_frame,1,21.0,21.0,print-at-home-in-PETG/stage-2-rack/wait-for-the-screen/upgrade_screen_front_frame_QTY1.stl,Light,Black
+PETG,2 Rack,Upgrade,screen_spacer,4,0.4,1.6,print-at-home-in-PETG/stage-2-rack/wait-for-the-screen/upgrade_screen_spacer_QTY4.stl,Strong,Black
+PETG,2 Rack,Upgrade,screen_knob,1,3.5,3.5,print-at-home-in-PETG/stage-2-rack/upgrade_screen_knob_QTY1.stl,Strong,Green
+PETG,2 Rack,Upgrade,cable_clip,7,0.6,4.2,print-at-home-in-PETG/stage-2-rack/upgrade_cable_clip_QTY7.stl,Strong,Black
+PETG,2 Rack,Upgrade,cable_pad,4,1.8,7.2,print-at-home-in-PETG/stage-2-rack/upgrade_cable_pad_QTY4.stl,Strong,Black
+PETG,2 Rack,Upgrade,cable_bushing,1,0.9,0.9,print-at-home-in-PETG/stage-2-rack/upgrade_cable_bushing_QTY1.stl,Strong,Black
+PETG,2 Rack,Upgrade,camera_housing,1,74.1,74.1,print-at-home-in-PETG/stage-2-rack/upgrade_camera_housing_QTY1.stl,Light,Black
+PETG,2 Rack,Upgrade,camera_cover,1,17.8,17.8,print-at-home-in-PETG/stage-2-rack/upgrade_camera_cover_QTY1.stl,Light,Black
+PETG,2 Rack,Upgrade,front_cable_tray,3,12.9,38.7,print-at-home-in-PETG/stage-2-rack/upgrade_front_cable_tray_QTY3.stl,Light,Black
+PETG,Extras,Upgrade,usb_mount,1,35.1,35.1,print-at-home-in-PETG/extras/upgrade_usb_mount_QTY1.stl,Strong,Black
+PETG,Extras,Upgrade,air_flap,1,36.9,36.9,print-at-home-in-PETG/extras/upgrade_air_flap_QTY1.stl,Light,Green

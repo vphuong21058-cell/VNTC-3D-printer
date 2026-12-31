@@ -1,0 +1,28 @@
+partdown 3
+part "Screen front frame" {
+// Covers the bare board's edges and corner ears, and clamps the screen to the back frame
+ material "PETG"
+ made by print(walls: 3, infill: 15)
+ or made by print(process: "SLS"), material "PA12"
+ color "#3f7ea6"
+ param hole_x = 156.9 mm in 140..175 mm "Screen's corner hole spacing, across"
+ param hole_z = 114.96 mm in 90..130 mm "Screen's corner hole spacing, up"
+ param glass = 6.5 mm in 5.5..10 mm "Board front to glass front"
+ param view_x = 157 mm in 130..160 mm "Window width"
+ param view_z = 89 mm in 70..95 mm "Window height"
+ // y = 0 is the front of the circuit board
+ sketch face_plan on xz(glass) { outline = rect(hole_x + 14.1 mm, hole_z + 14 mm, corner: 7 mm) - rect(view_x, view_z, corner: 3 mm) }
+ face = extrude(face_plan, 2 mm)
+ sketch wall_plan on xz(-1.6 mm) { outline = rect(hole_x + 14.1 mm, hole_z + 14 mm, corner: 7 mm) - rect(hole_x + 10.9 mm, hole_z + 10.8 mm, corner: 5.4 mm) }
+ wall = extrude(wall_plan, glass + 2 mm)
+ // Four corner blocks each hold an M3 nut
+ sketch block_plan on xz { blocks = repeat(rect(12.5 mm, 9 mm), at: [[-hole_x / 2 - 0.5 mm, hole_z / 2 + 1 mm], [hole_x / 2 + 0.5 mm, hole_z / 2 + 1 mm], [-hole_x / 2 - 0.5 mm, -hole_z / 2 - 1 mm], [hole_x / 2 + 0.5 mm, -hole_z / 2 - 1 mm]]) }
+ blocks = extrude(block_plan, glass + 0.5 mm)
+ sketch screw_plan on xz(5.3 mm) { holes = repeat(circle(d: 3.4 mm), at: grid(count: [2, 2], step: [hole_x, hole_z])) }
+ screws = cut(screw_plan, depth: 10 mm)
+ // The nuts slide in from the middle, before the screen goes in
+ sketch nut_plan on xz(4.2 mm) { slots = repeat(rect(11 mm, 5.7 mm), at: [[2.1 mm - hole_x / 2, hole_z / 2], [hole_x / 2 - 2.1 mm, hole_z / 2], [2.1 mm - hole_x / 2, -hole_z / 2], [hole_x / 2 - 2.1 mm, -hole_z / 2]]) }
+ nuts = cut(nut_plan, depth: 2.7 mm)
+ frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+ frame print_bed = place(origin: [0, -2 mm - glass, 0], z: [0, 1, 0], x: [1, 0, 0])
+}

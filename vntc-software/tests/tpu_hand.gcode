@@ -1,0 +1,45 @@
+; everything cold, not homed, T5 in its dock
+TPU_RUN GO=grab
+_TPU_TICKS N=3
+TPU_GRIPPED
+_EXPECT_TPU RUN=idle FED=0
+TPU_FEED MM=20
+TPU_FEED MM=-5
+_EXPECT_TPU RUN=idle FED=15
+TPU_RUN GO=in
+_TPU_TICKS N=101
+; it stops by itself 50 mm before the nozzle
+_EXPECT_TPU RUN=idle FED=511
+TPU_READY TEMP=225
+_EXPECT TOOL=5
+_EXPECT_DRIVE SHARED=none RACK=extruder5
+TPU_FEED MM=50
+_EXPECT_TPU RUN=idle FED=531
+TPU_FEED MM=20
+TPU_FEED MM=20
+_EXPECT_TPU RUN=idle FED=561
+_EXPECT_BAY BAY=8 STATE=loaded
+TPU_DONE
+_EXPECT TOOL=-1
+_EXPECT_TARGET HEATER=extruder5 IS=0
+UNLOAD_FILAMENT TOOL=5 TEMP=225
+_EXPECT_BAY BAY=8 STATE=out
+_EXPECT_TPU RUN=idle FED=0
+; a run can be stopped and taken back out
+TPU_FEED MM=10
+TPU_RUN GO=out
+_TPU_TICKS N=10
+_EXPECT_TPU RUN=idle FED=0
+_EXPECT_BAY BAY=8 STATE=empty
+; nobody confirms the grip: it stops by itself
+TPU_RUN GO=grab
+_TPU_TICKS N=37
+_EXPECT_TPU RUN=grab FED=0
+_TPU_TICKS N=2
+_EXPECT_TPU RUN=idle FED=0
+; steps also work in the tube while T5 is on the head
+TPU_READY TEMP=225
+TPU_FEED MM=30
+_EXPECT_TPU RUN=idle FED=30
+_EXPECT_DRIVE SHARED=none RACK=extruder5
+_LAST_LINE

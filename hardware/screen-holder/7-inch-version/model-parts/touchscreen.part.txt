@@ -1,0 +1,27 @@
+partdown 3
+part "7 inch HDMI touchscreen" {
+// Board outline and holes from Waveshare's drawing. Hole size, ports and depth are rough: measure yours
+ material "Glass"
+ mass 0.27 kg
+ color "#1f5fa8"
+ bought
+ designation "Bare 7 inch 1024 x 600 HDMI screen with USB touch, Waveshare 7inch HDMI LCD (C) layout"
+ // y = 0 is the back of the circuit board
+ sketch board_plan on xz { board = rect(164.9 mm, 106.96 mm)
+  ears = repeat(rect(8 mm, 124.27 mm, corner: 3.9 mm), at: [[-78.45 mm, 0], [78.45 mm, 0]])
+  outline = board + ears - repeat(circle(d: 3.5 mm), at: grid(count: [2, 2], step: [156.9 mm, 114.96 mm])) }
+ board = extrude(board_plan, 1.6 mm)
+ sketch panel_plan on xz(1.6 mm) { outline = rect(164.4 mm, 100 mm) }
+ panel = extrude(panel_plan, 6 mm)
+ color panel "#14181c"
+ sketch view_plan on xz(7.6 mm) { outline = rect(154.21 mm, 85.92 mm) }
+ view = extrude(view_plan, 0.3 mm)
+ color view "#20303a"
+ sketch hdmi_plan on xz { outline = rect(12 mm, 15 mm, center: [77.4 mm, 36.5 mm]) }
+ hdmi = extrude(hdmi_plan, 6 mm, down: true)
+ color hdmi "#c9a94a"
+ sketch usb_plan on xz { outline = rect(6 mm, 8 mm, center: [79.8 mm, 16.5 mm]) }
+ usb = extrude(usb_plan, 3 mm, down: true)
+ color usb "#b9bec4"
+ frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

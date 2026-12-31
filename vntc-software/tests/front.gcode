@@ -1,0 +1,21 @@
+; from a spot between the parked tools the head goes straight out before anything else
+G28
+T1
+G90
+G1 X59 Y15 Z30 F6000
+T0
+_EXPECT TOOL=0
+G1 X15 Y15 F6000
+G28 X
+_EXPECT_POS Y=25
+; the drop spot is entered and left at the tool's own dock
+G1 X100 Y100 Z30 F6000
+_DROP_SPOT GO=1
+_EXPECT_POS X=15 Y=5 Z=30
+_DROP_SPOT GO=0
+_EXPECT_POS X=15 Y=25 Z=30
+_PURGE_LINE
+_EXPECT_POS X=125 Y=25
+EXCLUDE_OBJECT_DEFINE NAME=ok CENTER=100,100 POLYGON=[[90,30],[110,30],[110,120]]
+PRINT_START BED=60 TEMP=210 TOOL=0
+_LAST_LINE

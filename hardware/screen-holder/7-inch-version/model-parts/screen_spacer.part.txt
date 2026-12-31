@@ -1,0 +1,13 @@
+partdown 3
+part "Screen spacer" {
+// Keeps the screen's electronics clear of the back frame
+ material "PETG"
+ made by print(walls: 4, infill: 40)
+ or made by print(process: "SLS"), material "PA12"
+ color "#3f7ea6"
+ param length = 9 mm in 6..15 mm "Length"
+ sketch plan on xz { outline = circle(d: 7.6 mm) - circle(d: 3.6 mm) }
+ body = extrude(plan, length)
+ frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+ frame print_bed = place(body.back, at: [0, 0])
+}

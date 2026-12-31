@@ -1,0 +1,19 @@
+# Shows VNTC I Touch full screen on a display plugged into the Raspberry Pi.
+[Unit]
+Description=VNTC I Touch on the printer's own screen
+After=nginx.service systemd-user-sessions.service
+Conflicts=getty@tty1.service
+
+[Service]
+User=@USER@
+PAMName=login
+TTYPath=/dev/tty1
+TTYReset=yes
+TTYVHangup=yes
+StandardInput=tty-fail
+ExecStart=/usr/bin/cage -- @CHROMIUM@ --kiosk --noerrdialogs --disable-infobars --disable-pinch --no-first-run --ozone-platform=wayland http://localhost:8090/?kiosk
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

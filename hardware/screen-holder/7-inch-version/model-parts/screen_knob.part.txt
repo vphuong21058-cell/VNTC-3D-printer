@@ -1,0 +1,17 @@
+partdown 3
+part "Screen hand knob" {
+// Holds an M4 nut. One sets the tilt, one clamps the shelf
+ material "PETG"
+ made by print(walls: 4, infill: 40)
+ or made by print(process: "SLS"), material "PA12"
+ color "#f28c28"
+ sketch plan on xy { outline = circle(d: 17 mm) - repeat(circle(d: 3.4 mm), at: [[9 mm, 0], [4.5 mm, 7.794 mm], [-4.5 mm, 7.794 mm], [-9 mm, 0], [-4.5 mm, -7.794 mm], [4.5 mm, -7.794 mm]]) }
+ body = extrude(plan, 16 mm)
+ sketch bore_plan on xy(20 mm) { bore = circle(d: 4.4 mm) }
+ bore = cut(bore_plan, depth: 24 mm)
+ // The nut is pressed to the bottom of this pocket
+ sketch nut_plan on xy(20 mm) { pocket = ngon(6, across: 7.1 mm) }
+ nut_pocket = cut(nut_plan, depth: 16 mm)
+ frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+ frame print_bed = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

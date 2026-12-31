@@ -1,0 +1,10 @@
+[Unit]
+Description=VNTC I camera picture
+After=network.target
+[Service]
+User=@USER@
+ExecStart=@DIR@/vntc-camera.sh
+Restart=always
+RestartSec=10
+[Install]
+WantedBy=multi-user.target

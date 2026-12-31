@@ -1,0 +1,14 @@
+; T0 runs out and T2 holds the same filament; T1 holds another one
+_SET_OFFSETS
+AUTO_REFILL ON=1
+SAVE_VARIABLE VARIABLE=bay1_filament VALUE='"PETG #ffffff"'
+SAVE_VARIABLE VARIABLE=bay2_filament VALUE='"PLA #ffffff"'
+SAVE_VARIABLE VARIABLE=bay3_filament VALUE='"PETG #ffffff"'
+_BAY_STATE BAY=3 STATE=loaded
+PRINT_START TOOL=0 TEMP=230
+G1 X90 Y80 Z2 F3000
+_RUNOUT
+_EXPECT TOOL=2 EXTRUDER=extruder2
+_EXPECT_POS X=90 Y=80 Z=2
+_EXPECT_BAY BAY=1 STATE=rest
+_LAST_LINE

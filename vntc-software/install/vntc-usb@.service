@@ -1,0 +1,11 @@
+# Started by 99-vntc-usb.rules when a USB stick is plugged in, stopped when it is pulled out.
+[Unit]
+Description=USB stick %I for the printer
+BindsTo=dev-%i.device
+After=dev-%i.device
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/lib/vntc/vntc-usb.sh add %I
+ExecStop=/usr/local/lib/vntc/vntc-usb.sh remove %I

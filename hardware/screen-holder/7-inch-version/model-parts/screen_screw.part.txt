@@ -1,0 +1,14 @@
+partdown 3
+part "Screen screw" {
+ material "Steel"
+ color "#aab0b6"
+ bought
+ designation "M3 × 20 button head screw with nut"
+ sketch shank_plan on xz { outline = circle(d: 3 mm) }
+ shank = extrude(shank_plan, 20 mm)
+ sketch head_plan on xz { outline = circle(d: 5.7 mm) }
+ head = extrude(head_plan, 1.65 mm, down: true)
+ sketch nut_plan on xz(17.2 mm) { outline = ngon(6, across: 5.5 mm) }
+ nut = extrude(nut_plan, 2.4 mm)
+ frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}
